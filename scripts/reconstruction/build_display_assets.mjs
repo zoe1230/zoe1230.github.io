@@ -1,10 +1,10 @@
 // Derive public display assets exclusively from the checksummed, redacted release.
-// SMC2 stores the original XYZRGB bytes in byte planes, then gzip compresses them.
+// Display posters share the same exact sampled XYZRGB records as progressive clouds.
 // No coordinate quantization, calibration export, or reconstruction from colour maps.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
-import {gzipSync, gunzipSync} from 'node:zlib';
+import {displayPoints} from './display-points.mjs';
 import {spawn} from 'node:child_process';
 import {frameCamera} from '../../public/reconstruction/cloud-framing.mjs';
 
@@ -72,29 +72,14 @@ function poster(body,count,m,width=880,height=420) {
 async function build({capture,lens,view}) {
   const stem=capture.id+'-'+lens;
   if(!/^[A-Za-z0-9_-]+$/.test(stem)) throw Error('Invalid identifier');
-  const image=await checked(view.image), source=gunzipSync(await checked(view.preview));
-  const offset=source.indexOf('end_header\n')+11, header=source.subarray(0,offset).toString();
-  const sourceCount=Number(header.match(/element vertex (\d+)/)?.[1]);
-  if(offset<11 || source.length!==offset+sourceCount*15) throw Error('Unexpected source layout');
-  const count=Math.min(60000,sourceCount), body=Buffer.alloc(count*15);
-  // Jitter within disjoint strata to avoid periodic stripes on facades and wires.
-  // Deterministic integer hashing keeps rebuilds stable and never duplicates points.
-  for(let i=0;i<count;i++) {
-    const first=Math.floor(i*sourceCount/count),last=Math.floor((i+1)*sourceCount/count);
-    let hash=(i+1)>>>0;hash=Math.imul(hash^(hash>>>16),0x7feb352d);hash=Math.imul(hash^(hash>>>15),0x846ca68b);hash=(hash^(hash>>>16))>>>0;
-    const o=offset+(first+hash%(last-first))*15;source.copy(body,i*15,o,o+15);
-  }
-  const packed=Buffer.alloc(8+body.length); packed.write('SMC2');packed.writeUInt32LE(count,4);
-  for(let field=0;field<15;field++) for(let i=0;i<count;i++) packed[8+field*count+i]=body[i*15+field];
-  const cloud=gzipSync(packed,{level:9,mtime:0});
-  await fs.writeFile(path.join(output,stem+'.cloud.gz'),cloud);
+  const image=await checked(view.image), {count,body}=displayPoints(await checked(view.preview));
   const width=image.readUInt32BE(16),height=image.readUInt32BE(20);
   await encode(image,path.join(output,stem+'.webp'),Math.min(880,width));
   await encode(image,path.join(output,stem+'.480.webp'),Math.min(480,width));
   await encode(poster(body,count,view.viewMatrix),path.join(output,stem+'.poster.webp'),null,'880x420');
   await encode(poster(body,count,view.viewMatrix,440,480),path.join(output,stem+'.poster-mobile.webp'),null,'440x480');
   const size=async suffix=>(await fs.stat(path.join(output,stem+suffix))).size;
-  return {id:capture.id,lens,points:count,width,height,cloudBytes:cloud.length,imageBytes:await size('.webp'),
+  return {id:capture.id,lens,points:count,width,height,imageBytes:await size('.webp'),
     smallImageBytes:await size('.480.webp'),posterBytes:await size('.poster.webp'),smallPosterBytes:await size('.poster-mobile.webp'),sourcePreviewBytes:files.get(view.preview).bytes};
 }
 const jobs=catalog.captures.flatMap(capture=>Object.entries(capture.views).map(([lens,view])=>({capture,lens,view})));
@@ -102,5 +87,5 @@ const selected=option('--capture',null), queue=jobs.filter(j=>!selected||j.captu
 let cursor=0;
 await Promise.all(Array.from({length:4},async()=>{while(cursor<queue.length){const job=queue[cursor++];results.push(await build(job));}}));
 results.sort((a,b)=>a.id.localeCompare(b.id)||a.lens.localeCompare(b.lens));
-if(!selected) await fs.writeFile(path.join(output,'manifest.json'),JSON.stringify({release:catalog.release,version:2,format:'smc2-byteplanes-gzip',views:results},null,2)+'\n');
-console.log(JSON.stringify({views:results.length,bytes:results.reduce((sum,v)=>sum+v.cloudBytes+v.imageBytes+v.smallImageBytes+v.posterBytes+v.smallPosterBytes,0),samples:results.filter(v=>v.id==='scene_028_capture_083')},null,2));
+if(!selected) await fs.writeFile(path.join(output,'manifest.json'),JSON.stringify({release:catalog.release,version:2,format:'webp-display-images',views:results},null,2)+'\n');
+console.log(JSON.stringify({views:results.length,bytes:results.reduce((sum,v)=>sum+v.imageBytes+v.smallImageBytes+v.posterBytes+v.smallPosterBytes,0),samples:results.filter(v=>v.id==='scene_028_capture_083')},null,2));

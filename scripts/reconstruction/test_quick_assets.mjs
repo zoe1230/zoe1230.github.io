@@ -14,9 +14,6 @@ let oldBytes = 0, newBytes = 0, points = 0;
 for (const capture of catalog.captures) for (const [lens, view] of Object.entries(capture.views)) {
   const stem = capture.id + '-' + lens;
   const quick = fs.readFileSync(path.join(site, 'quick/v1', stem + '.bin'));
-  const webp = fs.readFileSync(path.join(site, 'quick/v1', stem + '.webp'));
-  assert.equal(webp.subarray(0,4).toString(), 'RIFF');
-  assert.equal(webp.subarray(8,12).toString(), 'WEBP');
   assert(quick.length < 200000);
   const source = zlib.gunzipSync(fs.readFileSync(path.join(assets, view.preview)));
   const sourceOffset = source.indexOf('end_header\n') + 11;
@@ -34,9 +31,9 @@ for (const capture of catalog.captures) for (const [lens, view] of Object.entrie
   for (let i=2; i<result.count*3; i+=3) assert(result.positions[i]>0 && result.positions[i]<catalog.maxDepthM+.1);
   const entry = report.views.find(v=>v.id===capture.id && v.lens===lens);
   assert.equal(result.count, entry.points);
-  assert.equal(webp.length, entry.imageBytes); assert.equal(quick.length, entry.cloudBytes);
-  oldBytes += entry.originalImageBytes + entry.originalPreviewBytes;
-  newBytes += webp.length + quick.length;
+  assert.equal(quick.length, entry.cloudBytes);
+  oldBytes += entry.originalPreviewBytes;
+  newBytes += quick.length;
 }
-assert(newBytes < oldBytes * .2, 'First-view payload reduction must exceed 80%');
+assert(newBytes < oldBytes * .3, 'Fallback cloud must remain small');
 console.log(JSON.stringify({status:'passed', views:report.views.length, points, oldBytes, newBytes, reductionPercent:+((1-newBytes/oldBytes)*100).toFixed(1)}));

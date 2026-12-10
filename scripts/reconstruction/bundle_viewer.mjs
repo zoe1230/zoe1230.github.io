@@ -1,5 +1,9 @@
 import {build} from 'esbuild';
-import {readFile, writeFile, stat} from 'node:fs/promises';
+import {readFile, writeFile, stat, readdir} from 'node:fs/promises';
+// Fail before bundling if retired display resources are accidentally restored.
+for(const [directory,suffix] of [['v1','.webp'],['v2','.cloud.gz']]) {
+  if((await readdir('public/reconstruction/quick/'+directory)).some(name=>name.endsWith(suffix))) throw Error('Retired assets found in quick/'+directory);
+}
 await build({
   entryPoints: ['public/reconstruction/viewer.js'],
   outfile: 'public/reconstruction/viewer.bundle.js',
@@ -30,6 +34,13 @@ const config = JSON.parse(await readFile('public/reconstruction/config.json', 'u
 const catalog = JSON.parse(await readFile('public/reconstruction/catalog.json', 'utf8'));
 const quick = JSON.parse(await readFile('public/reconstruction/quick/v2/manifest.json', 'utf8'));
 const stream = JSON.parse(await readFile('public/reconstruction/quick/stream-v1/manifest.json','utf8'));
+const fallback = JSON.parse(await readFile('public/reconstruction/quick/v1/manifest.json','utf8'));
+if(fallback.release!==catalog.release || fallback.views.length!==quick.views.length) throw Error('Fallback release mismatch');
+for(const view of fallback.views) {
+  if(!/^[A-Za-z0-9_-]+$/.test(view.id) || !['wide','tele'].includes(view.lens)) throw Error('Invalid fallback identifier');
+  const file=`public/reconstruction/quick/v1/${view.id}-${view.lens}.bin`;
+  if((await stat(file)).size!==view.cloudBytes) throw Error('Missing/incomplete fallback cloud: '+file);
+}
 if(stream.release!==catalog.release || stream.views.length!==quick.views.length) throw Error('Streaming release mismatch');
 for(const view of stream.views) {
   if(!/^[A-Za-z0-9_-]+$/.test(view.id) || !['wide','tele'].includes(view.lens)) throw Error('Invalid stream identifier');
@@ -43,7 +54,7 @@ if (quick.release === catalog.release) {
     const size = dimensions.get(capture.id + '/' + lens);
     if (!size || !size.width || !size.height) throw Error('Missing image dimensions: ' + capture.id + '/' + lens);
     view.width = size.width; view.height = size.height;
-    for (const [extension,bytes] of [['webp',size.imageBytes],['480.webp',size.smallImageBytes],['cloud.gz',size.cloudBytes],['poster.webp',size.posterBytes],['poster-mobile.webp',size.smallPosterBytes]]) {
+    for (const [extension,bytes] of [['webp',size.imageBytes],['480.webp',size.smallImageBytes],['poster.webp',size.posterBytes],['poster-mobile.webp',size.smallPosterBytes]]) {
       const file = `public/reconstruction/quick/v2/${capture.id}-${lens}.${extension}`;
       if ((await stat(file)).size !== bytes) throw Error('Display asset size mismatch: ' + file);
     }

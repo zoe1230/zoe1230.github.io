@@ -214,11 +214,10 @@ async function load(full = false) {
   }
   try {
     const storedFull = cachedCloud(fullUrl, v.viewMatrix);
-    const fastUrl = window.DecompressionStream && displayAsset(selected,selectedLens,'cloud.gz');
-    const streamUrl = fastUrl && new URL(`quick/stream-v1/${encodeURIComponent(selected.id)}-${selectedLens}.bin`,location.href).href;
+    const streamUrl = window.DecompressionStream && quickUrl && new URL(`quick/stream-v1/${encodeURIComponent(selected.id)}-${selectedLens}.bin`,location.href).href;
     const candidates = full || storedFull ? [[fullUrl,false,'完整细节']] : [
       [streamUrl,false,'快速预览','stream'],
-      [fastUrl,true,'快速预览'], [quickUrl,false,'快速预览'],
+      [quickUrl,false,'快速预览'],
       window.DecompressionStream ? [previewUrl,true,'轻量预览'] : [fullUrl,false,'完整细节']
     ].filter(([url])=>url);
     let quality;

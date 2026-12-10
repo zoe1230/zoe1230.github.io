@@ -259,3 +259,36 @@ pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.
 ```
 
 新的逐段校验和限速结果见 PERFORMANCE_v1.0.4.md。线上验收应检查先出现 partial:true 的点云，再最终 partial:false；网络首字节延迟不包含在本地限速模型中。
+
+## v1.0.5 当前发布方式：清理重复资源
+
+本节为当前维护流程；前面的版本章节保留作为历史记录。仅更新网站，不需要重新上传 OSS。
+
+- 删除 `quick/v1/*.webp`（194 个旧浏览图）及 `quick/v2/*.cloud.gz`（194 个重复整包点云）。
+- 保留 v2 的 480/880 像素浏览图、桌面/手机点云静态图、渐进点云，以及 v1 的 12,000 点兼容预览。
+- 当前点云回退顺序：渐进流 → v1 小点云 → OSS 预览；不支持解压时先用 v1，失败后用完整 PLY。手动完整细节仍走原路径。
+- v1 生成器只生成兼容点云；v2 生成器只生成展示图。渐进生成器直接验证并读取脱敏发布目录，不再依赖 v2 整包点云。构建拒绝再次出现已淘汰资源，并检查兼容点云完整性。
+- 已打开的旧版页面可能对已删除文件收到 404，再进入旧代码已有的回退流程；刷新页面即可使用新的加载顺序。当前图片路径、渐进点云路径保持不变。
+- 删除仅缩小当前站点及工作树，不重写 Git 历史；历史版本中的资源仍占仓库对象空间。
+
+常规发布只需执行下列提交脚本。仅在需要重建展示资源时，在 website 目录执行：
+
+```powershell
+& D:\minconda3\python.exe scripts/reconstruction/build_quick_assets.py --assets .local-assets/releases/20261210-redacted-v2
+node scripts/reconstruction/build_display_assets.mjs --assets .local-assets/releases/20261210-redacted-v2
+node scripts/reconstruction/build_stream_assets.mjs --assets .local-assets/releases/20261210-redacted-v2
+node scripts/reconstruction/test_quick_assets.mjs .local-assets/releases/20261210-redacted-v2
+node scripts/reconstruction/test_display_assets.mjs
+node scripts/reconstruction/test_stream_assets.mjs .local-assets/releases/20261210-redacted-v2
+npm run docs:build
+```
+
+只有生成 WebP 展示图需要 FFmpeg。常规构建和发布检查不依赖本地私有资源目录。
+
+发布（脚本核验精确文件范围，包含明确列出的删除项）：
+
+```powershell
+pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.0.5.ps1 -Push -DirectNetwork
+```
+
+体积和校验记录见 `CLEANUP_v1.0.5.md`。执行成功并等待 Pages 工作流完成后，线上才会更新。

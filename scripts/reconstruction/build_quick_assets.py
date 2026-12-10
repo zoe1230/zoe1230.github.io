@@ -1,4 +1,4 @@
-"""Build small first-view assets. Never modify the immutable OSS release."""
+"""Build uncompressed fallback point clouds. Never modify the immutable OSS release."""
 import argparse
 import concurrent.futures
 import gzip
@@ -6,17 +6,12 @@ import hashlib
 import json
 import pathlib
 import re
-import shutil
-import subprocess
 import struct
 
 p = argparse.ArgumentParser(description=__doc__)
 p.add_argument('--assets', type=pathlib.Path, required=True)
 p.add_argument('--site', type=pathlib.Path, default=pathlib.Path('public/reconstruction'))
-p.add_argument('--ffmpeg', default=shutil.which('ffmpeg'))
 a = p.parse_args()
-if not a.ffmpeg:
-    p.error('ffmpeg with libwebp is required')
 catalog = json.loads((a.site / 'catalog.json').read_text(encoding='utf8'))
 manifest = json.loads((a.assets / 'release-manifest.json').read_text(encoding='utf8'))
 if catalog['release'] != manifest['release']:
@@ -41,11 +36,6 @@ def build(item):
     if source_header[:8] != b'\x89PNG\r\n\x1a\n':
         raise ValueError('Expected PNG source')
     width, height = struct.unpack('>II', source_header[16:24])
-    image = out / (stem + '.webp')
-    subprocess.run([a.ffmpeg, '-hide_banner', '-loglevel', 'error', '-y',
-                    '-i', str(a.assets / view['image']), '-map_metadata', '-1',
-                    '-frames:v', '1', '-c:v', 'libwebp', '-quality', '84',
-                    '-compression_level', '6', str(image)], check=True)
     raw = gzip.decompress((a.assets / view['preview']).read_bytes())
     end = raw.index(b'end_header\n') + len(b'end_header\n')
     header = raw[:end]
@@ -58,10 +48,10 @@ def build(item):
     # Keep original float coordinates and RGB bytes; only sample existing points.
     cloud = out / (stem + '.bin')
     cloud.write_bytes(header + b''.join(raw[end + i*15:end + (i+1)*15] for i in selected))
-    return {'id': capture, 'lens': lens, 'points': target, 'width': width, 'height': height,
-            'imageBytes': image.stat().st_size, 'cloudBytes': cloud.stat().st_size,
+    return {'id': capture, 'lens': lens, 'points': target,
+            'cloudBytes': cloud.stat().st_size,
             'originalImageBytes': sources[view['image']]['bytes'],
-            'originalPreviewBytes': sources[view['preview']]['bytes']}
+            'originalPreviewBytes': sources[view['preview']]['bytes'], 'width': width, 'height': height}
 
 
 jobs = [(c['id'], lens, view) for c in catalog['captures'] for lens, view in c['views'].items()]
@@ -69,7 +59,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
     results = list(pool.map(build, jobs))
 report = {'release': catalog['release'], 'version': 1, 'views': results}
 (out / 'manifest.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')
-before = sum(v['originalImageBytes'] + v['originalPreviewBytes'] for v in results)
-after = sum(v['imageBytes'] + v['cloudBytes'] for v in results)
+before = sum(v['originalPreviewBytes'] for v in results)
+after = sum(v['cloudBytes'] for v in results)
 print(json.dumps({'views': len(results), 'beforeBytes': before, 'afterBytes': after,
                   'reductionPercent': round((1 - after / before) * 100, 1)}))
