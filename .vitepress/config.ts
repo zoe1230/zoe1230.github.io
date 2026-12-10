@@ -37,6 +37,9 @@ export default withMermaid(
       '.github/**',
       '.vitepress/dist/**',
       '.notes/**',
+      '.local-assets/**',
+      'scripts/**',
+      'commit_msgs/**',
       '**/node_modules/**',
       '**/.vitepress/**',
     ],
@@ -101,6 +104,7 @@ export default withMermaid(
 
     themeConfig: {
       nav: [
+        { text: '深度立体匹配', link: '/reconstruction/', target: '_self' },
         { text: '首页', link: '/' },
         {
           text: 'Blog',

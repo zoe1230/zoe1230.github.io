@@ -6,3 +6,6 @@ node_modules/
 /fine-detail-depth/
 .DS_Store
 *.log
+.local-assets/
+__pycache__/
+*.py[cod]

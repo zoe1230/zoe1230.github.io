@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="面向真实室外应用的深度立体匹配成果，重点呈现树障枝叶、建筑边缘、塔杆结构与线缆细线的重建细节，支持参考图像、米制深度和交互彩色点云对照。">
+<meta name="theme-color" content="#ffffff"><title>下一代深度立体匹配 · Zhanhong Chen</title>
+<link rel="stylesheet" href="gallery.css?v=9"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#explore">跳转至结果浏览</a>
+<header class="site-header"><a class="brand" href="/">Zhanhong Chen</a><a href="/">返回主页 ↗</a></header>
+<main>
+<div class="page-heading">
+<h1>下一代深度立体匹配</h1>
+<aside class="reconstruction-focus" aria-label="重建效果观察重点">
+
+<ul class="focus-targets">
+<li><strong>树障</strong><span>枝叶层次</span></li>
+<li><strong>建筑</strong><span>立面边缘</span></li>
+<li><strong>塔杆</strong><span>结构还原</span></li>
+<li><strong>线缆</strong><span>细线连续性</span></li>
+</ul>
+</aside>
+</div>
+<p id="banner" class="note" role="status" hidden></p>
+<section id="explore" class="gallery" aria-label="场景结果浏览">
+<div class="scene-toolbar">
+<label class="scene-picker" for="sceneSelect">场景 <select id="sceneSelect" aria-label="选择场景"></select></label>
+<label class="capture-picker">采集 <select id="capture" aria-label="采集记录"></select></label>
+<div class="capture-steps"><button id="prev" class="icon-button" aria-label="上一采集">←</button><span id="position" class="muted"></span><button id="next" class="icon-button" aria-label="下一采集">→</button></div>
+<div class="segmented" aria-label="镜头"><button id="wide" aria-pressed="false">短焦</button><button id="tele" aria-pressed="true">长焦</button></div>
+<div class="scene-steps"><span id="scenePosition" class="muted"></span><button id="prevScene" class="outline">上一场景</button><button id="nextScene" class="outline">下一场景</button></div>
+</div>
+<div class="filter-bar"><label class="search-label"><span class="sr-only">搜索场景</span><input id="search" type="search" placeholder="搜索场景 / 采集编号" autocomplete="off"></label><label class="snow"><input id="snow" type="checkbox"> 只看冬季</label></div>
+<div id="sceneList" class="scene-strip" aria-label="场景缩略图"></div>
+<p id="empty" class="empty" hidden>没有匹配的场景。<button id="clear" class="text-button">清除筛选</button></p>
+<div id="result" hidden>
+<div class="result-heading"><h2 id="sceneTitle"></h2><button id="expandImages" class="outline">全屏对比 ⤢</button></div><p id="note" class="note" hidden></p>
+<div id="comparison" class="comparison"><button id="exitCompare" class="outline exit-compare" hidden>退出全屏 ×</button><div class="images">
+<figure><button id="imageOpen" class="image-button" aria-label="放大参考图像"><img id="image" alt="参考图像" decoding="async" fetchpriority="high"></button><figcaption><span>参考图像</span><span>点击查看原图 ↗</span></figcaption></figure>
+<figure><button id="depthOpen" class="image-button" aria-label="放大深度图"><img id="depth" alt="深度图" decoding="async" fetchpriority="high"></button><figcaption><span>深度图</span><span>近 <i class="ramp"></i> 远</span></figcaption></figure>
+</div></div>
+<p class="image-help">点击图片查看细节，支持滚轮缩放、拖动和双击放大。深度图黑色区域为无有效结果。</p>
+<details id="cloudPanel" class="cloud-panel" open><summary><span>交互点云</span></summary><div class="cloud-content">
+<div id="stage" class="stage" tabindex="0" aria-label="三维点云。拖动旋转，右键平移，滚轮缩放。方向键旋转，加减键缩放。"><canvas id="canvas" hidden></canvas><div id="cover" class="cover"><button id="loadCloud" class="primary">加载交互点云</button></div><div id="cloudStatus" class="cloud-status" role="status" hidden></div><button id="fullscreen" class="fullscreen" aria-label="全屏查看点云">⛶</button></div>
+<fieldset id="controls" disabled><legend class="sr-only">点云显示设置</legend><div class="toolbar"><label>显示 <select id="colorMode"><option value="rgb">原始颜色</option><option value="depth">深度颜色</option></select></label><label>点大小 <input id="pointSize" type="range" min="1" max="5" step=".25" value="1.5"></label><label>纵深上限 <input id="zLimit" type="range" min="10" max="1200" step="10" value="1000"><output id="zValue">1000 m</output></label><a id="download" class="outline" target="_blank" rel="noopener">下载完整点云 ↓</a></div><div class="cloud-bottom"><div class="cloud-navigation"><span class="control-label">视角</span><div class="view-presets" role="group" aria-label="点云视角"><button id="cameraView">正视</button><button id="obliqueView">斜视</button></div><button id="resetView" class="outline" title="按当前纵深范围重新居中并放大点云">重置视角 ↺</button></div><div class="cloud-quality"><span id="qualityLabel" role="status">轻量预览</span><button id="loadFull" class="outline">加载完整细节</button></div></div></fieldset>
+<div class="cloud-help"><span>拖动旋转<span class="help-dot">·</span>右键平移<span class="help-dot">·</span>滚轮缩放</span><span>纵深上限以拍摄相机为准</span></div>
+</div></details>
+</div></section></main>
+<dialog id="lightbox" aria-label="图片查看器"><div class="lightbox-toolbar"><span id="lightboxTitle"></span><div class="image-zoom-controls"><button id="zoomOut" class="icon-button" aria-label="缩小图片">−</button><output id="zoomValue" aria-label="图片缩放比例">100%</output><button id="zoomIn" class="icon-button" aria-label="放大图片">+</button><button id="fitImage" class="outline">适应窗口</button><button id="closeLightbox" class="outline" aria-label="关闭图片查看器">关闭 ×</button></div></div><div id="lightboxViewport" class="lightbox-viewport" tabindex="0" aria-label="图像。滚轮缩放，拖动平移，双击放大或还原。方向键平移，加减键缩放，0 适应窗口。"><img id="lightboxImage" alt="" draggable="false"></div><div class="lightbox-help">滚轮 / 双指缩放 · 拖动平移 · 双击放大或还原</div></dialog>
+<div id="toast" role="status" hidden></div><noscript>请启用 JavaScript 以浏览场景及交互点云。</noscript><script type="module" src="app.js?v=7"></script>
+</body></html>

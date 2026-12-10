@@ -1,0 +1,163 @@
+# 下一代深度立体匹配：正式部署
+
+网页发布到 https://zoe1230.github.io/reconstruction/ ，图片和点云放在香港 OSS。
+网页与资源是两部分：Bucket 的存储测试成功，不代表网站已发布。
+
+| 项目 | 本次配置 |
+| --- | --- |
+| Bucket | `zoe1230-reconstruction` |
+| 地域 | `cn-hongkong` |
+| 公网域名 | `https://zoe1230-reconstruction.oss-cn-hongkong.aliyuncs.com` |
+| 对象前缀 | `reconstruction/releases/20261210-redacted-v2/` |
+| 正式资源目录 | `E:\AndroidPrj\StereoMeasure\website\.local-assets\releases\20261210-redacted-v2` |
+| 内容 | 776 个图像/点云文件、catalog.json、release-manifest.json，约 1.55 GiB |
+
+## 1. 公共读与防盗链
+
+该专用 Bucket 用于发布已经脱敏、允许公开下载的展示资源。公共读允许匿名读取，
+不等于公共写。不要选择公共读写；私有数据和审阅材料不放入此桶。
+Referer 可以被伪造，因此防盗链只能减少外站引用，不能保护机密数据或保证费用上限。
+
+控制台 → 该 Bucket → 数据安全 → 防盗链：
+
+| 设置 | 值 |
+| --- | --- |
+| 防盗链 | 开启 |
+| 白名单 | 下方三行，每行一个 |
+| 黑名单 | 留空 |
+| 空 Referer | 不允许 |
+| 截断 QueryString | 允许 |
+
+```text
+https://zoe1230.github.io
+https://zoe1230.github.io/*
+*.console.aliyun.com
+```
+
+白名单填访问来源网站，不是 OSS Bucket 域名；不要填 `*` 或 `*.github.io`。
+本地预览目前走同源代理，不需要将 localhost 加进正式白名单。
+如果以后绑定独立网站域名，需要同时更新此白名单和 CORS 来源。
+
+不允许空 Referer 后，直接在地址栏粘贴 OSS 文件链接、部分下载器或禁用 Referer 的
+隐私插件可能返回 403；通过正常网页加载与点击下载应可工作。控制台部分直接预览
+链接也可能不带 Referer，此时应从正式网页验收，不要误判文件损坏。
+网页已显式设置 `strict-origin-when-cross-origin`；核验脚本也会附带正确的 Referer。
+
+在阿里云费用与监控页面配置费用提醒、Bucket 公网流出流量和请求量告警。
+告警不是自动停用或硬性费用封顶。未来如接入 CDN，应在 CDN 同时配置防盗链。
+
+## 2. 跨域 CORS
+
+控制台 → 该 Bucket → 数据安全 → 跨域设置 → 创建规则：
+
+| 设置 | 值 |
+| --- | --- |
+| 来源 | `https://zoe1230.github.io`（不加路径、不加结尾斜杠） |
+| 允许 Methods | `GET`、`HEAD` |
+| 允许 Headers | `Range` |
+| 暴露 Headers | `Content-Length`、`Content-Range`、`ETag`，每行一个 |
+| 缓存时间 | `3600` 秒 |
+| 返回 Vary: Origin | 当前单一来源可不勾选；增加来源后开启 |
+
+CORS 让网页 JavaScript 能读取跨域点云；它不能阻止所有下载和流量盗刷。
+
+## 3. 上传正式资源
+
+可以沿用已测试成功的 OSS 控制台，无需立即安装命令行工具。
+
+1. 在 Bucket 中创建并进入 `reconstruction/releases/`。
+2. 使用上传文件夹，选择本机的 `20261210-redacted-v2` 文件夹。
+3. 上传后的对象结构必须是 `reconstruction/releases/20261210-redacted-v2/catalog.json`
+   和同层的 `scenes/`。不要多嵌套一层同名文件夹。
+4. 共 778 个文件。仅上传该版本目录，不上传整个 `.local-assets/`、`privacy-review/`、旧版本或源码。
+5. 文件继承专用桶的公共读权限；`preview.ply.gz` 的 Content-Encoding 必须留空，
+   它由网页自行解压。图片保持 image/png，完整 PLY 可用 application/octet-stream。
+
+若已有认证后的官方 ossutil 2.x，可改为以下命令，先预演再上传：
+
+```powershell
+Set-Location E:\AndroidPrj\StereoMeasure\website
+pwsh -File scripts/reconstruction/deploy_oss.ps1
+pwsh -File scripts/reconstruction/deploy_oss.ps1 -Upload -VerifyAndActivate
+```
+
+脚本跳过远端已存在对象，不删除远端文件。若相同版本已上传了错误内容，应使用新版本，
+不要覆盖已发布的不可变资源。不要向聊天或仓库提供 AccessKey。
+
+## 4. 上传后核验并激活
+
+控制台上传完成后，在本机 PowerShell 7 中运行（Python 3.12）：
+
+```powershell
+Set-Location E:\AndroidPrj\StereoMeasure\website
+pwsh -File scripts/reconstruction/deploy_oss.ps1 -VerifyAndActivate
+```
+
+若终端继承的本地代理不可用，且本机可以直接访问 OSS，可加 `-DirectNetwork`。
+此选项只对本次 HTTPS 核验绕过代理，不修改系统代理设置。
+
+脚本会跳过 Windows 应用商店的 Python 占位程序，检查解释器版本，并尝试本工作站已有的
+`D:\minconda3\python.exe`（已验证为 Python 3.12.9）。也可明确指定解释器：
+
+```powershell
+pwsh -NoProfile -File scripts/reconstruction/deploy_oss.ps1 -Python D:\minconda3\python.exe -VerifyAndActivate -DirectNetwork
+```
+
+如果报退出码 `9009` 且路径指向 `Microsoft\WindowsApps\python.exe`，表示旧脚本调用了占位程序，
+核验尚未向 OSS 发出请求。使用更新后的脚本和上述明确路径，无需调整防盗链。
+
+核验包含所有本地资源的 SHA-256、目录范围、各类资源抽样 HEAD/CORS、
+gzip 响应头以及远端 catalog/manifest 一致性。仅在全部通过后更新 config.json 的：
+
+```text
+https://zoe1230-reconstruction.oss-cn-hongkong.aliyuncs.com/reconstruction/releases/20261210-redacted-v2/
+```
+
+## 5. 发布网页
+
+沿用现有 GitHub Actions 工作流。仓库为 `zoe1230/zoe1230.github.io`，分支为 `main`。
+若首次配置 Pages，在仓库 Settings → Pages 中将 Source 设为 GitHub Actions。
+
+在网站目录执行：
+
+```powershell
+pwsh -File commit_msgs/commit_v1.0.0.ps1 -CheckOnly
+pwsh -File commit_msgs/commit_v1.0.0.ps1 -Push
+```
+
+脚本会检查 OSS 已激活、分支、远端、基线提交与暂存范围，构建网站，
+逐个暂存明确列出的目标文件，核验后创建提交并推送。无关暂存文件或远端变化都会中止。
+不把大资源、私有目录或 Android 工程改动加入网站提交。
+脚本依赖你本机已经可用的 GitHub 认证与网络；不会下载 Git 或修改全局代理配置。
+若 Git 报无法连接 `127.0.0.1:7892`，表示配置的本机代理没有响应。可启动对应代理服务，
+或在本机支持直接访问 GitHub 时执行：
+
+```powershell
+pwsh -NoProfile -File commit_msgs/commit_v1.0.0.ps1 -Push -DirectNetwork
+```
+
+`-DirectNetwork` 仅为本次 Git 命令禁用代理，不会关闭 TLS 证书校验。
+网站目录可能由沙箱账户创建。发布脚本仅通过每条 Git 命令的 `-c safe.directory=网站绝对路径`
+信任当前仓库，不修改全局 Git 配置、目录所有者或权限；无需设置 `safe.directory=*`。
+
+等待 Actions 的 `Deploy VitePress site to Pages` 成功后，打开正式地址，验证图片、
+长短焦切换、轻量点云、完整细节和完整点云下载。GitHub Actions 失败不能视为部署成功。
+
+## 当前检查状态（2026-12-10）
+
+- 本地 194 个视图、全部轻量点云及代表性完整点云检查通过。
+- 本地取景逻辑测试通过；网页已做桌面与窄屏交互检查。
+- 用户已完成上传，并在本机成功运行完整发布核验：本地资源 SHA-256、远端抽样公共读/CORS、catalog 和 release-manifest 一致性全部通过。
+- 用户终端的 Python 原先指向 WindowsApps 占位程序，退出码为 9009；部署脚本已增加真实解释器选择和版本检查。
+- 本地 config.json 的 assetBaseUrl 已更新为正式 OSS 版本地址，线上资源已激活；网站仍需提交并由 GitHub Pages 工作流发布。
+- 当前终端未发现 ossutil 或其认证配置；可以直接使用控制台上传。
+- 当前 Agent 的 Git 连接遇到本地代理不可用/Windows 凭据错误；未提交、未推送。
+
+官方说明（核对日期 2026-12-10）：
+
+- 防盗链：https://help.aliyun.com/zh/oss/user-guide/hotlink-protection
+- CORS：https://help.aliyun.com/zh/oss/user-guide/configure-cross-origin-resource-sharing
+- 权限：https://help.aliyun.com/zh/oss/user-guide/permissions-and-access-control-overview
+- 上传：https://help.aliyun.com/zh/oss/developer-reference/cp-upload-file
+- 流量风险与监控：https://help.aliyun.com/zh/oss/user-guide/reduce-the-risks-of-unexpectedly-high-fees-caused-by-malicious-access-traffic
+- GitHub Pages：https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages

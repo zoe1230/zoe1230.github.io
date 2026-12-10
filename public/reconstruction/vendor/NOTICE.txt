@@ -1,0 +1,2 @@
+Three.js 0.160.1; MIT. Source: https://www.npmjs.com/package/three/v/0.160.1
+See THREE-LICENSE.txt. Locally hosted; no runtime CDN dependency.

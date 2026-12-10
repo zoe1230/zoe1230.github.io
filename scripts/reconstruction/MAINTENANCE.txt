@@ -1,0 +1,144 @@
+# 阿里云 OSS 配置与长期维护
+
+本次正式部署的精确 Bucket、路径、Referer/CORS 配置和本机发布命令见同目录 DEPLOYMENT.md。
+
+网站代码与点云资源分开发布。无需购买 ECS。GitHub Pages 托管页面；OSS 托管图片、轻量预览和完整 PLY。当前页面不展示具体技术路线。
+
+## 当前集成目录（2026-12-10）
+
+- 根据用户指定，独立网站仓库现位于 E:\AndroidPrj\StereoMeasure\website。
+- 此目录从远端 main 完整克隆，保留历史与 origin；没有迁入旧 master 的 Jekyll 内容。
+- 已复制 public/reconstruction/ 与 scripts/reconstruction/，并向 VitePress 导航添加“重建成果”。
+- 当前脱敏资源使用 .local-assets/releases/20261210-redacted-v2，不复制到 public，不进入 Git 或 Pages 构建产物。
+- assetBaseUrl 尚未配置；用户此前完成的 OSS 存储测试不等同于本展示资源已上传或本站已接入。
+- 父项目忽略 /website/；网站内容由这个独立仓库管理，Android Studio 的 VCS 映射仍只保留父项目根目录。
+- 下方“已核实的主页来源”保留迁移前审计记录，旧目录不再作为本展示的集成目标。
+
+## 精选版与重复资源清理
+
+- 20261210-curated-v1：67 个场景、97 次采集、194 个视图，资源约 1.35 GiB。
+- 每场景最多两次常规采集，保留 4 次雪天记录及 scene_016/capture_058 的夜间记录。选择清单见同目录 curated-selection.json；未用亮度阈值猜测日夜。
+- 布局采用场景下拉框、横向缩略图、并排大图；可全屏对比，图片查看器支持滚轮/双指缩放、拖动平移、双击放大还原和固定“适应窗口”按钮。点云默认展开并自动加载轻量预览，正视按拍摄视角自动适配视野，斜视按可见点云取景；加载完整细节时保留当前视角。
+- public/reconstruction/thumbnails 是小型导航图；图像与深度大图仍使用原始导出分辨率。
+- 原 145 次采集的全量源成果保存在 ../debug_outputs/reconstruction_gallery_full_20261210。
+- 旧网页资源包 ../debug_outputs/reconstruction_web_20261210/assets/releases/20261210 已删除：870 个原图/深度/完整点云文件 SHA-256 一致，290 个压缩预览可重建，精选版 776 个资源也已校验一致。
+- 校验记录位于 ../debug_outputs/reconstruction_web_20261210/duplicate-release-audit.json；原目录与清单元数据另存为 original-145-catalog.json 和 original-145-release-manifest.json。
+- 全量源成果、view-matrices.json 与筛选清单可重新生成精选资源，无需保留重复的 145 次网页资源包。
+
+重新生成时选择一个尚不存在的新版本目录，例如：
+
+    python scripts/reconstruction/build_release.py --source ../debug_outputs/reconstruction_gallery_full_20261210 --view-matrices ../debug_outputs/reconstruction_web_20261210/view-matrices.json --selection scripts/reconstruction/curated-selection.json --site public/reconstruction --output .local-assets/releases/NEW_RELEASE --release NEW_RELEASE
+    pwsh -File scripts/reconstruction/build_thumbnails.ps1 -Assets .local-assets/releases/NEW_RELEASE
+
+上面会更新本地网页目录/配置并清空 assetBaseUrl；上传核验后再激活。不要覆盖已发布版本。
+
+## 已核实的主页来源（2026-12-10）
+
+- 仓库： https://github.com/zoe1230/zoe1230.github.io
+- 在线网站： https://zoe1230.github.io/ ，网页 generator 为 VitePress v1.6.4。
+- 线上默认分支：main；核查时提交 f48b7f2be6dd9c32add7a9ef5b41a7ff694f5cf4。
+- .github/workflows/deploy.yml 对 main 的 push 执行 npm ci、npm run docs:build，上传 .vitepress/dist 到 Pages。
+- E:\MyGithubPage\zoe1230.github.io 当前为 master、提交 cdb9f526fa5024bd01b34b5b5c7afdcfa39fbda8，是旧 Jekyll 工作区，不是目前线上构建源码。
+- 该工作区已有文章未提交改动。本次不切分支、不覆盖文章、不改 .git、不推送。
+- GitHub API 访问当时受到匿名速率限制；分支、提交和工作流依据公开仓库页面与 main 的原始文件核实，未宣称读取了账号内 Pages 设置。
+
+## 文件如何进入正式主页
+
+将 public/reconstruction/ 和 scripts/reconstruction/ 放到当前 main 的 VitePress 工作区中。VitePress 会将 public 中的文件原样放入站点构建目录，发布后地址为 /reconstruction/。
+
+不要将大资源目录复制到 public，也不要把旧 Jekyll 文件混入 main。已有未提交文章先保存，或使用独立 main 工作区进行集成。不要通过重置或强制切分支覆盖它们。
+
+在正确的 main 工作区中执行：
+
+    python scripts/reconstruction/integrate_navigation.py --repo .
+    python scripts/reconstruction/integrate_navigation.py --repo . --apply
+
+脚本先检查分支、VitePress 和导航文件是否已有修改。正式提交前仍应检查 diff。正式构建命令沿用 npm run docs:build；现有工作流还需要 zoe1230/notes 素材，不要用旧 master 的 npm 命令替代。
+
+## 首次 OSS 配置（在自己的阿里云控制台操作）
+
+1. 开通对象存储 OSS，创建专门用于公开展示的 Bucket。地域按主要访问者选择，例如华东。选择标准存储；此任务不需要 ECS、数据库或推理服务器。
+2. 只放确认用于公开展示的资源。让图片和点云可匿名读取，写入仅限自己：可用专用桶“公共读、私有写”，或为 reconstruction/ 前缀配置公开 GetObject 策略。不得开放匿名上传、删除或列举。不必将其他业务桶公开。
+3. 从控制台取得 Bucket 名称、地域标识和 HTTPS 公网访问域名。若使用自定义域名／CDN，完成绑定、证书和所需备案。不要假定默认域名永远可直接对外提供所有文件类型；以实际匿名读取测试为准。初期可以先不用 CDN。
+4. 设置 CORS：
+   - 允许来源：https://zoe1230.github.io
+   - 允许方法：GET、HEAD
+   - 允许请求头：Range（需要时再增加，不含认证凭据）
+   - 暴露响应头：Content-Length、Content-Range、ETag
+   - 缓存时间：3600 秒
+   - 不启用带凭据的跨域请求。
+   本地预览使用同源服务，不必把 localhost 加入公开桶的 CORS。
+5. 安装阿里云官方 ossutil 2.x，并在自己的终端按官方流程完成身份认证。建议使用仅能向该桶指定前缀写入的 RAM 身份。不要把 AccessKey、签名 URL、账号配置上传 GitHub，也不要发给协作者。
+6. 对外资源只读，建立预算／流量提醒。当前脱敏资源约 1.55 GiB，但公网下行费用与访问次数有关。CDN 防盗链只能减少滥用，不能把公开数据变成私有数据。
+
+参考： https://help.aliyun.com/zh/oss/user-guide/getting-started-with-oss/ 、https://help.aliyun.com/zh/oss/developer-reference/ossutil-overview/
+
+## 现成版本如何上传
+
+当前使用 20261210-redacted-v2 脱敏资源目录，其中有 67 个集合、97 次采集、194 个视图。每份包含参考图、深度图、12万点以内的压缩预览和脱敏完整 PLY。
+
+先在终端预演（替换实际值，不要原样使用占位符）：
+
+    python scripts/reconstruction/publish_oss.py --release-dir "资源目录" --site public/reconstruction --bucket "你的桶名" --region "cn-hangzhou" --public-origin "https://你的公开资源域名"
+
+确认后加 --upload --activate。脚本使用已认证的 ossutil，核验本地 SHA-256 和目录范围后递归上传到 reconstruction/releases/20261210-redacted-v2/，跳过已存在对象，不执行远程删除；成功后抽查公开读取、CORS、文件大小以及目录一致性，然后更新本地 config.json。最后审阅并发布 main 的网页改动。脚本自身不提交、不推送 GitHub。
+
+重要：preview.ply.gz 是网页 Worker 自行解压的文件。不要设置 Content-Encoding:gzip；可以用 Content-Type:application/gzip。否则浏览器自动解压后 Worker 会重复解压。完整 PLY 可用 application/octet-stream，图片使用正确的 image/jpeg、image/png。
+
+版本路径内资源可设置 Cache-Control: public,max-age=31536000,immutable；不要覆盖已经发布的版本。页面 config.json 与 catalog.json 应保持短缓存，每次发布配套更新。
+
+## 后续更新
+
+1. 先导出新的展示结果及观察坐标。复用已有推理输出即可。
+2. 使用新版本号，例如 20261218-v1。绝不覆盖旧版本。
+3. 提取仅供展示的世界到相机变换：
+
+    python scripts/reconstruction/extract_view_matrices.py --results "结果目录" --output "本地/view-matrices.json"
+
+4. 构建发布资源，输出放在网站 public 目录之外：
+
+    python scripts/reconstruction/build_release.py --source "已有展示包目录" --view-matrices "本地/view-matrices.json" --site public/reconstruction --output "本地/releases/20261218-v1" --release 20261218-v1
+
+5. 本地核验，上传 OSS，抽检，再切换 config.json 和 catalog.json，随网页一起发布。保留上一版本即可回退。新目录构建会将 assetBaseUrl 清空，避免新旧版本错配；上传核验后再激活。
+6. 确定旧版本无人使用后再单独制定清理计划；维护脚本不会删除旧资源。
+
+## 本地预览与检查
+
+    python scripts/reconstruction/preview.py --site public/reconstruction --assets "本地资源版本目录" --port 8896
+
+访问 http://127.0.0.1:8896/reconstruction/ 。只绑定本机地址。预览服务临时返回本机资源地址，不改正式 config.json。
+
+    node scripts/reconstruction/test_gallery.mjs "本地资源版本目录"
+
+检查搜索、雪天分组、链接、路径、全部资源、所有压缩点云解码、完整点云抽查以及相机纵深范围。浏览器渲染与 OSS 实际上传仍需在对应环境验收。
+
+完整 PLY 保留未遮挡点的世界坐标，新增 1000–1200 米点取自原始视差；网页渲染转换到相机坐标，因此 Z 滑块与现有深度图范围一致。轻量预览只是展示抽样，完整点云按钮和下载保留全部脱敏后的有效点。三维渲染库已固定版本并随站点部署，访问者不依赖第三方 JavaScript CDN。
+
+
+
+## 上游定位与脱敏（20261210-redacted-v2）
+
+- 当前页面标题为“下一代深度立体匹配”。删除集合统计、副标题、版本说明和切换提示；场景名称去除设备／采集地点前缀。
+- 图像、深度、完整 PLY、轻量 PLY 与导航缩略图均使用脱敏数据；原始采集与旧成果保持不变。
+- 使用上游原图的 720 像素宽预览逐项审阅 194 个视图，明确记录文字区域。对建筑与道路主体不做整片遮挡。
+- 区域通过原始 K/D、R_rect、P、缩放与裁剪映射到展示图。映射后额外保留小量边缘余量，覆盖插值与 JPEG 边缘。
+- 参考图用灰色标记被遮挡区域并无损保存 PNG；深度对应像素无效（黑色）；对应完整点云顶点实际移除，再生成最多 12 万点的预览。
+- 深度上限由旧导出的 1000 米扩展至 1200 米，默认仍为 1000 米。服务器既有视差与风险数据只读提取，不重跑推理。所有视图的旧范围点数已逐一对上，保持相同的几何有效性与风险阈值。
+- 私有审阅图、掩码与逐视图审计位于 .local-assets/privacy-review/，不得上传到公开站点。SSH 连接设置仅放在该目录的 source-connection.json，不进入 Git。
+- sanitize_release.py 生成新版本前会拒绝已有输出目录，全部视图验证后才更新 catalog/config/缩略图。旧 curated-v1 含未脱敏资源，不用于公开上传。
+
+从原精选资源、审阅掩码与视差扩展缓存重新生成（在网站根目录执行；NEW_RELEASE 必须是新目录）：
+
+    python scripts/reconstruction/sanitize_release.py --source .local-assets/releases/20261210-curated-v1 --upstream ../debug_outputs/sgt_full_quarter_20261210 --masks .local-assets/privacy-review/masks.json --extension .local-assets/privacy-review/extension --output .local-assets/releases/NEW_RELEASE --site public/reconstruction --release NEW_RELEASE
+
+每次改变掩码都应重新审阅输出，并再次验证完整资源；不得直接重新发布未脱敏的 build_release.py 输出。
+
+
+## 导航与本地缓存修正
+
+四组冬季记录统一显示“冬季”，筛选器不再使用“雪天”；页面采集选项和副信息不显示冬季日期。兼容既有链接，内部采集标识保持不变。
+场景名称统一使用稳定顺序编号“场景 001”至“场景 067”，缩略图不再叠加左下角文字。
+本地预览资源地址包含 releases/<release>/，图片与点云请求另带版本参数；预览响应禁用缓存，避免更新后显示旧深度或旧点云。正式 OSS 仍使用不可变的版本路径。
+已重新核验全部 194 个参考图与深度图：所有审阅遮挡区域的深度值均为黑色。截图对应 scene_058/capture_135/wide 的本地新文件无左上角水印。
+
+场景、采集与镜头按钮合并到统一导航栏，窄屏自动换行；删除复制链接、点云单位角标和轻量预览点数说明。地址栏仍保留可分享的当前场景链接。
