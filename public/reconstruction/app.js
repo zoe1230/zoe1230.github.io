@@ -1,7 +1,7 @@
 import {setupImageViewer} from './image-viewer.js?v=8';
 import {filterCaptures,readSelection,assetUrl} from './data-utils.mjs';
 import {cachedCloud,getCloud} from './cloud-loader.mjs?v=1';
-import {quickUrl,referenceSources,setReferenceImage} from './image-sources.mjs';
+import {quickUrl,displayUrl,referenceSources,setReferenceImage} from './image-sources.mjs';
 import {CloudStartGate,yieldToBrowser} from './startup-scheduler.mjs';
 import {startPerformanceDebug} from './performance-debug.mjs';
 const $ = id => document.getElementById(id);
@@ -28,6 +28,9 @@ function asset(path) {
 }
 function quickAsset(capture, lens, extension) {
   return quickUrl(location.href, config.release, capture.id, lens, extension);
+}
+function displayAsset(capture, lens, extension) {
+  return displayUrl(location.href, config.release, capture.id, lens, extension);
 }
 function caption(c) {
   if (c.winter || c.snow) return '冬季';
@@ -81,6 +84,7 @@ function revealThumbnail(button) {
 }
 function list() {
   if (!catalog) return;
+  $('filterState').textContent = $('search').value.trim() || $('snow').checked ? ' · 已筛选' : '';
   matches = filterCaptures(catalog, $('search').value, $('snow').checked);
   const ids = new Set(matches.map(c => c.scene));
   groups = catalog.scenes.filter(s => ids.has(s.id));
@@ -96,12 +100,19 @@ function show(c, writeHash = true) {
   revision++; controller?.abort(); controller = null; viewer?.clear(); status('');
   current = c; $('result').hidden = !c; $('controls').disabled = true;
   $('cover').hidden = false; $('loadCloud').disabled = false;
-  $('loadCloud').textContent = '加载交互点云'; $('loadFull').disabled = false;
-  $('loadFull').textContent = '加载完整细节'; $('qualityLabel').textContent = '轻量预览';
+  $('loadCloud').textContent = '进入三维交互'; $('loadFull').disabled = false;
+  $('loadFull').textContent = '加载完整细节'; $('qualityLabel').textContent = '快速预览';
   for (const id of ['capture','wide','tele','prev','next']) $(id).disabled = !c;
   if (!c) { $('scenePosition').textContent = '0 / 0'; $('capture').replaceChildren(); $('position').textContent = ''; return; }
   remembered.set(c.scene, c.id);
   const scene = sceneMap.get(c.scene), view = c.views[lens], siblings = records(c.scene);
+  const poster = $('cloudPoster'), posterUrl = displayAsset(c,lens,'poster.webp');
+  poster.hidden = true; poster.removeAttribute('src');
+  const mobilePoster = displayAsset(c,lens,'poster-mobile.webp');
+  if(mobilePoster) $('cloudPosterSmall').srcset=mobilePoster; else $('cloudPosterSmall').removeAttribute('srcset');
+  poster.onload = () => { if (poster.getAttribute('src') === posterUrl) poster.hidden = false; };
+  poster.onerror = () => { poster.hidden = true; };
+  if (posterUrl) { poster.alt = scene.name + ' · 静态点云预览'; poster.src = posterUrl; }
   $('sceneSelect').value = c.scene;
   $('scenePosition').textContent = `${groups.findIndex(s => s.id === c.scene) + 1} / ${groups.length}`;
   for (const button of $('sceneList').children) {
@@ -128,7 +139,7 @@ function show(c, writeHash = true) {
     img.dataset.originalSrc = original;
     if (id === 'image' && ready) {
       const selectedId = c.id, selectedLens = lens;
-      setReferenceImage(img, referenceSources(original, quickAsset(c, lens, 'webp'), view.width), original, success => {
+      setReferenceImage(img, referenceSources(original, displayAsset(c, lens, 'webp'), view.width, displayAsset(c,lens,'480.webp')), original, success => {
         if (current?.id !== selectedId || lens !== selectedLens) return;
         clearTimeout(imageWaitTimer); cloudGate.update({imageReady:true});
         debug('reference-image-ready', {success, source:img.currentSrc});
@@ -171,6 +182,7 @@ async function getViewer() {
 }
 async function load(full = false) {
   if (!current || !config.assetBaseUrl) return;
+  debug('cloud-load-start', {full});
   cloudGate.manual();
   const token = ++revision; controller?.abort(); controller = new AbortController();
   const signal = controller.signal;
@@ -184,6 +196,7 @@ async function load(full = false) {
   function progress(label) {
     return (received,total,phase) => {
       if (token !== revision) return;
+      if (phase === 'decode') debug('cloud-download-ready', {quality:label, bytes:received});
       status(phase === 'decode' ? '正在准备' + label + '…' : '加载' + label + ' ' +
         (total ? Math.round(received / total * 100) + '%' : (received / 1048576).toFixed(1) + ' MB'));
     };
@@ -200,29 +213,25 @@ async function load(full = false) {
   }
   try {
     const storedFull = cachedCloud(fullUrl, v.viewMatrix);
-    const storedPreview = !full && window.DecompressionStream && cachedCloud(previewUrl, v.viewMatrix);
-    const initialUrl = full || storedFull ? fullUrl : storedPreview ? previewUrl : (quickUrl || (window.DecompressionStream ? previewUrl : fullUrl));
-    let quality = initialUrl === fullUrl ? '完整细节' : initialUrl === previewUrl ? '轻量预览' : '快速预览';
-    // Start downloading/decoding before the WebGL module has finished loading.
-    const dataPromise = getCloud(initialUrl, initialUrl === previewUrl, signal, progress(quality), v.viewMatrix)
-      .catch(error => {
-        if (initialUrl !== quickUrl || signal.aborted) throw error;
-        // Missing first-view assets must not make existing releases unusable.
-        const compressed = !!window.DecompressionStream;
-        quality = compressed ? '轻量预览' : '完整细节';
-        return getCloud(compressed ? previewUrl : fullUrl, compressed, signal, progress(quality), v.viewMatrix);
-      });
+    const fastUrl = window.DecompressionStream && displayAsset(selected,selectedLens,'cloud.gz');
+    const candidates = full || storedFull ? [[fullUrl,false,'完整细节']] : [
+      [fastUrl,true,'快速预览'], [quickUrl,false,'快速预览'],
+      window.DecompressionStream ? [previewUrl,true,'轻量预览'] : [fullUrl,false,'完整细节']
+    ].filter(([url])=>url);
+    let quality;
+    // Only one successful tier is loaded. Higher detail requires an explicit click.
+    const dataPromise = (async () => {
+      let lastError;
+      for (const [url,compressed,label] of candidates) {
+        signal.throwIfAborted(); quality=label;
+        try { return await getCloud(url,compressed,signal,progress(label),v.viewMatrix); }
+        catch(error) { if(signal.aborted) throw error; lastError=error; }
+      }
+      throw lastError;
+    })();
     const [pv, data] = await Promise.all([getViewer(), dataPromise]);
     if (token !== revision) return;
     display(pv, data, quality);
-    if (quality === '快速预览' && window.DecompressionStream) {
-      // Yield a frame so the first cloud is visible and usable during refinement.
-      await new Promise(resolve => requestAnimationFrame(resolve)); await yieldToBrowser();
-      if (token !== revision) return;
-      const refined = await getCloud(previewUrl, true, signal, progress('更多细节'), v.viewMatrix);
-      if (token !== revision) return;
-      display(pv, refined, '轻量预览');
-    }
   } catch (e) {
     if (token !== revision || e.name === 'AbortError') return;
     if (!shown) controller.abort();

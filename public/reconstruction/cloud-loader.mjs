@@ -26,7 +26,7 @@ export function cachedCloud(url, viewMatrix) { return cache.get(key(url, viewMat
 export function decodeCloud(buffer, compressed, viewMatrix, signal) {
   signal.throwIfAborted();
   return new Promise((resolve, reject) => {
-    const worker = new Worker(new URL('./ply-worker.js', import.meta.url));
+    const worker = new Worker(new URL('./ply-worker.js?v=3', import.meta.url));
     const timeout = setTimeout(() => finish(Error('点云解析超时，请重试。')), 30000);
     const abort = () => finish(new DOMException('Aborted', 'AbortError'));
     function finish(error, value) {

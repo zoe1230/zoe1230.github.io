@@ -6,8 +6,14 @@ export function quickUrl(pageUrl, release, captureId, lens, extension) {
   return new URL(`quick/v1/${encodeURIComponent(captureId)}-${lens}.${extension}`, pageUrl).href;
 }
 
-export function referenceSources(original, fallback, width = 880) {
+export function displayUrl(pageUrl, release, captureId, lens, extension) {
+  if (release !== QUICK_RELEASE) return null;
+  return new URL(`quick/v2/${encodeURIComponent(captureId)}-${lens}.${extension}`, pageUrl).href;
+}
+
+export function referenceSources(original, fallback, width = 880, small = null) {
   const url = new URL(original);
+  let processed = null;
   if (url.protocol === 'https:' && /\.oss-[a-z0-9-]+\.aliyuncs\.com$/.test(url.hostname)) {
     const variant = size => {
       const image = new URL(url);
@@ -15,15 +21,19 @@ export function referenceSources(original, fallback, width = 880) {
       return image.href;
     };
     const large = Math.min(width, 880), small = Math.min(480, large);
-    return {src:variant(large), srcset:small < large ? `${variant(small)} ${small}w, ${variant(large)} ${large}w` : '',
-      sizes:IMAGE_SIZES, fallbacks:[fallback, original].filter(Boolean)};
+    processed = {src:variant(large), srcset:small < large ? `${variant(small)} ${small}w, ${variant(large)} ${large}w` : '',
+      sizes:IMAGE_SIZES, fallbacks:[original]};
   }
-  return {src:fallback || original, srcset:'', sizes:'', fallbacks:fallback ? [original] : []};
+  if (fallback) return {src:fallback,
+    srcset:small && width > 480 ? `${small} 480w, ${fallback} ${Math.min(width,880)}w` : '',
+    sizes:small ? IMAGE_SIZES : '', fallbacks:[processed?.src, original].filter(Boolean)};
+  return processed || {src:original, srcset:'', sizes:'', fallbacks:[]};
 }
 
 // The same candidates are used by the early preload and the visible image.
 export function setReferenceImage(img, sources, original, onReady = () => {}) {
   let fallbackIndex = 0;
+  img.classList.remove?.('load-failed');
   img.dataset.originalSrc = original;
   img.onload = () => onReady(true);
   img.onerror = () => {

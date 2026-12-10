@@ -1,7 +1,17 @@
 self.onmessage=async({data})=>{
  try{
   let buffer=data.buffer;
-  if(data.compressed){if(!self.DecompressionStream)throw Error('浏览器不支持压缩预览，请升级浏览器或加载完整点云。');buffer=await new Response(new Blob([buffer]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
+  // Some static hosts decode Content-Encoding themselves; only decompress gzip bytes.
+  if(data.compressed && new Uint8Array(buffer)[0]===0x1f && new Uint8Array(buffer)[1]===0x8b){if(!self.DecompressionStream)throw Error('浏览器不支持压缩预览，请升级浏览器或加载完整点云。');buffer=await new Response(new Blob([buffer]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
+  // Byte-plane packing is lossless: reconstruct each original XYZRGB record.
+  if(buffer.byteLength>=8 && new TextDecoder().decode(new Uint8Array(buffer,0,4))==='SMC2'){
+    const count=new DataView(buffer).getUint32(4,true);
+    if(count<1||count>120000||buffer.byteLength!==8+count*15)throw Error('压缩点云数据无效');
+    const header=new TextEncoder().encode(`ply\nformat binary_little_endian 1.0\nelement vertex ${count}\nproperty float x\nproperty float y\nproperty float z\nproperty uchar red\nproperty uchar green\nproperty uchar blue\nend_header\n`);
+    const source=new Uint8Array(buffer),unpacked=new Uint8Array(header.length+count*15);unpacked.set(header);
+    for(let field=0;field<15;field++)for(let i=0;i<count;i++)unpacked[header.length+i*15+field]=source[8+field*count+i];
+    buffer=unpacked.buffer;
+  }
   const prefix=new TextDecoder().decode(new Uint8Array(buffer,0,Math.min(buffer.byteLength,4096)));
   const end=prefix.indexOf('end_header\n');if(end<0)throw Error('点云文件头无效');
   const header=prefix.slice(0,end+11),count=Number(header.match(/element vertex (\d+)/)?.[1]);

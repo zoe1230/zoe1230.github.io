@@ -1,5 +1,5 @@
 import {build} from 'esbuild';
-import {readFile, writeFile} from 'node:fs/promises';
+import {readFile, writeFile, stat} from 'node:fs/promises';
 await build({
   entryPoints: ['public/reconstruction/viewer.js'],
   outfile: 'public/reconstruction/viewer.bundle.js',
@@ -27,7 +27,7 @@ const bootstrap = await build({
 });
 const config = JSON.parse(await readFile('public/reconstruction/config.json', 'utf8'));
 const catalog = JSON.parse(await readFile('public/reconstruction/catalog.json', 'utf8'));
-const quick = JSON.parse(await readFile('public/reconstruction/quick/v1/manifest.json', 'utf8'));
+const quick = JSON.parse(await readFile('public/reconstruction/quick/v2/manifest.json', 'utf8'));
 if (catalog.release !== config.release) throw Error('Config/catalog release mismatch');
 if (quick.release === catalog.release) {
   const dimensions = new Map(quick.views.map(view => [view.id + '/' + view.lens, view]));
@@ -35,6 +35,10 @@ if (quick.release === catalog.release) {
     const size = dimensions.get(capture.id + '/' + lens);
     if (!size || !size.width || !size.height) throw Error('Missing image dimensions: ' + capture.id + '/' + lens);
     view.width = size.width; view.height = size.height;
+    for (const [extension,bytes] of [['webp',size.imageBytes],['480.webp',size.smallImageBytes],['cloud.gz',size.cloudBytes],['poster.webp',size.posterBytes],['poster-mobile.webp',size.smallPosterBytes]]) {
+      const file = `public/reconstruction/quick/v2/${capture.id}-${lens}.${extension}`;
+      if ((await stat(file)).size !== bytes) throw Error('Display asset size mismatch: ' + file);
+    }
   }
 }
 const embedded = JSON.stringify({config,catalog}).replace(/</g, '\\u003c');

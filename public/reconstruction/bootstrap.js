@@ -1,5 +1,5 @@
 import {assetUrl, readSelection} from './data-utils.mjs';
-import {quickUrl, referenceSources, setReferenceImage} from './image-sources.mjs';
+import {displayUrl, referenceSources, setReferenceImage} from './image-sources.mjs';
 
 // This tiny loader is inlined by the build. It can request the selected image
 // while the main application is still downloading, including hash deep links.
@@ -19,7 +19,8 @@ try {
     const url = new URL(assetUrl(config.assetBaseUrl, path)); url.searchParams.set('v', config.release); return url.href;
   };
   const original = asset(view.image), depth = asset(view.depth);
-  const sources = referenceSources(original, quickUrl(location.href, config.release, capture.id, lens, 'webp'), view.width);
+  const display = extension => displayUrl(location.href, config.release, capture.id, lens, extension);
+  const sources = referenceSources(original, display('webp'), view.width, display('480.webp'));
   const connection = document.createElement('link');
   connection.rel = 'preconnect'; connection.href = new URL(original).origin; document.head.append(connection);
   const preload = document.createElement('link');

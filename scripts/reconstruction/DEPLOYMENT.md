@@ -215,3 +215,33 @@ pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.
 - 上传：https://help.aliyun.com/zh/oss/developer-reference/cp-upload-file
 - 流量风险与监控：https://help.aliyun.com/zh/oss/user-guide/reduce-the-risks-of-unexpectedly-high-fees-caused-by-malicious-access-traffic
 - GitHub Pages：https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+
+
+## v1.0.3 静态展示资源与按需细节
+
+此版本仅随网站发布，OSS 原图、深度图、完整点云和发布目录均保持不变，无需重新上传 OSS。
+
+- `quick/v2/` 为全部 194 个视图生成 480/880 像素 WebP、桌面/手机点云预览图和 6 万点压缩预览；共 970 个资源文件与一份清单。仅从已校验 SHA-256 的脱敏发布目录派生。
+- 参考图优先同源静态 WebP，失败后回退到 OSS WebP 和原图；点击放大仍读取无损原图。深度 PNG 保留原样。
+- 点云静态图使用相同有效点、纵深和取景算法；横屏与手机分别取景。静态预览明确提供“进入三维交互”入口。
+- 默认仅加载一次 6 万点预览，不再自动追加 12 万点文件。手动“加载完整细节”保持观察角度。压缩格式为 SMC2 字节平面＋gzip，所选 XYZRGB 字节完全保留；仍由 Worker 解码，不导出新标定参数。
+- 在支持压缩的浏览器中，新预览失败后依次回退到 v1 小预览与 OSS 预览；不支持解压时直接使用 v1 小预览。v1 资源保留，避免影响旧缓存页面。
+- 构建阶段检查全部 v2 资源与清单中的长度，缺失或不一致则终止。
+
+重建和测试（在 website 目录执行）：
+
+```powershell
+node scripts/reconstruction/build_display_assets.mjs --assets .local-assets/releases/20261210-redacted-v2
+node scripts/reconstruction/test_display_assets.mjs .local-assets/releases/20261210-redacted-v2
+npm run docs:build
+node --test scripts/reconstruction/test_startup.mjs scripts/reconstruction/test_loading.mjs scripts/reconstruction/test_framing.mjs
+```
+
+发布：
+
+```powershell
+pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.0.3.ps1 -Push -DirectNetwork
+```
+
+检查记录见 `PERFORMANCE_v1.0.3.md`。这是本地已验证版本，运行提交脚本并等待 Pages 工作流完成后才会上线。
+OSS 抽查响应没有明确的 Cache-Control；本轮没有修改远程元数据。后续可给不可变版本内的资源补齐 `public,max-age=31536000,immutable`，保留现有 Content-Type 和不设置 Content-Encoding 的约定。

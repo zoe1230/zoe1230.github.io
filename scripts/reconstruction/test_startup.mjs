@@ -5,10 +5,11 @@ import {CloudStartGate} from '../../public/reconstruction/startup-scheduler.mjs'
 import {referenceSources,setReferenceImage} from '../../public/reconstruction/image-sources.mjs';
 
 const original = 'https://zoe1230-reconstruction.oss-cn-hongkong.aliyuncs.com/reconstruction/image.png?v=release';
-const sources = referenceSources(original, 'https://example.com/fallback.webp', 880);
-assert.equal(new URL(sources.src).searchParams.get('x-oss-process'), 'image/resize,w_880,limit_1/format,webp/quality,q_80');
+const sources = referenceSources(original, 'https://example.com/display.webp', 880, 'https://example.com/small.webp');
+assert.equal(sources.src, 'https://example.com/display.webp');
 assert(sources.srcset.includes('480w, ') && sources.srcset.endsWith('880w'));
-assert.equal(new URL(sources.src).searchParams.get('v'), 'release');
+assert.equal(new URL(sources.fallbacks[0]).searchParams.get('v'), 'release');
+assert.equal(new URL(sources.fallbacks[0]).searchParams.get('x-oss-process'), 'image/resize,w_880,limit_1/format,webp/quality,q_80');
 assert.equal(referenceSources('http://127.0.0.1:8896/image.png', 'local.webp').src, 'local.webp');
 assert.equal(referenceSources('https://custom.example/image.png', null).src, 'https://custom.example/image.png');
 function element() {
@@ -17,7 +18,7 @@ function element() {
 }
 const img = element(), outcomes = [];
 setReferenceImage(img, sources, original, ok => outcomes.push(ok));
-img.onerror(); assert.equal(img.src, 'https://example.com/fallback.webp'); assert.equal(img.srcset, undefined);
+img.onerror(); assert.equal(img.src, sources.fallbacks[0]); assert.equal(img.srcset, undefined);
 img.onerror(); assert.equal(img.src, original); img.onerror(); assert.deepEqual(outcomes, [false]);
 assert.equal(img.dataset.originalSrc, original, 'Original link must not contain processing parameters');
 
@@ -57,7 +58,8 @@ for (const url of [
   assert(depth.src.endsWith('depth.png?v=20261210-redacted-v2'));
   assert(!depth.src.includes('x-oss-process'), 'Depth must stay lossless');
   if (url.includes('snow_')) assert(image.src.includes('snow_20261208140844'));
-  if (url.includes('127.0.0.1')) assert(image.src.includes('/quick/v1/') && depth.src.includes('/__assets/'));
-  else assert(new URL(image.src).hostname.includes('.oss-cn-hongkong.aliyuncs.com'));
+  assert(image.src.includes('/quick/v2/'));
+  assert.equal(new URL(image.src).origin,new URL(url).origin,'Reference display image must use the page connection');
+  if (url.includes('127.0.0.1')) assert(depth.src.includes('/__assets/'));
 }
-console.log('PASS: OSS image variants/fallback, deferred WebGL gate, early deep-link images, reserved dimensions and lossless depth');
+console.log('PASS: static responsive images/OSS fallback, deferred WebGL gate, early deep-link images, reserved dimensions and lossless depth');
