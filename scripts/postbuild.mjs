@@ -6,6 +6,7 @@ import {
 } from 'node:fs'
 import { dirname, extname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { packageAssets } from './reconstruction/package_assets.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = resolve(root, '.vitepress/dist')
@@ -69,3 +70,6 @@ for (const name of seriesNames(notesRoot)) {
     console.log(`postbuild: copied ${copied} static assets for ${name}`)
   }
 }
+
+const packed = await packageAssets()
+console.log(`postbuild: reconstruction runtime ${packed.runtimeFiles} files; excluded ${packed.removedFiles} build-only/legacy files (${packed.removedBytes} bytes)`)

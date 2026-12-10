@@ -11,6 +11,12 @@ export function displayUrl(pageUrl, release, captureId, lens, extension) {
   return new URL(`quick/v2/${encodeURIComponent(captureId)}-${lens}.${extension}`, pageUrl).href;
 }
 
+export function depthSources(original, pageUrl, release, captureId, lens) {
+  if (release !== QUICK_RELEASE) return {src:original};
+  return {src:new URL(`quick/depth-v1/${encodeURIComponent(captureId)}-${lens}.webp`, pageUrl).href,
+    fallbacks:[original]};
+}
+
 export function referenceSources(original, fallback, width = 880, small = null) {
   const url = new URL(original);
   let processed = null;
@@ -28,24 +34,4 @@ export function referenceSources(original, fallback, width = 880, small = null) 
     srcset:small && width > 480 ? `${small} 480w, ${fallback} ${Math.min(width,880)}w` : '',
     sizes:small ? IMAGE_SIZES : '', fallbacks:[processed?.src, original].filter(Boolean)};
   return processed || {src:original, srcset:'', sizes:'', fallbacks:[]};
-}
-
-// The same candidates are used by the early preload and the visible image.
-export function setReferenceImage(img, sources, original, onReady = () => {}) {
-  let fallbackIndex = 0;
-  img.classList.remove?.('load-failed');
-  img.dataset.originalSrc = original;
-  img.onload = () => onReady(true);
-  img.onerror = () => {
-    const next = sources.fallbacks[fallbackIndex++];
-    if (next) {
-      img.removeAttribute('srcset'); img.removeAttribute('sizes'); img.src = next;
-    } else {
-      img.classList.add('load-failed'); onReady(false);
-    }
-  };
-  if (sources.srcset) { img.sizes = sources.sizes; img.srcset = sources.srcset; }
-  else { img.removeAttribute('srcset'); img.removeAttribute('sizes'); }
-  if (img.getAttribute('src') !== sources.src) img.src = sources.src;
-  if (img.complete && img.naturalWidth) onReady(true);
 }

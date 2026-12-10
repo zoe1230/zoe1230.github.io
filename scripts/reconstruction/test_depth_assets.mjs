@@ -1,0 +1,30 @@
+import fs from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const site='public/reconstruction';
+const catalog=JSON.parse(await fs.readFile(site+'/catalog.json','utf8'));
+const manifest=JSON.parse(await fs.readFile(site+'/quick/depth-v1/manifest.json','utf8'));
+assert.equal(manifest.release,catalog.release);
+assert.equal(manifest.format,'lossless-webp-rgba-verified');
+const expected=new Map(catalog.captures.flatMap(c=>Object.entries(c.views).map(([lens,v])=>[c.id+'/'+lens,v.depth])));
+assert.equal(manifest.views.length,expected.size);
+let before=0,after=0;
+for(const v of manifest.views){
+ const key=v.id+'/'+v.lens;
+ assert.equal(v.source,expected.get(key),'Missing, extra or duplicate depth view');expected.delete(key);
+ assert.equal(v.file,v.id+'-'+v.lens+'.webp');
+ assert(/^[A-Za-z0-9_-]+-(wide|tele)\.webp$/.test(v.file));
+ const bytes=await fs.readFile(site+'/quick/depth-v1/'+v.file);
+ assert.equal(bytes.length,v.bytes);assert(v.bytes<v.sourceBytes);
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),v.sha256,'Must match pixel-verified output');
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.equal(bytes.subarray(12,16).toString(),'VP8L','Only lossless WebP is allowed');
+ assert.equal(bytes[20],0x2f);
+ const dimensions=bytes.readUInt32LE(21);
+ assert.equal((dimensions&0x3fff)+1,v.width);assert.equal(((dimensions>>>14)&0x3fff)+1,v.height);
+ assert(/^[a-f0-9]{64}$/.test(v.rgbaSha256));assert(/^[a-f0-9]{64}$/.test(v.sourceSha256));
+ before+=v.sourceBytes;after+=v.bytes;
+}
+assert.equal(expected.size,0);
+assert.equal((await fs.readdir(site+'/quick/depth-v1')).filter(f=>f.endsWith('.webp')).length,manifest.views.length);
+console.log(JSON.stringify({status:'passed',depthImages:manifest.views.length,sourceBytes:before,displayBytes:after,savedPercent:100*(1-after/before)}));

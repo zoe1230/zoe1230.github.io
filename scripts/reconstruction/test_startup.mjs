@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {CloudStartGate} from '../../public/reconstruction/startup-scheduler.mjs';
-import {referenceSources,setReferenceImage} from '../../public/reconstruction/image-sources.mjs';
+import {referenceSources,depthSources} from '../../public/reconstruction/image-sources.mjs';
 
 const original = 'https://zoe1230-reconstruction.oss-cn-hongkong.aliyuncs.com/reconstruction/image.png?v=release';
 const sources = referenceSources(original, 'https://example.com/display.webp', 880, 'https://example.com/small.webp');
@@ -12,15 +12,14 @@ assert.equal(new URL(sources.fallbacks[0]).searchParams.get('v'), 'release');
 assert.equal(new URL(sources.fallbacks[0]).searchParams.get('x-oss-process'), 'image/resize,w_880,limit_1/format,webp/quality,q_80');
 assert.equal(referenceSources('http://127.0.0.1:8896/image.png', 'local.webp').src, 'local.webp');
 assert.equal(referenceSources('https://custom.example/image.png', null).src, 'https://custom.example/image.png');
+assert.deepEqual(depthSources(original,'https://example.com/reconstruction/','unknown','scene','tele'),{src:original});
+const depthVariant=depthSources(original,'https://example.com/reconstruction/','20261210-redacted-v2','scene','tele');
+assert.equal(depthVariant.src,'https://example.com/reconstruction/quick/depth-v1/scene-tele.webp');
+assert.deepEqual(depthVariant.fallbacks,[original]);
 function element() {
-  return {dataset:{}, classList:{add(){}}, complete:false, naturalWidth:0,
+  return {dataset:{}, classList:{add(){},remove(){}}, complete:false, naturalWidth:0,
     getAttribute(name){return this[name] || null;}, removeAttribute(name){delete this[name];}};
 }
-const img = element(), outcomes = [];
-setReferenceImage(img, sources, original, ok => outcomes.push(ok));
-img.onerror(); assert.equal(img.src, sources.fallbacks[0]); assert.equal(img.srcset, undefined);
-img.onerror(); assert.equal(img.src, original); img.onerror(); assert.deepEqual(outcomes, [false]);
-assert.equal(img.dataset.originalSrc, original, 'Original link must not contain processing parameters');
 
 const pause = () => new Promise(resolve => setTimeout(resolve, 20));
 let starts = 0; const gate = new CloudStartGate(() => starts++, 5);
@@ -44,22 +43,28 @@ for (const url of [
   'http://127.0.0.1:8896/reconstruction/#scene_028_capture_083/tele',
 ]) {
   const nodes = new Map(['image','depth','result','sceneTitle'].map(id=>[id,element()]));
-  nodes.set('gallery-data', {textContent:data}); const links = [];
-  const context = {window:{}, location:new URL(url), URL, console,
+  nodes.set('gallery-data', {textContent:data}); const links = [], requests=[];
+  const context = {window:{}, location:new URL(url), URL, console, AbortController, clearTimeout, setTimeout, innerWidth:1280, devicePixelRatio:1,
+    fetch:async (url,options)=>{requests.push({url,options});return {ok:true,blob:async()=>new Blob(['image'])};},
     document:{getElementById:id=>nodes.get(id), createElement:element, head:{append:link=>links.push(link)}}};
   vm.runInNewContext(code, context);
   const boot = context.window.reconstructionBoot;
   assert(boot,'Early loader must initialize without fetching config/catalog'); boot.paint();
+  await pause();
   const image = nodes.get('image'), depth = nodes.get('depth');
-  const preload = links.find(link=>link.rel==='preload');
-  assert.equal(preload.href,image.src); assert.equal(preload.imageSrcset || '',image.srcset || '');
+  assert.equal(requests.length,2,'First paint reuses early image/depth requests');
+  assert(requests.every(r=>r.options.signal===boot.images.controller.signal));
+  assert(image.src.startsWith('blob:') && depth.src.startsWith('blob:'));
   assert(image.width>0 && image.height>0,'Image space must be reserved before download');
   assert.equal(nodes.get('result').hidden,false);
-  assert(depth.src.endsWith('depth.png?v=20261210-redacted-v2'));
-  assert(!depth.src.includes('x-oss-process'), 'Depth must stay lossless');
-  if (url.includes('snow_')) assert(image.src.includes('snow_20261208140844'));
-  assert(image.src.includes('/quick/v2/'));
-  assert.equal(new URL(image.src).origin,new URL(url).origin,'Reference display image must use the page connection');
-  if (url.includes('127.0.0.1')) assert(depth.src.includes('/__assets/'));
+  assert(depth.dataset.originalSrc.endsWith('depth.png?v=20261210-redacted-v2'));
+  assert(!depth.dataset.originalSrc.includes('x-oss-process'), 'Depth must stay lossless');
+  if (url.includes('snow_')) assert(requests[0].url.includes('snow_20261208140844'));
+  assert(requests[0].url.includes('/quick/v2/'));
+  assert(requests[1].url.includes('/quick/depth-v1/'));
+  assert.equal(new URL(requests[1].url).origin,new URL(url).origin,'Lossless depth reuses the page connection');
+  assert.equal(new URL(requests[0].url).origin,new URL(url).origin,'Reference display image must use the page connection');
+  if (url.includes('127.0.0.1')) assert(depth.dataset.originalSrc.includes('/__assets/'));
+  boot.images.dispose();assert(requests.every(r=>r.options.signal.aborted));
 }
 console.log('PASS: static responsive images/OSS fallback, deferred WebGL gate, early deep-link images, reserved dimensions and lossless depth');

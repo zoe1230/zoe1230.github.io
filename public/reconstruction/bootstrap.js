@@ -1,5 +1,6 @@
+import {SceneImages,chooseImageSource} from './scene-images.mjs';
 import {assetUrl, readSelection} from './data-utils.mjs';
-import {displayUrl, referenceSources, setReferenceImage} from './image-sources.mjs';
+import {displayUrl, referenceSources, depthSources} from './image-sources.mjs';
 
 // This tiny loader is inlined by the build. It can request the selected image
 // while the main application is still downloading, including hash deep links.
@@ -21,20 +22,19 @@ try {
   const original = asset(view.image), depth = asset(view.depth);
   const display = extension => displayUrl(location.href, config.release, capture.id, lens, extension);
   const sources = referenceSources(original, display('webp'), view.width, display('480.webp'));
+  const depthDisplay = depthSources(depth, location.href, config.release, capture.id, lens);
   const connection = document.createElement('link');
   connection.rel = 'preconnect'; connection.href = new URL(original).origin; document.head.append(connection);
-  const preload = document.createElement('link');
-  preload.rel = 'preload'; preload.as = 'image'; preload.href = sources.src; preload.fetchPriority = 'high';
-  if (sources.srcset) { preload.imageSrcset = sources.srcset; preload.imageSizes = sources.sizes; }
-  document.head.append(preload);
-  window.reconstructionBoot = {config, catalog, paint() {
+  const images = new SceneImages(); images.begin(capture.id+'/'+lens);
+  images.request(chooseImageSource(sources),'high'); images.request(depthDisplay.src);
+  window.reconstructionBoot = {config, catalog, images, paint() {
     const image = document.getElementById('image'), depthImage = document.getElementById('depth');
     document.getElementById('result').hidden = false;
     document.getElementById('sceneTitle').textContent = scene.name;
     for (const img of [image, depthImage]) { img.width = view.width || 880; img.height = view.height || 832; }
     image.alt = scene.name + ' · 参考图像'; depthImage.alt = scene.name + ' · 深度图';
-    setReferenceImage(image, sources, original);
-    depthImage.dataset.originalSrc = depth; depthImage.src = depth;
+    images.load(image,sources,original,()=>{},'high');
+    images.load(depthImage,depthDisplay,depth);
   }};
 } catch (error) {
   // The main app retains its ordinary config/catalog path as a recovery path.

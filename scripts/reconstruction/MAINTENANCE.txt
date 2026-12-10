@@ -1,5 +1,11 @@
 # 阿里云 OSS 配置与长期维护
 
+导航加载优化（2026-12-11）：当前导航使用 thumbnails/v2 的 196×136 WebP，最多两张并发，滚动停稳后调度，离开可视区的未完成请求会取消。旧 JPEG 保留在源码中，但不再进入发布包；旧页面需刷新。重新生成：node scripts/reconstruction/build_navigation_assets.mjs --assets .local-assets/releases/20261210-redacted-v2。仅在脱敏源成果变化时重新生成，不需要每次构建都编码。
+
+参考图、深度图与静态点云预览由 scene-images.mjs 按场景统一取消，首屏早期加载和应用复用同一组请求。参考图仍为 480/880 WebP，深度展示图使用像素一致的无损 WebP，原 PNG 查看入口与 PLY 保留。导航实验见 PERFORMANCE_v1.0.6.md，深度图评估见 IMAGE_OPTIMIZATION_20261211.md。
+
+构建收尾使用 package_assets.mjs 从资源清单生成运行文件白名单，清理 .vitepress/dist/reconstruction 中的构建源码、原始依赖、旧 JPEG 和构建清单。保留 bundle、Worker、配置目录、许可及所有仍使用的媒体/点云回退；不会删除 public 中的源文件。修改资源路径后需同步白名单并执行 test_package_assets.mjs。清理统计见 CLEANUP_v1.0.6.md。
+
 本次正式部署的精确 Bucket、路径、Referer/CORS 配置和本机发布命令见同目录 DEPLOYMENT.md。
 
 网站代码与点云资源分开发布。无需购买 ECS。GitHub Pages 托管页面及小型快速预览；OSS 托管原图、深度图、轻量预览和完整 PLY。正式站参考图优先使用随 Pages 发布的 480/880 像素静态 WebP；OSS 图片处理与原图仅作失败回退。当前页面不展示具体技术路线。
@@ -145,7 +151,12 @@
 
 ## 当前展示资源维护（v1.0.5）
 
-当前发布只保留 quick/v2 的四种 WebP、quick/stream-v1 渐进点云和 quick/v1 的兼容 .bin 点云。
+当前发布保留 quick/v2 的四种 WebP、quick/depth-v1 无损深度图、quick/stream-v1 渐进点云和 quick/v1 的兼容 .bin 点云。
 不要恢复旧 quick/v1 WebP 或 quick/v2 整包 .cloud.gz；构建会拒绝这些重复文件。
 渐进生成器已改为直接读取并校验 .local-assets/releases/20261210-redacted-v2，可独立于 WebP 生成器运行。
 完整重建命令和发布入口以 DEPLOYMENT.md 的 v1.0.5 章节为准，历史版本章节不代表当前文件布局。
+
+深度图新增资源约 8.09 MB；原始 PNG 保留在 OSS 供放大查看及失败回退。参考图维持 480/880 两档。
+运行 node scripts/reconstruction/build_depth_assets.mjs 从校验过的公开脱敏 PNG 重建无损 WebP，每张必须通过 RGBA 字节一致性校验。
+构建自动执行 test_depth_assets.mjs 检查 194 张图的来源清单、大小、指纹和无损格式；无需在 GitHub Actions 安装 FFmpeg。
+本轮参考图候选、深度图收益及验证边界见 IMAGE_OPTIMIZATION_20261211.md。

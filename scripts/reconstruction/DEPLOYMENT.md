@@ -292,3 +292,15 @@ pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.
 ```
 
 体积和校验记录见 `CLEANUP_v1.0.5.md`。执行成功并等待 Pages 工作流完成后，线上才会更新。
+
+## v1.0.6 当前发布补充
+
+包含导航按需加载、场景切换取消、深度图无损 WebP，以及按运行资源白名单自动精简发布包。当前入口以本节为准，前文保留历史说明；不需要重新上传 OSS。
+
+```powershell
+pwsh -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.0.6.ps1 -Push
+```
+
+构建会保留 Git 中的可维护源码，只精简 dist 输出；新媒体/Worker 路径需同步 scripts/reconstruction/package_assets.mjs。发布脚本构建后执行 test_package_assets.mjs 验证保留资源。
+
+详细变化、包大小和旧页面刷新提示见 CLEANUP_v1.0.6.md；深度图像素一致性与性能边界见 IMAGE_OPTIMIZATION_20261211.md。

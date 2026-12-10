@@ -1,16 +1,20 @@
+import {SceneImages} from './scene-images.mjs';
+import {ThumbnailLoader} from './thumbnail-loader.mjs';
 import {setupImageViewer} from './image-viewer.js?v=8';
 import {filterCaptures,readSelection,assetUrl} from './data-utils.mjs';
 import {cachedCloud,getCloud} from './cloud-loader.mjs';
 import {getStreamCloud} from './cloud-stream.mjs';
-import {quickUrl,displayUrl,referenceSources,setReferenceImage} from './image-sources.mjs';
+import {quickUrl,displayUrl,referenceSources,depthSources} from './image-sources.mjs';
 import {CloudStartGate,yieldToBrowser} from './startup-scheduler.mjs';
 import {startPerformanceDebug} from './performance-debug.mjs';
 const $ = id => document.getElementById(id);
 const debug = startPerformanceDebug();
+const sceneImages = window.reconstructionBoot?.images || new SceneImages();
 let catalog, config, sceneMap, current, lens = 'tele', matches = [], groups = [];
 let viewer = null, viewerPromise = null, revision = 0, controller = null, timer;
 const remembered = new Map();
-let thumbnailObserver = null, thumbnailGeneration = 0, imageWaitTimer;
+let imageWaitTimer;
+const thumbnails = new ThumbnailLoader($('sceneList'));
 const cloudGate = new CloudStartGate(() => { void load(false); });
 const stageObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   cloudGate.update({near:entries.some(entry => entry.isIntersecting)});
@@ -45,9 +49,9 @@ function preferred(scene) {
   const items = records(scene);
   return items.find(c => c.id === remembered.get(scene)) || items.find(c => !c.snow) || items[0];
 }
-function thumbUrl(c) { return `thumbnails/${encodeURIComponent(c.id)}-${lens}.jpg?v=${encodeURIComponent(config.release)}`; }
+function thumbUrl(c) { return `thumbnails/v2/${encodeURIComponent(c.id)}-${lens}.webp?v=${encodeURIComponent(config.release)}`; }
 function renderThumbnails() {
-  thumbnailObserver?.disconnect(); const generation = ++thumbnailGeneration;
+  thumbnails.reset();
   $('sceneList').replaceChildren(...groups.map(s => {
     const c = preferred(s.id), button = document.createElement('button');
     button.className = 'scene-thumb'; button.dataset.scene = s.id;
@@ -63,19 +67,7 @@ function renderThumbnails() {
     button.onclick = () => show(preferred(s.id));
     return button;
   }));
-  requestAnimationFrame(() => {
-    if (generation !== thumbnailGeneration) return;
-    if (!('IntersectionObserver' in window)) {
-      for (const img of $('sceneList').querySelectorAll('img')) img.src = img.dataset.src;
-      return;
-    }
-    thumbnailObserver = new IntersectionObserver(entries => {
-      for (const entry of entries) if (entry.isIntersecting) {
-        entry.target.src = entry.target.dataset.src; thumbnailObserver.unobserve(entry.target);
-      }
-    }, {root:$('sceneList'), rootMargin:'0px 100px', threshold:0.01});
-    for (const img of $('sceneList').querySelectorAll('img')) thumbnailObserver.observe(img);
-  });
+  thumbnails.refresh();
 }
 function revealThumbnail(button) {
   const strip = $('sceneList');
@@ -98,6 +90,7 @@ function list() {
 }
 function show(c, writeHash = true) {
   cloudGate.reset(); clearTimeout(imageWaitTimer);
+  sceneImages.begin(c ? c.id + '/' + lens : 'empty');
   revision++; controller?.abort(); controller = null; viewer?.clear(); status('');
   current = c; $('result').hidden = !c; $('controls').disabled = true;
   $('cover').hidden = false; $('loadCloud').disabled = false;
@@ -107,13 +100,12 @@ function show(c, writeHash = true) {
   if (!c) { $('scenePosition').textContent = '0 / 0'; $('capture').replaceChildren(); $('position').textContent = ''; return; }
   remembered.set(c.scene, c.id);
   const scene = sceneMap.get(c.scene), view = c.views[lens], siblings = records(c.scene);
-  const poster = $('cloudPoster'), posterUrl = displayAsset(c,lens,'poster.webp');
-  poster.hidden = true; poster.removeAttribute('src');
-  const mobilePoster = displayAsset(c,lens,'poster-mobile.webp');
-  if(mobilePoster) $('cloudPosterSmall').srcset=mobilePoster; else $('cloudPosterSmall').removeAttribute('srcset');
-  poster.onload = () => { if (poster.getAttribute('src') === posterUrl) poster.hidden = false; };
-  poster.onerror = () => { poster.hidden = true; };
-  if (posterUrl) { poster.alt = scene.name + ' · 静态点云预览'; poster.src = posterUrl; }
+  const poster = $('cloudPoster'), posterUrl = displayAsset(c,lens,innerWidth <= 700 ? 'poster-mobile.webp' : 'poster.webp');
+  poster.hidden = true; $('cloudPosterSmall').removeAttribute('srcset');
+  if (posterUrl) {
+    poster.alt = scene.name + ' · 静态点云预览';
+    sceneImages.load(poster,{src:posterUrl},posterUrl,ok=>{poster.hidden=!ok;},'low');
+  }
   $('sceneSelect').value = c.scene;
   $('scenePosition').textContent = `${groups.findIndex(s => s.id === c.scene) + 1} / ${groups.length}`;
   for (const button of $('sceneList').children) {
@@ -121,10 +113,11 @@ function show(c, writeHash = true) {
     button.setAttribute('aria-current', String(active));
     if (active) {
       const img = button.querySelector('img'); img.dataset.src = thumbUrl(c);
-      if (img.hasAttribute('src')) img.src = img.dataset.src;
+      // Refresh the selected capture through the cancellable thumbnail queue.
       revealThumbnail(button);
     }
   }
+  thumbnails.refresh();
   $('sceneTitle').textContent = scene.name;
   $('capture').replaceChildren(...siblings.map(r => new Option(caption(r), r.id)));
   $('capture').value = c.id;
@@ -140,18 +133,14 @@ function show(c, writeHash = true) {
     img.dataset.originalSrc = original;
     if (id === 'image' && ready) {
       const selectedId = c.id, selectedLens = lens;
-      setReferenceImage(img, referenceSources(original, displayAsset(c, lens, 'webp'), view.width, displayAsset(c,lens,'480.webp')), original, success => {
+      sceneImages.load(img, referenceSources(original, displayAsset(c, lens, 'webp'), view.width, displayAsset(c,lens,'480.webp')), original, success => {
         if (current?.id !== selectedId || lens !== selectedLens) return;
         clearTimeout(imageWaitTimer); cloudGate.update({imageReady:true});
-        debug('reference-image-ready', {success, source:img.currentSrc});
-      });
+        debug('reference-image-ready', {success, source:img.dataset.displaySrc});
+      }, 'high');
       continue;
     }
-    img.onerror = () => {
-      if (original && img.src !== original) { img.src = original; return; }
-      img.classList.add('load-failed'); img.alt = label + '暂时不可用';
-    };
-    if (ready) { if (img.getAttribute('src') !== original) img.src = original; }
+    if (ready) sceneImages.load(img,depthSources(original,location.href,config.release,c.id,lens),original,ok=>{if(!ok)img.alt=label+'暂时不可用';});
     else img.removeAttribute('src');
   }
   $('download').removeAttribute('href'); if (ready) $('download').href = asset(view.cloud);
@@ -299,7 +288,8 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') { e.preventDefault(); stepScene(1); }
   if (e.key === 'ArrowLeft') { e.preventDefault(); stepScene(-1); }
 });
-window.addEventListener('pagehide', () => { cloudGate.dispose(); clearTimeout(imageWaitTimer); stageObserver?.disconnect(); thumbnailObserver?.disconnect(); controller?.abort(); viewer?.dispose(); });
+window.addEventListener('pagehide', () => { cloudGate.dispose(); clearTimeout(imageWaitTimer); stageObserver?.disconnect(); thumbnails.dispose(); sceneImages.dispose(); controller?.abort(); viewer?.dispose(); });
+window.addEventListener('pageshow', event => { if(event.persisted) location.reload(); });
 try {
   if (window.reconstructionBoot) {
     ({config,catalog} = window.reconstructionBoot);

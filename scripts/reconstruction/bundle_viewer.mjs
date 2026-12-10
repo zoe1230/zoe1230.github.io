@@ -1,5 +1,7 @@
 import {build} from 'esbuild';
 import {readFile, writeFile, stat, readdir} from 'node:fs/promises';
+// Validate the complete pixel-verified depth set before producing publishable HTML.
+await import('./test_depth_assets.mjs');
 // Fail before bundling if retired display resources are accidentally restored.
 for(const [directory,suffix] of [['v1','.webp'],['v2','.cloud.gz']]) {
   if((await readdir('public/reconstruction/quick/'+directory)).some(name=>name.endsWith(suffix))) throw Error('Retired assets found in quick/'+directory);
@@ -32,6 +34,12 @@ const bootstrap = await build({
 });
 const config = JSON.parse(await readFile('public/reconstruction/config.json', 'utf8'));
 const catalog = JSON.parse(await readFile('public/reconstruction/catalog.json', 'utf8'));
+const navigation = JSON.parse(await readFile('public/reconstruction/thumbnails/v2/manifest.json','utf8'));
+if(navigation.release !== catalog.release || navigation.views.length !== catalog.captures.length * 2) throw Error('Navigation release mismatch');
+for(const view of navigation.views) {
+  if(!/^[A-Za-z0-9_-]+-(wide|tele)\.webp$/.test(view.file)) throw Error('Invalid navigation filename');
+  if((await stat('public/reconstruction/thumbnails/v2/'+view.file)).size !== view.bytes) throw Error('Incomplete navigation image: '+view.file);
+}
 const quick = JSON.parse(await readFile('public/reconstruction/quick/v2/manifest.json', 'utf8'));
 const stream = JSON.parse(await readFile('public/reconstruction/quick/stream-v1/manifest.json','utf8'));
 const fallback = JSON.parse(await readFile('public/reconstruction/quick/v1/manifest.json','utf8'));

@@ -1,0 +1,1366 @@
+{
+  "release": "20261210-redacted-v2",
+  "width": 196,
+  "height": 136,
+  "quality": 64,
+  "views": [
+    {
+      "id": "scene_001_capture_001",
+      "lens": "wide",
+      "file": "scene_001_capture_001-wide.webp",
+      "bytes": 4608,
+      "sha256": "218fe8e8a94a3139b5bfa47f00353fa11a3c89ed0951a0ef353cc5b3da0d690a"
+    },
+    {
+      "id": "scene_001_capture_001",
+      "lens": "tele",
+      "file": "scene_001_capture_001-tele.webp",
+      "bytes": 4560,
+      "sha256": "e5ee5a6beb85b0eb0fafd0fd5fae250d8430437a6bdb545cbb2203cdd81ed6b3"
+    },
+    {
+      "id": "scene_001_capture_003",
+      "lens": "wide",
+      "file": "scene_001_capture_003-wide.webp",
+      "bytes": 5716,
+      "sha256": "620d6d03ab871a498707d6a5b42a22e5feb99801df1a36b57784f7948d5964b0"
+    },
+    {
+      "id": "scene_001_capture_003",
+      "lens": "tele",
+      "file": "scene_001_capture_003-tele.webp",
+      "bytes": 7180,
+      "sha256": "70ec1ac7debf83ad44bdfc1c0465ab338ec927f3d06e4e0a9caf1fd66f1681c7"
+    },
+    {
+      "id": "scene_002_capture_006",
+      "lens": "wide",
+      "file": "scene_002_capture_006-wide.webp",
+      "bytes": 4316,
+      "sha256": "a76b641e5fb37cbb2f221252af6494f09f626f4d36432f8950258e12a34617f9"
+    },
+    {
+      "id": "scene_002_capture_006",
+      "lens": "tele",
+      "file": "scene_002_capture_006-tele.webp",
+      "bytes": 5278,
+      "sha256": "1928ffb21d5b4f1a6aa69eedfa4e3d890005ee9dadb33e61abeb99d0638d0db9"
+    },
+    {
+      "id": "scene_003_capture_007",
+      "lens": "wide",
+      "file": "scene_003_capture_007-wide.webp",
+      "bytes": 3376,
+      "sha256": "041995d9b9f5328a35ca4949177f59d88fd7dc5793c98f1cbad77084bf6eb7ae"
+    },
+    {
+      "id": "scene_003_capture_007",
+      "lens": "tele",
+      "file": "scene_003_capture_007-tele.webp",
+      "bytes": 4316,
+      "sha256": "bfa406469a8f568f02165520df37f34470b117a1730f732b3add292a94b2f4bb"
+    },
+    {
+      "id": "scene_003_capture_008",
+      "lens": "wide",
+      "file": "scene_003_capture_008-wide.webp",
+      "bytes": 3206,
+      "sha256": "9596339cfba0552ce1ad5cfa6c263a25fe04e95036e744ffcdb25092ff68ca4e"
+    },
+    {
+      "id": "scene_003_capture_008",
+      "lens": "tele",
+      "file": "scene_003_capture_008-tele.webp",
+      "bytes": 4960,
+      "sha256": "f764b2ac618f10c479f21e205c88c55545165cd5ecd471d37c96e098528c262c"
+    },
+    {
+      "id": "scene_004_capture_011",
+      "lens": "wide",
+      "file": "scene_004_capture_011-wide.webp",
+      "bytes": 2948,
+      "sha256": "67d68ae8dc545131ec0f50ca22c17ef631475a20caed289488d777545177e67a"
+    },
+    {
+      "id": "scene_004_capture_011",
+      "lens": "tele",
+      "file": "scene_004_capture_011-tele.webp",
+      "bytes": 3138,
+      "sha256": "dc19d73bfffe38c416430f4d43232a5709caa2731071ab9b4391931145c6f57c"
+    },
+    {
+      "id": "scene_004_capture_013",
+      "lens": "wide",
+      "file": "scene_004_capture_013-wide.webp",
+      "bytes": 2830,
+      "sha256": "35f8ae724384a885d71497168c93973149ae613c3861c4a3a597316046d8053f"
+    },
+    {
+      "id": "scene_004_capture_013",
+      "lens": "tele",
+      "file": "scene_004_capture_013-tele.webp",
+      "bytes": 2976,
+      "sha256": "9b6fc4ccdf0d0c40275649cc37d3b8aa4aa3958d8bc92f2efcf7a4cafc1774eb"
+    },
+    {
+      "id": "scene_005_capture_021",
+      "lens": "wide",
+      "file": "scene_005_capture_021-wide.webp",
+      "bytes": 3428,
+      "sha256": "348758ee82a83b5fe2907891415cd16e241b44530b0a4c83dba1dd0e316b832f"
+    },
+    {
+      "id": "scene_005_capture_021",
+      "lens": "tele",
+      "file": "scene_005_capture_021-tele.webp",
+      "bytes": 3646,
+      "sha256": "dc47c4e1a0381ebf709941ea568e757267aab280568733cbba82bc2ebdb6e747"
+    },
+    {
+      "id": "scene_005_capture_022",
+      "lens": "wide",
+      "file": "scene_005_capture_022-wide.webp",
+      "bytes": 3476,
+      "sha256": "16df1dc07901f690b2b15607def393fb5a9ea5fc74cc8ce388e54f903eb4cabc"
+    },
+    {
+      "id": "scene_005_capture_022",
+      "lens": "tele",
+      "file": "scene_005_capture_022-tele.webp",
+      "bytes": 3684,
+      "sha256": "bc3e4ba04af96c577bce3e58f064c1235875e800952215b46f07b4a0a2f154fd"
+    },
+    {
+      "id": "scene_006_capture_023",
+      "lens": "wide",
+      "file": "scene_006_capture_023-wide.webp",
+      "bytes": 2566,
+      "sha256": "6461c9beef0ab7aab40c86b2468f81c9321f4b373e750a259352b0245f71c920"
+    },
+    {
+      "id": "scene_006_capture_023",
+      "lens": "tele",
+      "file": "scene_006_capture_023-tele.webp",
+      "bytes": 3194,
+      "sha256": "ddbee63c2da2343a5d7bec92ae10285d53ecfe071d326189e79c83b4e6555494"
+    },
+    {
+      "id": "scene_007_capture_024",
+      "lens": "wide",
+      "file": "scene_007_capture_024-wide.webp",
+      "bytes": 4390,
+      "sha256": "3835c49e29f60f1c4c3cd20df261d533b6a8c1a4df5256b8fa0df1f5b6447d03"
+    },
+    {
+      "id": "scene_007_capture_024",
+      "lens": "tele",
+      "file": "scene_007_capture_024-tele.webp",
+      "bytes": 4244,
+      "sha256": "ea83f66758bce000030a120b3f9d525adf39d47811e711725e33434ea6849aea"
+    },
+    {
+      "id": "scene_007_capture_025",
+      "lens": "wide",
+      "file": "scene_007_capture_025-wide.webp",
+      "bytes": 4654,
+      "sha256": "9924e516c202a3dfecec8e73599c0b3fdac2bac0bd21630218dd732552e0ea01"
+    },
+    {
+      "id": "scene_007_capture_025",
+      "lens": "tele",
+      "file": "scene_007_capture_025-tele.webp",
+      "bytes": 5482,
+      "sha256": "6e866d590581bacfc1e088bfc7dd4d462ec8332a5a2871c71b7ed7f106013613"
+    },
+    {
+      "id": "scene_008_capture_034",
+      "lens": "wide",
+      "file": "scene_008_capture_034-wide.webp",
+      "bytes": 3932,
+      "sha256": "98380bb09001e4133c8ccb4f9941a3fec2c849d9bd1b98863ea9c9882ad7cfed"
+    },
+    {
+      "id": "scene_008_capture_034",
+      "lens": "tele",
+      "file": "scene_008_capture_034-tele.webp",
+      "bytes": 4328,
+      "sha256": "646846f8dc60e05f191842e48a90cfb9116402d039bd2f5a95ef3b5d4279cb26"
+    },
+    {
+      "id": "scene_009_20261204140946",
+      "lens": "wide",
+      "file": "scene_009_20261204140946-wide.webp",
+      "bytes": 4134,
+      "sha256": "4cac70357bc924697db7a32951c20f773ad071a3fe4df2c8d5659148d5074625"
+    },
+    {
+      "id": "scene_009_20261204140946",
+      "lens": "tele",
+      "file": "scene_009_20261204140946-tele.webp",
+      "bytes": 4462,
+      "sha256": "dc9d8ada82549519f1ea72e75cd4b146b6bd070281563db8c7e2613c28941886"
+    },
+    {
+      "id": "scene_009_capture_035",
+      "lens": "wide",
+      "file": "scene_009_capture_035-wide.webp",
+      "bytes": 4390,
+      "sha256": "8a4ff4fb18e6e81c2c0f8a367232a958690263013896749a9e615b81f9097f3e"
+    },
+    {
+      "id": "scene_009_capture_035",
+      "lens": "tele",
+      "file": "scene_009_capture_035-tele.webp",
+      "bytes": 4862,
+      "sha256": "20c80b03f54fbe991b3acb4747ac74e8eb6aefb9f33b62654f381eb9ab3fe0ab"
+    },
+    {
+      "id": "scene_009_capture_037",
+      "lens": "wide",
+      "file": "scene_009_capture_037-wide.webp",
+      "bytes": 5244,
+      "sha256": "070b9f5d5e645fc418b4f99e0b258defc7c4b98c2faa323312e17f2e85882fef"
+    },
+    {
+      "id": "scene_009_capture_037",
+      "lens": "tele",
+      "file": "scene_009_capture_037-tele.webp",
+      "bytes": 5746,
+      "sha256": "016ab4aa6321cbf9bdfed2ac9f7ccfb819441dde99cda4ba895c9ecfa84e4224"
+    },
+    {
+      "id": "scene_010_capture_039",
+      "lens": "wide",
+      "file": "scene_010_capture_039-wide.webp",
+      "bytes": 3534,
+      "sha256": "788792e916fd1478fd9a8080796bb1dc68b434c046cad7c8ff6c5168dd5c7a3c"
+    },
+    {
+      "id": "scene_010_capture_039",
+      "lens": "tele",
+      "file": "scene_010_capture_039-tele.webp",
+      "bytes": 4088,
+      "sha256": "de7c359e1c81a89842d0add7610b37b1169a92534238968c6400543da9f3e793"
+    },
+    {
+      "id": "scene_011_capture_040",
+      "lens": "wide",
+      "file": "scene_011_capture_040-wide.webp",
+      "bytes": 2952,
+      "sha256": "932cf4f6e8dbc83859eba2afae723a1e306af18624c474bb79ae4b5be60d1637"
+    },
+    {
+      "id": "scene_011_capture_040",
+      "lens": "tele",
+      "file": "scene_011_capture_040-tele.webp",
+      "bytes": 4066,
+      "sha256": "955478f3de2ecd011bca2f39d672f671cb5aa0d91e72effb8072319e7163725c"
+    },
+    {
+      "id": "scene_011_capture_041",
+      "lens": "wide",
+      "file": "scene_011_capture_041-wide.webp",
+      "bytes": 4418,
+      "sha256": "35436927540ee94e2f888cdf5cd53bd23ac9f33969e217570792635a3b738392"
+    },
+    {
+      "id": "scene_011_capture_041",
+      "lens": "tele",
+      "file": "scene_011_capture_041-tele.webp",
+      "bytes": 5558,
+      "sha256": "b4df39636a2af0034c8df9203abdf1b4ee5cb8e2d036c046f84f8e21e478e4f4"
+    },
+    {
+      "id": "scene_012_capture_044",
+      "lens": "wide",
+      "file": "scene_012_capture_044-wide.webp",
+      "bytes": 4100,
+      "sha256": "bac93352a32f16ea9db254789b81c88bc4e208337825df1060a1d377552a6287"
+    },
+    {
+      "id": "scene_012_capture_044",
+      "lens": "tele",
+      "file": "scene_012_capture_044-tele.webp",
+      "bytes": 4600,
+      "sha256": "18e04ea0a177c44c04a281eac10c4f1250e364f83ce987f70711a737fc788ddf"
+    },
+    {
+      "id": "scene_013_capture_045",
+      "lens": "wide",
+      "file": "scene_013_capture_045-wide.webp",
+      "bytes": 3226,
+      "sha256": "1bbb851455638f8093b52bcc385af89086f23e30d69ec00886fa3ab450b4e0bb"
+    },
+    {
+      "id": "scene_013_capture_045",
+      "lens": "tele",
+      "file": "scene_013_capture_045-tele.webp",
+      "bytes": 3764,
+      "sha256": "3a15c24b3e6d2e557ec8984f804188e045ae67f3aced67127c6add8bcb7c45a3"
+    },
+    {
+      "id": "scene_013_capture_046",
+      "lens": "wide",
+      "file": "scene_013_capture_046-wide.webp",
+      "bytes": 4170,
+      "sha256": "f93b178a938126abe34e89f0bc604fa26ddff1c660106060399f66a7213099f1"
+    },
+    {
+      "id": "scene_013_capture_046",
+      "lens": "tele",
+      "file": "scene_013_capture_046-tele.webp",
+      "bytes": 5494,
+      "sha256": "3f0488b21b66030003fb584322191ad16e7f1479983e4fc5420e57b1c1e8d9c0"
+    },
+    {
+      "id": "scene_014_capture_049",
+      "lens": "wide",
+      "file": "scene_014_capture_049-wide.webp",
+      "bytes": 3122,
+      "sha256": "f884a71af143803ffee42c5f99ec3a45ec9fe0dae7eb08bbf349db97038ec6df"
+    },
+    {
+      "id": "scene_014_capture_049",
+      "lens": "tele",
+      "file": "scene_014_capture_049-tele.webp",
+      "bytes": 2992,
+      "sha256": "a7f90dd7794e14f282b3abd219f45659d6155f030a4cdb7eed21a33189cfcd1f"
+    },
+    {
+      "id": "scene_014_capture_051",
+      "lens": "wide",
+      "file": "scene_014_capture_051-wide.webp",
+      "bytes": 3926,
+      "sha256": "70392b9484216a29343daa43ede44c3eac18cbfe40f5ed9f90840b199f11f526"
+    },
+    {
+      "id": "scene_014_capture_051",
+      "lens": "tele",
+      "file": "scene_014_capture_051-tele.webp",
+      "bytes": 3920,
+      "sha256": "856c8c13c75089551d83859aa32ecae986e0437ff9e7d0f11743ef676d743487"
+    },
+    {
+      "id": "scene_015_capture_053",
+      "lens": "wide",
+      "file": "scene_015_capture_053-wide.webp",
+      "bytes": 3684,
+      "sha256": "eed37e55ccc720f2d467e08cd7da290d99a6a62bac45ad796d9dc02855e7d073"
+    },
+    {
+      "id": "scene_015_capture_053",
+      "lens": "tele",
+      "file": "scene_015_capture_053-tele.webp",
+      "bytes": 3640,
+      "sha256": "247d60e7a834ba4f88ef016d951c74cc7db68d10e83a64ba1dfbbf6affb2d2e1"
+    },
+    {
+      "id": "scene_015_capture_055",
+      "lens": "wide",
+      "file": "scene_015_capture_055-wide.webp",
+      "bytes": 3854,
+      "sha256": "e1afb996952617b2e88d200594885aa3f2ab3a9df5df8755525dfc6dc9d89f1d"
+    },
+    {
+      "id": "scene_015_capture_055",
+      "lens": "tele",
+      "file": "scene_015_capture_055-tele.webp",
+      "bytes": 3798,
+      "sha256": "5f26f872a169c42f91691f9d8f3155c4b0bac14fba69b48ae14cefafcb8c043c"
+    },
+    {
+      "id": "scene_016_capture_057",
+      "lens": "wide",
+      "file": "scene_016_capture_057-wide.webp",
+      "bytes": 4994,
+      "sha256": "ed0a6d2d9258770f2420b98d9475662163e6a2449c4cba09e6206bf13d48eecc"
+    },
+    {
+      "id": "scene_016_capture_057",
+      "lens": "tele",
+      "file": "scene_016_capture_057-tele.webp",
+      "bytes": 4214,
+      "sha256": "6ff6e52a2401cd961c9d3865bb9ae6cfd90305fdce32b605198bfcffe380a255"
+    },
+    {
+      "id": "scene_016_capture_058",
+      "lens": "wide",
+      "file": "scene_016_capture_058-wide.webp",
+      "bytes": 4208,
+      "sha256": "17657b23af280f38ae006791b2f4e926db184885277feee6c1a9dd5dc5ed18c0"
+    },
+    {
+      "id": "scene_016_capture_058",
+      "lens": "tele",
+      "file": "scene_016_capture_058-tele.webp",
+      "bytes": 3882,
+      "sha256": "094c597a9e56c2d7594d9aba1f8b6d37df0cbe703fe03aa9bff1c49ec1b6ad72"
+    },
+    {
+      "id": "scene_016_capture_059",
+      "lens": "wide",
+      "file": "scene_016_capture_059-wide.webp",
+      "bytes": 4296,
+      "sha256": "5db882288d42e1415cf7e4d508eff01d712aa357d13b72e1ea0fab6951c3be37"
+    },
+    {
+      "id": "scene_016_capture_059",
+      "lens": "tele",
+      "file": "scene_016_capture_059-tele.webp",
+      "bytes": 4002,
+      "sha256": "65c2df86c132ea89332e40970392cb966bdad605bf0f9efb67784a11e691bef5"
+    },
+    {
+      "id": "scene_017_capture_060",
+      "lens": "wide",
+      "file": "scene_017_capture_060-wide.webp",
+      "bytes": 4512,
+      "sha256": "e05c0dfb8c956343a8b43cfbe7e3c17460f15ae9d84e2c78610cef9316aa583a"
+    },
+    {
+      "id": "scene_017_capture_060",
+      "lens": "tele",
+      "file": "scene_017_capture_060-tele.webp",
+      "bytes": 5242,
+      "sha256": "5d712b10784239a6f2d143f4b89777391096e78b51210efebb1e68c5550b69d0"
+    },
+    {
+      "id": "scene_018_capture_061",
+      "lens": "wide",
+      "file": "scene_018_capture_061-wide.webp",
+      "bytes": 3620,
+      "sha256": "5bee715efb84c4e37804eda65e5fa6b969e4afbd5597d03449d64149b8d924ff"
+    },
+    {
+      "id": "scene_018_capture_061",
+      "lens": "tele",
+      "file": "scene_018_capture_061-tele.webp",
+      "bytes": 4046,
+      "sha256": "2abd4de63f527667a2b2069c344c94bc56c2021c2537f6103dd24cc988331171"
+    },
+    {
+      "id": "scene_019_capture_062",
+      "lens": "wide",
+      "file": "scene_019_capture_062-wide.webp",
+      "bytes": 2662,
+      "sha256": "e67aba0aa05b87902c594f3394517190c01de855294dbf6aed68997be0ca60cb"
+    },
+    {
+      "id": "scene_019_capture_062",
+      "lens": "tele",
+      "file": "scene_019_capture_062-tele.webp",
+      "bytes": 2610,
+      "sha256": "8481a7b8db752f9e204c5625afa9e9aabf4f403376fe0289816236053b256c9a"
+    },
+    {
+      "id": "scene_019_capture_064",
+      "lens": "wide",
+      "file": "scene_019_capture_064-wide.webp",
+      "bytes": 2978,
+      "sha256": "ed0063509dad4334b31ca9ea5498c3d112eb59ede2597d52dd1b73963f277932"
+    },
+    {
+      "id": "scene_019_capture_064",
+      "lens": "tele",
+      "file": "scene_019_capture_064-tele.webp",
+      "bytes": 3410,
+      "sha256": "6e41ca8b48c9a0d4fb85ad7e4648128fdf5f6ee20578fd6442f5ecdd8dce46af"
+    },
+    {
+      "id": "scene_020_capture_066",
+      "lens": "wide",
+      "file": "scene_020_capture_066-wide.webp",
+      "bytes": 4266,
+      "sha256": "9ee79735c71fc3231ed081572bea87f1ab6fee579e28fdb7cc53453200eac86b"
+    },
+    {
+      "id": "scene_020_capture_066",
+      "lens": "tele",
+      "file": "scene_020_capture_066-tele.webp",
+      "bytes": 5478,
+      "sha256": "c7d4d5379d76f4437462c1166cd91013a9c6241e3178d218ebdd8083f11f3198"
+    },
+    {
+      "id": "scene_020_capture_067",
+      "lens": "wide",
+      "file": "scene_020_capture_067-wide.webp",
+      "bytes": 3448,
+      "sha256": "81255d66f2241867b7cb87271232d474869022ae4a4b493ee453fee3b9319013"
+    },
+    {
+      "id": "scene_020_capture_067",
+      "lens": "tele",
+      "file": "scene_020_capture_067-tele.webp",
+      "bytes": 3456,
+      "sha256": "06fc7dc352ae0d74a21fe3d0dbff36ba68719ed890d3603558f0a51912ed6280"
+    },
+    {
+      "id": "scene_021_capture_068",
+      "lens": "wide",
+      "file": "scene_021_capture_068-wide.webp",
+      "bytes": 2618,
+      "sha256": "79dfdaa8df47c94fbe515dd433bf8a4f5f98c33f9338c913353d8b5e55232a61"
+    },
+    {
+      "id": "scene_021_capture_068",
+      "lens": "tele",
+      "file": "scene_021_capture_068-tele.webp",
+      "bytes": 1852,
+      "sha256": "a8cd6fc8054184d490247cbf3efa388c9fb6d01a0a285e67b0b16faa1055a01c"
+    },
+    {
+      "id": "scene_021_capture_070",
+      "lens": "wide",
+      "file": "scene_021_capture_070-wide.webp",
+      "bytes": 2902,
+      "sha256": "09438e3be6b8cf2e1dfcd3614f01fa44024f67d87f3474d0295054f34d96b5c5"
+    },
+    {
+      "id": "scene_021_capture_070",
+      "lens": "tele",
+      "file": "scene_021_capture_070-tele.webp",
+      "bytes": 2308,
+      "sha256": "ccbd1073ce710711f543423be743330ae2f0837e7d084b1475d702ddd9162138"
+    },
+    {
+      "id": "scene_022_capture_071",
+      "lens": "wide",
+      "file": "scene_022_capture_071-wide.webp",
+      "bytes": 3274,
+      "sha256": "4845bc5d50f1453324a09c397589d9e62d5cd5e76b5b0392a4fb1977b270bbe5"
+    },
+    {
+      "id": "scene_022_capture_071",
+      "lens": "tele",
+      "file": "scene_022_capture_071-tele.webp",
+      "bytes": 2794,
+      "sha256": "39fb17625173fa8bc850817308eed89d25562ae072d605fbf618b0e695b4865b"
+    },
+    {
+      "id": "scene_023_capture_072",
+      "lens": "wide",
+      "file": "scene_023_capture_072-wide.webp",
+      "bytes": 3292,
+      "sha256": "2b228cd7a477a7013c99059335f770da6ae055f52bf38d80f41217aa08b5d729"
+    },
+    {
+      "id": "scene_023_capture_072",
+      "lens": "tele",
+      "file": "scene_023_capture_072-tele.webp",
+      "bytes": 3952,
+      "sha256": "2fc64e4da31a462db4e37cdad9fa4401bdb8a697eb02a6ff086b2636cfe5a544"
+    },
+    {
+      "id": "scene_024_capture_073",
+      "lens": "wide",
+      "file": "scene_024_capture_073-wide.webp",
+      "bytes": 3898,
+      "sha256": "a1809f3e22c0bf28b85338409bc7128139c5ba8442ffb8d221a27fefb99b0a66"
+    },
+    {
+      "id": "scene_024_capture_073",
+      "lens": "tele",
+      "file": "scene_024_capture_073-tele.webp",
+      "bytes": 3500,
+      "sha256": "4971a83b16c09947a938fc8d821f5e6613d2a20635dbe9c2581551da5c945a72"
+    },
+    {
+      "id": "scene_024_capture_074",
+      "lens": "wide",
+      "file": "scene_024_capture_074-wide.webp",
+      "bytes": 5230,
+      "sha256": "2e96b33255fca0313ab6ae6e780aa293157a46e311ca276645b2559f228b6481"
+    },
+    {
+      "id": "scene_024_capture_074",
+      "lens": "tele",
+      "file": "scene_024_capture_074-tele.webp",
+      "bytes": 4516,
+      "sha256": "8cc45281c9d5f254616339c17303668980d59212cc846dbad016af3158712845"
+    },
+    {
+      "id": "scene_025_capture_077",
+      "lens": "wide",
+      "file": "scene_025_capture_077-wide.webp",
+      "bytes": 4018,
+      "sha256": "b9f9be449942efb8bb8ff4af5a631d77d4f705f5899dcd6d31a910bd5d7908f2"
+    },
+    {
+      "id": "scene_025_capture_077",
+      "lens": "tele",
+      "file": "scene_025_capture_077-tele.webp",
+      "bytes": 4080,
+      "sha256": "70bc7e0dc62a4e02f38dd56932a9aa485fccfabc901354b8eacd19a8cd03c221"
+    },
+    {
+      "id": "scene_026_capture_078",
+      "lens": "wide",
+      "file": "scene_026_capture_078-wide.webp",
+      "bytes": 4656,
+      "sha256": "a171cfd169f016e4b06586c78fc3a34a0448e0a92f86bdb35fba78e60ec9247c"
+    },
+    {
+      "id": "scene_026_capture_078",
+      "lens": "tele",
+      "file": "scene_026_capture_078-tele.webp",
+      "bytes": 5292,
+      "sha256": "62fd56daf44d6fac9f3e695a5960175c563886f6c3c2b9087aa4c9c8c69cf6fb"
+    },
+    {
+      "id": "scene_026_capture_080",
+      "lens": "wide",
+      "file": "scene_026_capture_080-wide.webp",
+      "bytes": 3842,
+      "sha256": "19b3626c59be91fb872e0287bdde7ffb05b88810a4a03bcadb51140124a50ab8"
+    },
+    {
+      "id": "scene_026_capture_080",
+      "lens": "tele",
+      "file": "scene_026_capture_080-tele.webp",
+      "bytes": 3336,
+      "sha256": "25a2855852677fb5aa5784a5aa59488d4c72ec45d6fb31a03bd5324ac775acf6"
+    },
+    {
+      "id": "scene_027_capture_081",
+      "lens": "wide",
+      "file": "scene_027_capture_081-wide.webp",
+      "bytes": 3860,
+      "sha256": "b4f156a21e66f24ea5dee23ede3d5d0bb34fdeff650d4c22f5c7cea8e6aede0b"
+    },
+    {
+      "id": "scene_027_capture_081",
+      "lens": "tele",
+      "file": "scene_027_capture_081-tele.webp",
+      "bytes": 4252,
+      "sha256": "fa0aa1227962856060723e94c0f4467a7f818e9505cdd5b00c03566030c90650"
+    },
+    {
+      "id": "scene_027_capture_082",
+      "lens": "wide",
+      "file": "scene_027_capture_082-wide.webp",
+      "bytes": 4214,
+      "sha256": "c104b2a6ce29e7d31073c6c93493a5308a47054ee89e93530da8ba8e1a824fcf"
+    },
+    {
+      "id": "scene_027_capture_082",
+      "lens": "tele",
+      "file": "scene_027_capture_082-tele.webp",
+      "bytes": 4738,
+      "sha256": "dda7b3828363259352d1c836de4cc613c7d8225eee2ea9e0e9889e9a912cc89c"
+    },
+    {
+      "id": "scene_028_capture_083",
+      "lens": "wide",
+      "file": "scene_028_capture_083-wide.webp",
+      "bytes": 3644,
+      "sha256": "ef10e3d91e98ef419fa16e25f8a45a2adb3cf184951f73ae58843171791b91f7"
+    },
+    {
+      "id": "scene_028_capture_083",
+      "lens": "tele",
+      "file": "scene_028_capture_083-tele.webp",
+      "bytes": 4294,
+      "sha256": "4dbf5c4e4eb24b9a58a60faca463e290c5da867a2582d2f6e17c7aa5bec76fd1"
+    },
+    {
+      "id": "scene_029_capture_085",
+      "lens": "wide",
+      "file": "scene_029_capture_085-wide.webp",
+      "bytes": 6710,
+      "sha256": "94669679d0dd7b99f7a7be26914f0d96a313d38b2ba548a9f8ea3417bc369878"
+    },
+    {
+      "id": "scene_029_capture_085",
+      "lens": "tele",
+      "file": "scene_029_capture_085-tele.webp",
+      "bytes": 6886,
+      "sha256": "9d72946588c58b3e0ac43884eb703580f16ef437fd187f4fc96095db73521ba9"
+    },
+    {
+      "id": "scene_030_capture_086",
+      "lens": "wide",
+      "file": "scene_030_capture_086-wide.webp",
+      "bytes": 3486,
+      "sha256": "eff5d95addc8cabae091bb544812d41abf990a8e3dd58e7d2894acd5179f7e71"
+    },
+    {
+      "id": "scene_030_capture_086",
+      "lens": "tele",
+      "file": "scene_030_capture_086-tele.webp",
+      "bytes": 3334,
+      "sha256": "9bb5ec3a3771eecddf33355c524ba21f2af577d37fb50da4d13f5ee6c555cde1"
+    },
+    {
+      "id": "scene_030_capture_087",
+      "lens": "wide",
+      "file": "scene_030_capture_087-wide.webp",
+      "bytes": 4198,
+      "sha256": "ccf329bdd0d50ff35c355d9c5c16521d2ebc1e25931a082b3b03c31b7ae0db0d"
+    },
+    {
+      "id": "scene_030_capture_087",
+      "lens": "tele",
+      "file": "scene_030_capture_087-tele.webp",
+      "bytes": 4730,
+      "sha256": "5c10e5afea97bf4220bf8a3e3b1250c95b4fb15753532f4cc8583d2611d60932"
+    },
+    {
+      "id": "scene_031_capture_088",
+      "lens": "wide",
+      "file": "scene_031_capture_088-wide.webp",
+      "bytes": 2702,
+      "sha256": "3530aa68b468d9ad81c1c8d1e5577d26db4a379eae8aae0d01a1d581b247724e"
+    },
+    {
+      "id": "scene_031_capture_088",
+      "lens": "tele",
+      "file": "scene_031_capture_088-tele.webp",
+      "bytes": 2644,
+      "sha256": "81c8db9f740480b3ca2ddd9f7cc16e0d274a239bbd7caf20527b2675696daa67"
+    },
+    {
+      "id": "scene_032_capture_089",
+      "lens": "wide",
+      "file": "scene_032_capture_089-wide.webp",
+      "bytes": 2874,
+      "sha256": "054f421ba7ef61e90382a1a2c289b5be9c0ebdeeceaa4c51083f9af441e08b0b"
+    },
+    {
+      "id": "scene_032_capture_089",
+      "lens": "tele",
+      "file": "scene_032_capture_089-tele.webp",
+      "bytes": 2552,
+      "sha256": "ce24e82c10b1ab478275c9fa137382faf0703ae11e404205256cd7de38f7db0b"
+    },
+    {
+      "id": "scene_033_capture_090",
+      "lens": "wide",
+      "file": "scene_033_capture_090-wide.webp",
+      "bytes": 2796,
+      "sha256": "b341e4dca953a5b2332ea84a4e9f92f95b17defdf2e56f2894a3a808d4da5b92"
+    },
+    {
+      "id": "scene_033_capture_090",
+      "lens": "tele",
+      "file": "scene_033_capture_090-tele.webp",
+      "bytes": 2866,
+      "sha256": "e3654cde56f8e9c53e3a375bd82ea25bdb83ebba2554c6e251d055b399776776"
+    },
+    {
+      "id": "scene_034_capture_091",
+      "lens": "wide",
+      "file": "scene_034_capture_091-wide.webp",
+      "bytes": 2922,
+      "sha256": "d24e579f47d05a78bde76a2c3dfe9c4df85c568dae52dc21fa3c242d2bcc2e91"
+    },
+    {
+      "id": "scene_034_capture_091",
+      "lens": "tele",
+      "file": "scene_034_capture_091-tele.webp",
+      "bytes": 3032,
+      "sha256": "591f10f1ec2a125354d185b577324155e358829a357e7fcbe454275848bef690"
+    },
+    {
+      "id": "scene_034_capture_094",
+      "lens": "wide",
+      "file": "scene_034_capture_094-wide.webp",
+      "bytes": 3248,
+      "sha256": "da24d2ffbe89c9e82e9595414e21e23ec2c4299c81079c7bb9822e07c8cfbe7f"
+    },
+    {
+      "id": "scene_034_capture_094",
+      "lens": "tele",
+      "file": "scene_034_capture_094-tele.webp",
+      "bytes": 3274,
+      "sha256": "6d4dcd3285527b7c8970444b69f1bc542de24198ea1a6c2f853cdcdc9443c3e8"
+    },
+    {
+      "id": "scene_035_capture_095",
+      "lens": "wide",
+      "file": "scene_035_capture_095-wide.webp",
+      "bytes": 4466,
+      "sha256": "df80f673d7e42a020034e1db40c544f8718a1b04987544a60ffbc1b66548fc78"
+    },
+    {
+      "id": "scene_035_capture_095",
+      "lens": "tele",
+      "file": "scene_035_capture_095-tele.webp",
+      "bytes": 5242,
+      "sha256": "d8a7ead25268df9b93bc7f1e8e8d3f5202b8bf1a8a4d99388448590f742760cb"
+    },
+    {
+      "id": "scene_035_capture_096",
+      "lens": "wide",
+      "file": "scene_035_capture_096-wide.webp",
+      "bytes": 4514,
+      "sha256": "1c6bc292b7e776e73525ff0f3e9f0b2a3c07d3ca4b9ef19e3e24e69f8c419696"
+    },
+    {
+      "id": "scene_035_capture_096",
+      "lens": "tele",
+      "file": "scene_035_capture_096-tele.webp",
+      "bytes": 5394,
+      "sha256": "a0bea3a51440893de551b992c73082257002d5557c56a2f215976ba2bd5b02e3"
+    },
+    {
+      "id": "scene_036_capture_097",
+      "lens": "wide",
+      "file": "scene_036_capture_097-wide.webp",
+      "bytes": 3926,
+      "sha256": "e97fa02b0b7baa095aa374b66fc3a6247ea7c52b9e76a385b835f739796662d4"
+    },
+    {
+      "id": "scene_036_capture_097",
+      "lens": "tele",
+      "file": "scene_036_capture_097-tele.webp",
+      "bytes": 4232,
+      "sha256": "16b3850d7e860ae82cbb0752145e16574cf82046763b9131b355cea39f12689f"
+    },
+    {
+      "id": "scene_036_capture_098",
+      "lens": "wide",
+      "file": "scene_036_capture_098-wide.webp",
+      "bytes": 4494,
+      "sha256": "06c1cbe2da34ae00532a3e8be462ade978ad89600216214a67adbfb10ec53e47"
+    },
+    {
+      "id": "scene_036_capture_098",
+      "lens": "tele",
+      "file": "scene_036_capture_098-tele.webp",
+      "bytes": 5504,
+      "sha256": "327e6c89bebd752be3b9bb0b4dd834e68a7465f5e9f850c58d05292b8e57cdf1"
+    },
+    {
+      "id": "scene_037_capture_099",
+      "lens": "wide",
+      "file": "scene_037_capture_099-wide.webp",
+      "bytes": 3196,
+      "sha256": "d4b0728ead83fb6b26d5764a276f5f96afae089dffb0d431be3c29ee6930c216"
+    },
+    {
+      "id": "scene_037_capture_099",
+      "lens": "tele",
+      "file": "scene_037_capture_099-tele.webp",
+      "bytes": 4196,
+      "sha256": "fab0afaa644dbd42bfc4800f7000fc134ba0faf52ea60e6ec03e19c6f885a9f1"
+    },
+    {
+      "id": "scene_038_capture_100",
+      "lens": "wide",
+      "file": "scene_038_capture_100-wide.webp",
+      "bytes": 6590,
+      "sha256": "1819c7828649ee67c2a25c251f0c14d68d28ea9a11e8b9c224224a8edb4b309a"
+    },
+    {
+      "id": "scene_038_capture_100",
+      "lens": "tele",
+      "file": "scene_038_capture_100-tele.webp",
+      "bytes": 6810,
+      "sha256": "9797df29e4e306b9bd140f57c51093c3714e03072a6170843b7d5135475d78ed"
+    },
+    {
+      "id": "scene_039_capture_101",
+      "lens": "wide",
+      "file": "scene_039_capture_101-wide.webp",
+      "bytes": 1508,
+      "sha256": "6d1311549963900abc1c9bcd604ec1216ed70b0f445dea5cd24e8a4b9431bfed"
+    },
+    {
+      "id": "scene_039_capture_101",
+      "lens": "tele",
+      "file": "scene_039_capture_101-tele.webp",
+      "bytes": 1192,
+      "sha256": "708d677be6c3e836a4cd16ea1389992531b6b413754b2e2aac23b43427db5503"
+    },
+    {
+      "id": "scene_040_20261208123215",
+      "lens": "wide",
+      "file": "scene_040_20261208123215-wide.webp",
+      "bytes": 1588,
+      "sha256": "88f6c0f0b308115316929518e348c4c1f6b0e2e9169f77e7f816aad840e8b889"
+    },
+    {
+      "id": "scene_040_20261208123215",
+      "lens": "tele",
+      "file": "scene_040_20261208123215-tele.webp",
+      "bytes": 1462,
+      "sha256": "24ee2301c2a0abfefdf02c89778f6cfd19f08b095f9d6110851ce23f79e65960"
+    },
+    {
+      "id": "scene_040_capture_102",
+      "lens": "wide",
+      "file": "scene_040_capture_102-wide.webp",
+      "bytes": 1882,
+      "sha256": "d9a083995c03759264c019bf2006710569d7badd29eb2e69b8e33c6acc2197b5"
+    },
+    {
+      "id": "scene_040_capture_102",
+      "lens": "tele",
+      "file": "scene_040_capture_102-tele.webp",
+      "bytes": 1696,
+      "sha256": "a1d2ee60fed6aca043f45cdc936f77db11cd3b9cd3455402d711737ae9aa6a45"
+    },
+    {
+      "id": "scene_040_capture_103",
+      "lens": "wide",
+      "file": "scene_040_capture_103-wide.webp",
+      "bytes": 1924,
+      "sha256": "15090a62030e3bca06a00e7daf92c4cc76bfecb0bf13017441a593700a0ea93c"
+    },
+    {
+      "id": "scene_040_capture_103",
+      "lens": "tele",
+      "file": "scene_040_capture_103-tele.webp",
+      "bytes": 1638,
+      "sha256": "82977f75e58221d692c0032f70baf8cc186020e717096df7d2456fc0f8e5249b"
+    },
+    {
+      "id": "scene_041_capture_104",
+      "lens": "wide",
+      "file": "scene_041_capture_104-wide.webp",
+      "bytes": 3486,
+      "sha256": "c0a58a82f86ea408a2d108aa7091940e1688030c6836ac0f4173cb617793509b"
+    },
+    {
+      "id": "scene_041_capture_104",
+      "lens": "tele",
+      "file": "scene_041_capture_104-tele.webp",
+      "bytes": 3728,
+      "sha256": "8b9e594a40b0d8109a9a7c70b9c87ff5ffd70c89902308a70d80bbd8dfa6cd38"
+    },
+    {
+      "id": "scene_041_capture_105",
+      "lens": "wide",
+      "file": "scene_041_capture_105-wide.webp",
+      "bytes": 4026,
+      "sha256": "e255e1574db70585ae1c9380fb42320a662ebadb3b4d1100cd89306dbeae740c"
+    },
+    {
+      "id": "scene_041_capture_105",
+      "lens": "tele",
+      "file": "scene_041_capture_105-tele.webp",
+      "bytes": 4534,
+      "sha256": "6a6c78045067c9e2e3dfa2465fc4a760291b43df5e2d70db8c26b72733b6e0b6"
+    },
+    {
+      "id": "scene_042_capture_107",
+      "lens": "wide",
+      "file": "scene_042_capture_107-wide.webp",
+      "bytes": 3132,
+      "sha256": "053b99ed87bc7c1f25df5945f3aa56db44aceffd8a6348d20dbd2f37d40163d7"
+    },
+    {
+      "id": "scene_042_capture_107",
+      "lens": "tele",
+      "file": "scene_042_capture_107-tele.webp",
+      "bytes": 3120,
+      "sha256": "9b4fabb6185ad84f79a4a2220ff729145116b5fba2eb42d510b21f83a08fe773"
+    },
+    {
+      "id": "scene_043_capture_108",
+      "lens": "wide",
+      "file": "scene_043_capture_108-wide.webp",
+      "bytes": 2594,
+      "sha256": "f0d3ef52d49cba70627f8b35b19e98723377d1c2a02dbc2665ab664ffb58bd60"
+    },
+    {
+      "id": "scene_043_capture_108",
+      "lens": "tele",
+      "file": "scene_043_capture_108-tele.webp",
+      "bytes": 2890,
+      "sha256": "f6222473508b4b98acab4e4cceba034ede7c91320ef2cd941526ba7750933870"
+    },
+    {
+      "id": "scene_043_capture_109",
+      "lens": "wide",
+      "file": "scene_043_capture_109-wide.webp",
+      "bytes": 2164,
+      "sha256": "a3978a29eabe4196946dbb168a2f3fc04dd6cd3ed14925828470395741fcd93e"
+    },
+    {
+      "id": "scene_043_capture_109",
+      "lens": "tele",
+      "file": "scene_043_capture_109-tele.webp",
+      "bytes": 2682,
+      "sha256": "1eea0c741d4da7a28572e521c2ec9fd9428ba082ba6b1bb33af7abb634f5c490"
+    },
+    {
+      "id": "scene_044_capture_110",
+      "lens": "wide",
+      "file": "scene_044_capture_110-wide.webp",
+      "bytes": 2254,
+      "sha256": "01113be937421f614acfa88d740d75aa80df79dfa9a4910ba497f3babffa179e"
+    },
+    {
+      "id": "scene_044_capture_110",
+      "lens": "tele",
+      "file": "scene_044_capture_110-tele.webp",
+      "bytes": 2938,
+      "sha256": "363a315ced2d81a2499dcbd40df38d2fbccb23c6309bf83fb5dd5fdac933b348"
+    },
+    {
+      "id": "scene_045_capture_111",
+      "lens": "wide",
+      "file": "scene_045_capture_111-wide.webp",
+      "bytes": 2284,
+      "sha256": "f0682e9a83ed4fbc11b5e74044ded71c4cfc034e44351b42f566e08d81dd6cad"
+    },
+    {
+      "id": "scene_045_capture_111",
+      "lens": "tele",
+      "file": "scene_045_capture_111-tele.webp",
+      "bytes": 2350,
+      "sha256": "dfcc7596bb50176a7003fd55d0d453fd3f506ee6a77fa9cc25e9c8b2d5a0e9b7"
+    },
+    {
+      "id": "scene_046_capture_112",
+      "lens": "wide",
+      "file": "scene_046_capture_112-wide.webp",
+      "bytes": 3364,
+      "sha256": "c4ecd83077e3cdff69537d2838359abae1da2e0d342ca24ba1963957bd96e1b1"
+    },
+    {
+      "id": "scene_046_capture_112",
+      "lens": "tele",
+      "file": "scene_046_capture_112-tele.webp",
+      "bytes": 3152,
+      "sha256": "11b9bc6291023e2c9e8e9e7a736baa02fd288d2b49e4d3913554c24b4b2d50bb"
+    },
+    {
+      "id": "scene_046_capture_115",
+      "lens": "wide",
+      "file": "scene_046_capture_115-wide.webp",
+      "bytes": 3334,
+      "sha256": "68ab19744f0dfc8d1bcc016a28a44bc0ab8d86d387f25a514551be0baa5e5300"
+    },
+    {
+      "id": "scene_046_capture_115",
+      "lens": "tele",
+      "file": "scene_046_capture_115-tele.webp",
+      "bytes": 3384,
+      "sha256": "8f63cd5ee9e844c2aefc847563884b69b2e77bcec567699ace38735b20ef697d"
+    },
+    {
+      "id": "scene_047_capture_116",
+      "lens": "wide",
+      "file": "scene_047_capture_116-wide.webp",
+      "bytes": 3604,
+      "sha256": "cb10127c9c9aedabf7a0e9400086238038bf46a7742c5fa049f959976c25d95f"
+    },
+    {
+      "id": "scene_047_capture_116",
+      "lens": "tele",
+      "file": "scene_047_capture_116-tele.webp",
+      "bytes": 4316,
+      "sha256": "17677e279a6feb58935192af9a9d35651d00a86161c411877e62cb73447495f2"
+    },
+    {
+      "id": "scene_048_capture_117",
+      "lens": "wide",
+      "file": "scene_048_capture_117-wide.webp",
+      "bytes": 2658,
+      "sha256": "351fd8be8ed1ea1c55b0b1f14ca4b81812c273be838474d2f85e98bae381568a"
+    },
+    {
+      "id": "scene_048_capture_117",
+      "lens": "tele",
+      "file": "scene_048_capture_117-tele.webp",
+      "bytes": 2678,
+      "sha256": "7def836291f8ac28c82df35a5bd094b33378beee72f9648d305f53d5f7887d49"
+    },
+    {
+      "id": "scene_049_capture_118",
+      "lens": "wide",
+      "file": "scene_049_capture_118-wide.webp",
+      "bytes": 3886,
+      "sha256": "606695da88b5252925e1816eec938b03b089137c29f994986097cedab262a32e"
+    },
+    {
+      "id": "scene_049_capture_118",
+      "lens": "tele",
+      "file": "scene_049_capture_118-tele.webp",
+      "bytes": 5144,
+      "sha256": "197d466c5a76ef143d47417cfb09a54bca4443bf8e152a109e8a7d5949cc3ef3"
+    },
+    {
+      "id": "scene_050_capture_119",
+      "lens": "wide",
+      "file": "scene_050_capture_119-wide.webp",
+      "bytes": 4480,
+      "sha256": "f3a60728185cce3441ea0ccdb7bd832bc30e6af1951b68492e350dbdc7d9b7fe"
+    },
+    {
+      "id": "scene_050_capture_119",
+      "lens": "tele",
+      "file": "scene_050_capture_119-tele.webp",
+      "bytes": 6006,
+      "sha256": "780bc04690f576569a89f027647d23f604cd7c840fcf6a98ef5cd3a9040b67e7"
+    },
+    {
+      "id": "scene_050_capture_122",
+      "lens": "wide",
+      "file": "scene_050_capture_122-wide.webp",
+      "bytes": 2138,
+      "sha256": "1b00f58e69ca9ec88b177f0d5c959a2da693f16f18a9fe804d288d8883a9c89d"
+    },
+    {
+      "id": "scene_050_capture_122",
+      "lens": "tele",
+      "file": "scene_050_capture_122-tele.webp",
+      "bytes": 2794,
+      "sha256": "52f4cb71ec0d3bedbd98253cd8b5c521a860c2a294e689ba4ed5b62d3ae950c3"
+    },
+    {
+      "id": "scene_051_capture_123",
+      "lens": "wide",
+      "file": "scene_051_capture_123-wide.webp",
+      "bytes": 4400,
+      "sha256": "319bac57e2496d92f90ba1fc7a7f6fed5b16e3ee3d2e582794248f3980c1be32"
+    },
+    {
+      "id": "scene_051_capture_123",
+      "lens": "tele",
+      "file": "scene_051_capture_123-tele.webp",
+      "bytes": 5948,
+      "sha256": "a8abca804f9a3d27e34b1f683dabd690565093643e1a9eb042463bd3e929621e"
+    },
+    {
+      "id": "scene_052_capture_124",
+      "lens": "wide",
+      "file": "scene_052_capture_124-wide.webp",
+      "bytes": 2352,
+      "sha256": "283e1f59fad34fce2be9bbf81afe6624f48fa09f4485e1061dacd471746cb7eb"
+    },
+    {
+      "id": "scene_052_capture_124",
+      "lens": "tele",
+      "file": "scene_052_capture_124-tele.webp",
+      "bytes": 2862,
+      "sha256": "b3c18540af1440c47c2ab07d3d06a76af4b56ecf70e7c2adf2d01c871ec183ff"
+    },
+    {
+      "id": "scene_053_capture_125",
+      "lens": "wide",
+      "file": "scene_053_capture_125-wide.webp",
+      "bytes": 3078,
+      "sha256": "f1edb5064b7e789130d391d9728f32c77d9d12b02e4796b065987e5158c4b0cf"
+    },
+    {
+      "id": "scene_053_capture_125",
+      "lens": "tele",
+      "file": "scene_053_capture_125-tele.webp",
+      "bytes": 3530,
+      "sha256": "adfe75b5c142159902042cdbed999b0151c38e1e51cf985ee2b7fd2774be820d"
+    },
+    {
+      "id": "scene_054_capture_126",
+      "lens": "wide",
+      "file": "scene_054_capture_126-wide.webp",
+      "bytes": 3006,
+      "sha256": "4c77e7e59e43fdfe018913e678014aa860fb639bcb873e233f0cf3c5e6b18e47"
+    },
+    {
+      "id": "scene_054_capture_126",
+      "lens": "tele",
+      "file": "scene_054_capture_126-tele.webp",
+      "bytes": 2504,
+      "sha256": "d821ae8b212135ebdd24a5182120adaebda2f71680e90c03228dd6927940ae66"
+    },
+    {
+      "id": "scene_054_capture_128",
+      "lens": "wide",
+      "file": "scene_054_capture_128-wide.webp",
+      "bytes": 2912,
+      "sha256": "d159f73fe193c8bf094e34c9f3b729e36522bd81ee97a64795da43b8f7146c34"
+    },
+    {
+      "id": "scene_054_capture_128",
+      "lens": "tele",
+      "file": "scene_054_capture_128-tele.webp",
+      "bytes": 2240,
+      "sha256": "a0c2473f580f19579db00704d912e28efdb090217fb124992fc4a0c638163ab5"
+    },
+    {
+      "id": "scene_055_capture_132",
+      "lens": "wide",
+      "file": "scene_055_capture_132-wide.webp",
+      "bytes": 3092,
+      "sha256": "17238cf3957814c085db95c010948ff87ff248fb336bcf9e5f78b321f0720a9d"
+    },
+    {
+      "id": "scene_055_capture_132",
+      "lens": "tele",
+      "file": "scene_055_capture_132-tele.webp",
+      "bytes": 3328,
+      "sha256": "25a8cb89cc73c5c60d05e7d6e9b892e9461502ceac023a09ccb4c97a30757071"
+    },
+    {
+      "id": "scene_056_capture_133",
+      "lens": "wide",
+      "file": "scene_056_capture_133-wide.webp",
+      "bytes": 4106,
+      "sha256": "22900a9d7436d7ab61b44bc0f1a2041dd7a1f7b91e4031dd2286d766cf8295e0"
+    },
+    {
+      "id": "scene_056_capture_133",
+      "lens": "tele",
+      "file": "scene_056_capture_133-tele.webp",
+      "bytes": 3616,
+      "sha256": "dd947d45d2cb496c5c982d5501ce20c9cc8d78a50aa38cb34dcf605209718587"
+    },
+    {
+      "id": "scene_057_capture_134",
+      "lens": "wide",
+      "file": "scene_057_capture_134-wide.webp",
+      "bytes": 2614,
+      "sha256": "afab098db53c405f1b9419a8dbfa78767d321d339003f91314bfa30a7de227bd"
+    },
+    {
+      "id": "scene_057_capture_134",
+      "lens": "tele",
+      "file": "scene_057_capture_134-tele.webp",
+      "bytes": 1872,
+      "sha256": "feb938620f5e8208925010c1110b75a1b0b2de97fa2d7b8546d1be7248881782"
+    },
+    {
+      "id": "scene_058_capture_135",
+      "lens": "wide",
+      "file": "scene_058_capture_135-wide.webp",
+      "bytes": 1898,
+      "sha256": "a7e002ac9f7361b758f94fd3c2e64bd76ef253ccbe0e4e01d1ecac5ac932ea1f"
+    },
+    {
+      "id": "scene_058_capture_135",
+      "lens": "tele",
+      "file": "scene_058_capture_135-tele.webp",
+      "bytes": 2694,
+      "sha256": "4efb16f112c9639bc939308d72144e49a177770ec9bf8727b8fd1ad701590ad8"
+    },
+    {
+      "id": "scene_059_capture_136",
+      "lens": "wide",
+      "file": "scene_059_capture_136-wide.webp",
+      "bytes": 3034,
+      "sha256": "0eb125da766388dbd509b48b8ac1ee074e0f1b3028a38a2844b423f9b635a902"
+    },
+    {
+      "id": "scene_059_capture_136",
+      "lens": "tele",
+      "file": "scene_059_capture_136-tele.webp",
+      "bytes": 4010,
+      "sha256": "324a8129e7d6343fade20b8d255ab3e46552119f0afcacb0428b1c9089709823"
+    },
+    {
+      "id": "scene_060_capture_137",
+      "lens": "wide",
+      "file": "scene_060_capture_137-wide.webp",
+      "bytes": 3064,
+      "sha256": "21b59ec730de0815c784b2a88e83870b65fd3b92f66454f629d6f60586e95371"
+    },
+    {
+      "id": "scene_060_capture_137",
+      "lens": "tele",
+      "file": "scene_060_capture_137-tele.webp",
+      "bytes": 3164,
+      "sha256": "064d6c5be12b62b604540d34ac5aace6201538c50f0c00467e1c697d2cd88d03"
+    },
+    {
+      "id": "scene_061_capture_138",
+      "lens": "wide",
+      "file": "scene_061_capture_138-wide.webp",
+      "bytes": 4576,
+      "sha256": "38c6fa8e00086590c194bc291ac6fff63e07d533bcb9db4192271ecb29944e68"
+    },
+    {
+      "id": "scene_061_capture_138",
+      "lens": "tele",
+      "file": "scene_061_capture_138-tele.webp",
+      "bytes": 5944,
+      "sha256": "9f8d0272031d2f36d743b77006ee0937bf0ad33052a1c9069cbc392ef7dc6206"
+    },
+    {
+      "id": "scene_062_capture_139",
+      "lens": "wide",
+      "file": "scene_062_capture_139-wide.webp",
+      "bytes": 3948,
+      "sha256": "db9feca62843a4d0a1c2995fb1f91d9f55642f485b0b3a32533e35dfee510a41"
+    },
+    {
+      "id": "scene_062_capture_139",
+      "lens": "tele",
+      "file": "scene_062_capture_139-tele.webp",
+      "bytes": 5302,
+      "sha256": "e71edcb06bcf40aa1a2283c386c4235749745a1f3c3d1a933157971814cb14e3"
+    },
+    {
+      "id": "scene_063_capture_140",
+      "lens": "wide",
+      "file": "scene_063_capture_140-wide.webp",
+      "bytes": 2614,
+      "sha256": "b40166e0ecdaa99e3b01c351def9def93d47157dcaba0c252c2e3689ee4d726a"
+    },
+    {
+      "id": "scene_063_capture_140",
+      "lens": "tele",
+      "file": "scene_063_capture_140-tele.webp",
+      "bytes": 2892,
+      "sha256": "2e825efdfc0d0b80806a12e536ff98b32bb424937017a9020fe5fe70a8c29e37"
+    },
+    {
+      "id": "scene_064_capture_141",
+      "lens": "wide",
+      "file": "scene_064_capture_141-wide.webp",
+      "bytes": 4232,
+      "sha256": "6b33812ec04723c7d1722116ccc6c74893bdae4a811db4c8a2ff43bc4bc3898f"
+    },
+    {
+      "id": "scene_064_capture_141",
+      "lens": "tele",
+      "file": "scene_064_capture_141-tele.webp",
+      "bytes": 4786,
+      "sha256": "96931882217bba914e598ed5bda3132ba88345b38e89da6c12b884f99766bbfe"
+    },
+    {
+      "id": "scene_065_capture_142",
+      "lens": "wide",
+      "file": "scene_065_capture_142-wide.webp",
+      "bytes": 4112,
+      "sha256": "12aba2c0536f4878edb508a02795a726cd693900f11be09755ae2c6f71cbe1a6"
+    },
+    {
+      "id": "scene_065_capture_142",
+      "lens": "tele",
+      "file": "scene_065_capture_142-tele.webp",
+      "bytes": 3566,
+      "sha256": "94fe8b6d768d2a6104a9d318e408f5cd45d204f43d7dd9b3c607ded8711aa8df"
+    },
+    {
+      "id": "snow_20261206131229_20261206131229",
+      "lens": "wide",
+      "file": "snow_20261206131229_20261206131229-wide.webp",
+      "bytes": 2204,
+      "sha256": "7b8c34bb55510b17af4d06ec5539aa698164b15095f240ed2cc208c711b7e603"
+    },
+    {
+      "id": "snow_20261206131229_20261206131229",
+      "lens": "tele",
+      "file": "snow_20261206131229_20261206131229-tele.webp",
+      "bytes": 2562,
+      "sha256": "e066592c2cfd8c4ec343517d145f860f4f3f59b1e5abc5e42318751aa2620619"
+    },
+    {
+      "id": "snow_20261208140844_20261208140844",
+      "lens": "wide",
+      "file": "snow_20261208140844_20261208140844-wide.webp",
+      "bytes": 2286,
+      "sha256": "d6dd6fc1d4a86b161c5c0f9d7bff14d6f020c787bb5417b7790f7ed06c60318f"
+    },
+    {
+      "id": "snow_20261208140844_20261208140844",
+      "lens": "tele",
+      "file": "snow_20261208140844_20261208140844-tele.webp",
+      "bytes": 2026,
+      "sha256": "f9842d895c0d90ee6c5a64421dad4f1dd4885fa8e4890927a5709b5485828d2d"
+    }
+  ]
+}
