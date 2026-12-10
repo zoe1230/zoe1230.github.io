@@ -1,6 +1,7 @@
 import {setupImageViewer} from './image-viewer.js?v=8';
 import {filterCaptures,readSelection,assetUrl} from './data-utils.mjs';
-import {cachedCloud,getCloud} from './cloud-loader.mjs?v=1';
+import {cachedCloud,getCloud} from './cloud-loader.mjs';
+import {getStreamCloud} from './cloud-stream.mjs';
 import {quickUrl,displayUrl,referenceSources,setReferenceImage} from './image-sources.mjs';
 import {CloudStartGate,yieldToBrowser} from './startup-scheduler.mjs';
 import {startPerformanceDebug} from './performance-debug.mjs';
@@ -13,7 +14,7 @@ let thumbnailObserver = null, thumbnailGeneration = 0, imageWaitTimer;
 const cloudGate = new CloudStartGate(() => { void load(false); });
 const stageObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   cloudGate.update({near:entries.some(entry => entry.isIntersecting)});
-}, {rootMargin:'80px 0px', threshold:0.01}) : null;
+}, {rootMargin:navigator.connection?.saveData ? '80px 0px' : '480px 0px', threshold:0.01}) : null;
 stageObserver?.observe($('stage'));
 cloudGate.update({near:!stageObserver, visible:document.visibilityState !== 'hidden', open:$('cloudPanel').open});
 function toast(text) {
@@ -192,7 +193,7 @@ async function load(full = false) {
   $('loadCloud').disabled = true; $('loadFull').disabled = true;
   if (full) $('loadFull').textContent = '正在加载…';
   status('准备三维视图…');
-  let shown = false;
+  let shown = false, activeViewer = null, pendingPartial = null, dataComplete = false;
   function progress(label) {
     return (received,total,phase) => {
       if (token !== revision) return;
@@ -201,41 +202,60 @@ async function load(full = false) {
         (total ? Math.round(received / total * 100) + '%' : (received / 1048576).toFixed(1) + ' MB'));
     };
   }
-  function display(pv, data, quality) {
+  function display(pv, data, quality, partial = false) {
     pv.setData(data); shown = true;
-    debug('cloud-displayed', {quality, points:data.count});
+    debug('cloud-displayed', {quality, points:data.count, partial});
     $('cover').hidden = true; $('controls').disabled = false;
     $('loadFull').disabled = quality === '完整细节';
     $('qualityLabel').textContent = quality;
     $('loadFull').textContent = quality === '完整细节' ? '已加载 ✓' : '加载完整细节';
     pv.setStyle($('colorMode').value, +$('pointSize').value, +$('zLimit').value);
-    status('');
+    status(partial ? '正在补充细节…' : '');
   }
   try {
     const storedFull = cachedCloud(fullUrl, v.viewMatrix);
     const fastUrl = window.DecompressionStream && displayAsset(selected,selectedLens,'cloud.gz');
+    const streamUrl = fastUrl && new URL(`quick/stream-v1/${encodeURIComponent(selected.id)}-${selectedLens}.bin`,location.href).href;
     const candidates = full || storedFull ? [[fullUrl,false,'完整细节']] : [
+      [streamUrl,false,'快速预览','stream'],
       [fastUrl,true,'快速预览'], [quickUrl,false,'快速预览'],
       window.DecompressionStream ? [previewUrl,true,'轻量预览'] : [fullUrl,false,'完整细节']
     ].filter(([url])=>url);
     let quality;
+    const viewerReady = getViewer().then(pv => {
+      activeViewer=pv;
+      if(pendingPartial && !dataComplete && !signal.aborted && token===revision) display(pv,pendingPartial,'快速预览',true);
+      return pv;
+    });
     // Only one successful tier is loaded. Higher detail requires an explicit click.
     const dataPromise = (async () => {
       let lastError;
-      for (const [url,compressed,label] of candidates) {
+      for (const [url,compressed,label,format] of candidates) {
         signal.throwIfAborted(); quality=label;
-        try { return await getCloud(url,compressed,signal,progress(label),v.viewMatrix); }
-        catch(error) { if(signal.aborted) throw error; lastError=error; }
+        try {
+          const data = format==='stream' ? await getStreamCloud(url,signal,progress(label),v.viewMatrix,partial=>{
+            if(token!==revision)return;
+            pendingPartial=partial;
+            if(activeViewer)display(activeViewer,partial,label,true);
+          }) : await getCloud(url,compressed,signal,progress(label),v.viewMatrix);
+          dataComplete=true;return data;
+        }
+        catch(error) { if(signal.aborted || pendingPartial) throw error; lastError=error; }
       }
       throw lastError;
     })();
-    const [pv, data] = await Promise.all([getViewer(), dataPromise]);
+    const [pv, data] = await Promise.all([viewerReady, dataPromise]);
     if (token !== revision) return;
     display(pv, data, quality);
   } catch (e) {
     if (token !== revision || e.name === 'AbortError') return;
     if (!shown) controller.abort();
     console.error(e); status(shown ? '预览已显示，更多细节暂未加载，可点击“加载完整细节”。' : (e.message || '点云加载失败，请重试。'));
+    if(shown && !full) {
+      status('已保留当前预览，后续数据加载中断。');
+      const retry=document.createElement('button');retry.className='outline';retry.textContent='重试预览';retry.onclick=()=>load(false);
+      $('cloudStatus').append(' ',retry);
+    }
     $('loadCloud').disabled = false; $('loadFull').disabled = false; $('loadCloud').textContent = '重新加载';
     $('loadFull').textContent = full ? '重试完整细节' : '加载完整细节';
   }

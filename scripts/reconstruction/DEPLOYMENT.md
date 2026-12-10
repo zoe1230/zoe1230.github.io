@@ -245,3 +245,17 @@ pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.
 
 检查记录见 `PERFORMANCE_v1.0.3.md`。这是本地已验证版本，运行提交脚本并等待 Pages 工作流完成后才会上线。
 OSS 抽查响应没有明确的 Cache-Control；本轮没有修改远程元数据。后续可给不可变版本内的资源补齐 `public,max-age=31536000,immutable`，保留现有 Content-Type 和不设置 Content-Encoding 的约定。
+
+
+## v1.0.4 渐进加载
+
+`quick/stream-v1/` 为 194 个视图增加渐进点云文件。首段显示后继续用同一次请求补齐已有 6 万点，完整细节仍由用户选择。旧格式保留作为异常回退，OSS 无需修改。完整流比 v2 约大 7%，首批所需数据约为原来的 6%。
+
+```powershell
+node scripts/reconstruction/build_stream_assets.mjs
+node scripts/reconstruction/test_stream_assets.mjs
+npm run docs:build
+pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.0.4.ps1 -Push -DirectNetwork
+```
+
+新的逐段校验和限速结果见 PERFORMANCE_v1.0.4.md。线上验收应检查先出现 partial:true 的点云，再最终 partial:false；网络首字节延迟不包含在本地限速模型中。

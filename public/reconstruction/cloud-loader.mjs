@@ -23,6 +23,7 @@ export class CloudCache {
 const cache = new CloudCache();
 function key(url, viewMatrix) { return url + '|' + JSON.stringify(viewMatrix); }
 export function cachedCloud(url, viewMatrix) { return cache.get(key(url, viewMatrix)); }
+export function storeCloud(url, viewMatrix, data) { cache.set(key(url,viewMatrix),data); }
 export function decodeCloud(buffer, compressed, viewMatrix, signal) {
   signal.throwIfAborted();
   return new Promise((resolve, reject) => {

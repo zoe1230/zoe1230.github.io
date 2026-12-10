@@ -1,0 +1,6797 @@
+{
+  "version": 1,
+  "release": "20261210-redacted-v2",
+  "format": "sms1-progressive-smc2",
+  "views": [
+    {
+      "id": "scene_001_capture_001",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 716470,
+      "firstBytes": 36879,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36867
+        },
+        {
+          "points": 9000,
+          "bytes": 108739
+        },
+        {
+          "points": 12000,
+          "bytes": 142656
+        },
+        {
+          "points": 12000,
+          "bytes": 142812
+        },
+        {
+          "points": 12000,
+          "bytes": 142703
+        },
+        {
+          "points": 12000,
+          "bytes": 142661
+        }
+      ],
+      "sha256": "0665e0c73022c316ffdff43a4ca70f540053ccae8f9598c6e2c0b85989ab3c9f",
+      "sourceSha256": "a0e1f253a940e452c5c4941e830602db7baef53f8d85919769f88decd00e0911"
+    },
+    {
+      "id": "scene_001_capture_001",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 717723,
+      "firstBytes": 37275,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37263
+        },
+        {
+          "points": 9000,
+          "bytes": 109629
+        },
+        {
+          "points": 12000,
+          "bytes": 142929
+        },
+        {
+          "points": 12000,
+          "bytes": 142653
+        },
+        {
+          "points": 12000,
+          "bytes": 142487
+        },
+        {
+          "points": 12000,
+          "bytes": 142730
+        }
+      ],
+      "sha256": "cf55a614a9731cd15a55161ea65c8cf363f6fa292b94136f0b3edaecd6022877",
+      "sourceSha256": "0749ce3c527214381661a8347035f38774a8c5fafc754887b7ba7a23d8af2dbd"
+    },
+    {
+      "id": "scene_001_capture_003",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 723419,
+      "firstBytes": 37167,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37155
+        },
+        {
+          "points": 9000,
+          "bytes": 110076
+        },
+        {
+          "points": 12000,
+          "bytes": 143943
+        },
+        {
+          "points": 12000,
+          "bytes": 143990
+        },
+        {
+          "points": 12000,
+          "bytes": 144209
+        },
+        {
+          "points": 12000,
+          "bytes": 144014
+        }
+      ],
+      "sha256": "8420bdbb53c660dbcc51231f437af72491df317dc3cbf65457488db53b684caa",
+      "sourceSha256": "aaa8b9462c9ec2b6946f234f64d3ae99097cc4dc449b48325c5dd6f4b5fcb1a9"
+    },
+    {
+      "id": "scene_001_capture_003",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 707540,
+      "firstBytes": 37102,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37090
+        },
+        {
+          "points": 9000,
+          "bytes": 108388
+        },
+        {
+          "points": 12000,
+          "bytes": 140392
+        },
+        {
+          "points": 12000,
+          "bytes": 140701
+        },
+        {
+          "points": 12000,
+          "bytes": 140454
+        },
+        {
+          "points": 12000,
+          "bytes": 140483
+        }
+      ],
+      "sha256": "8fab69d5f35d2fa50411ae71d68acb7f47a8a2a4ef501637c4781cf332dbfc9b",
+      "sourceSha256": "a8583481b947ade4735ea24701045de0f553570837ab1d58e9e0db548fbedd61"
+    },
+    {
+      "id": "scene_002_capture_006",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 721501,
+      "firstBytes": 37142,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37130
+        },
+        {
+          "points": 9000,
+          "bytes": 108784
+        },
+        {
+          "points": 12000,
+          "bytes": 143860
+        },
+        {
+          "points": 12000,
+          "bytes": 143948
+        },
+        {
+          "points": 12000,
+          "bytes": 143946
+        },
+        {
+          "points": 12000,
+          "bytes": 143801
+        }
+      ],
+      "sha256": "19a6e78190b29f3676dfa4bfd496483f10f5595a372380fd7ac234ebdd38137f",
+      "sourceSha256": "e20f1c5045543cc37cfebc2335009fb048e62a074c1b303c3b990166f62880f8"
+    },
+    {
+      "id": "scene_002_capture_006",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 720338,
+      "firstBytes": 37134,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37122
+        },
+        {
+          "points": 9000,
+          "bytes": 108672
+        },
+        {
+          "points": 12000,
+          "bytes": 143563
+        },
+        {
+          "points": 12000,
+          "bytes": 143569
+        },
+        {
+          "points": 12000,
+          "bytes": 143668
+        },
+        {
+          "points": 12000,
+          "bytes": 143712
+        }
+      ],
+      "sha256": "bdae88b8ebf3985ff48147e111fe7eb6f94027d27163254eb5cd427fabc1daeb",
+      "sourceSha256": "572cf3cc78fcdc3531e351f05a0f841ae4f284594596583dc6db2fef4b9eee49"
+    },
+    {
+      "id": "scene_003_capture_007",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 708644,
+      "firstBytes": 36563,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36551
+        },
+        {
+          "points": 9000,
+          "bytes": 106866
+        },
+        {
+          "points": 12000,
+          "bytes": 141347
+        },
+        {
+          "points": 12000,
+          "bytes": 141289
+        },
+        {
+          "points": 12000,
+          "bytes": 141371
+        },
+        {
+          "points": 12000,
+          "bytes": 141188
+        }
+      ],
+      "sha256": "2af1b3e38c20b4ae3f212cdbe6fc804c3ead4338cb7353463733ad2278c69bde",
+      "sourceSha256": "2b599c49a6342e4ec60c5bf58664451ececdaf0dde2b07c87116c24cf4aa1f66"
+    },
+    {
+      "id": "scene_003_capture_007",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 701416,
+      "firstBytes": 36560,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36548
+        },
+        {
+          "points": 9000,
+          "bytes": 106476
+        },
+        {
+          "points": 12000,
+          "bytes": 139411
+        },
+        {
+          "points": 12000,
+          "bytes": 139640
+        },
+        {
+          "points": 12000,
+          "bytes": 139630
+        },
+        {
+          "points": 12000,
+          "bytes": 139679
+        }
+      ],
+      "sha256": "f836dabd51d9f3d0b7442100f0f38a5314defe82fb0b6ffb5ad33cc90b7eca48",
+      "sourceSha256": "14ffaf0fe8040fcf9a565ac9bf677e08b11f4f0df2cf6131ca82bdf24b3e4a59"
+    },
+    {
+      "id": "scene_003_capture_008",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 708308,
+      "firstBytes": 36542,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36530
+        },
+        {
+          "points": 9000,
+          "bytes": 106859
+        },
+        {
+          "points": 12000,
+          "bytes": 141342
+        },
+        {
+          "points": 12000,
+          "bytes": 141176
+        },
+        {
+          "points": 12000,
+          "bytes": 141134
+        },
+        {
+          "points": 12000,
+          "bytes": 141235
+        }
+      ],
+      "sha256": "898c63996e0efd860f76e2cfaecd701e53900129e9575bac80d1f0b20cfeec02",
+      "sourceSha256": "9296b31ff004d3af2f13612f7435c4f8268e15fa33d85fc9174034989865f469"
+    },
+    {
+      "id": "scene_003_capture_008",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 705371,
+      "firstBytes": 36354,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36342
+        },
+        {
+          "points": 9000,
+          "bytes": 106111
+        },
+        {
+          "points": 12000,
+          "bytes": 140824
+        },
+        {
+          "points": 12000,
+          "bytes": 140714
+        },
+        {
+          "points": 12000,
+          "bytes": 140658
+        },
+        {
+          "points": 12000,
+          "bytes": 140690
+        }
+      ],
+      "sha256": "b2714024b1d3bcaedaf8a1f351f60e81ffb87eee397b31dbd2fd67bb6bc23d9b",
+      "sourceSha256": "89fa80e5a6e0cd55821cac8a83899cf8199eba28128856e831796f37a6d14011"
+    },
+    {
+      "id": "scene_004_capture_011",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 689851,
+      "firstBytes": 36161,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36149
+        },
+        {
+          "points": 9000,
+          "bytes": 105206
+        },
+        {
+          "points": 12000,
+          "bytes": 137165
+        },
+        {
+          "points": 12000,
+          "bytes": 137099
+        },
+        {
+          "points": 12000,
+          "bytes": 137061
+        },
+        {
+          "points": 12000,
+          "bytes": 137139
+        }
+      ],
+      "sha256": "3fe1602853021a146c3e5bb04d02360892a8fb7b20fe6cc4308e3c5dec10e525",
+      "sourceSha256": "9bad914f10b923c5ad25a5ebd07104f683929dcdab9b9a0135876051b656e010"
+    },
+    {
+      "id": "scene_004_capture_011",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 681000,
+      "firstBytes": 35952,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35940
+        },
+        {
+          "points": 9000,
+          "bytes": 103186
+        },
+        {
+          "points": 12000,
+          "bytes": 135485
+        },
+        {
+          "points": 12000,
+          "bytes": 135365
+        },
+        {
+          "points": 12000,
+          "bytes": 135578
+        },
+        {
+          "points": 12000,
+          "bytes": 135414
+        }
+      ],
+      "sha256": "cefdaa0ef78dbce6f18c7cbb77360efc45516d95f6fa2975c22e260d1e324c1f",
+      "sourceSha256": "106307e6e2facd162c6a83b1b6acd3847f2afea96864718835fd352c62581ecc"
+    },
+    {
+      "id": "scene_004_capture_013",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 689263,
+      "firstBytes": 36231,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36219
+        },
+        {
+          "points": 9000,
+          "bytes": 104971
+        },
+        {
+          "points": 12000,
+          "bytes": 136983
+        },
+        {
+          "points": 12000,
+          "bytes": 137100
+        },
+        {
+          "points": 12000,
+          "bytes": 136969
+        },
+        {
+          "points": 12000,
+          "bytes": 136989
+        }
+      ],
+      "sha256": "920d8c70da974fc60a282206fbc51532b8e882cf9bdbe9bc0e55906279164890",
+      "sourceSha256": "3d4ee8cde6e9568bdab07782055979280dc84ddad31b4ca2cfe6914038804957"
+    },
+    {
+      "id": "scene_004_capture_013",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 679591,
+      "firstBytes": 35781,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35769
+        },
+        {
+          "points": 9000,
+          "bytes": 102904
+        },
+        {
+          "points": 12000,
+          "bytes": 135234
+        },
+        {
+          "points": 12000,
+          "bytes": 135232
+        },
+        {
+          "points": 12000,
+          "bytes": 135245
+        },
+        {
+          "points": 12000,
+          "bytes": 135175
+        }
+      ],
+      "sha256": "6cc069474c53a657b49ca22ba0a4d0c1418f454c3e4fc340a18a9ff1f71fb0d6",
+      "sourceSha256": "194e2682fe50799d56d61cea2bf7cebef132dd6c1fb548e2572bab7c2ec3bfdb"
+    },
+    {
+      "id": "scene_005_capture_021",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 710892,
+      "firstBytes": 36755,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36743
+        },
+        {
+          "points": 9000,
+          "bytes": 107582
+        },
+        {
+          "points": 12000,
+          "bytes": 141771
+        },
+        {
+          "points": 12000,
+          "bytes": 141651
+        },
+        {
+          "points": 12000,
+          "bytes": 141563
+        },
+        {
+          "points": 12000,
+          "bytes": 141550
+        }
+      ],
+      "sha256": "4c7298fda06b6f1ef21b4c3baba1e569f8df54bd40068447ab27be3ef6df7435",
+      "sourceSha256": "88a4b8710b40e1b1d9c0406656a22bb24e7e6b33a7e9d5aac7a181c5e031543b"
+    },
+    {
+      "id": "scene_005_capture_021",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 713377,
+      "firstBytes": 37134,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37122
+        },
+        {
+          "points": 9000,
+          "bytes": 109083
+        },
+        {
+          "points": 12000,
+          "bytes": 141832
+        },
+        {
+          "points": 12000,
+          "bytes": 141900
+        },
+        {
+          "points": 12000,
+          "bytes": 141578
+        },
+        {
+          "points": 12000,
+          "bytes": 141830
+        }
+      ],
+      "sha256": "17e91e3cc7eeccf33839be1ab461ef62afb8560342177d5a66ba140798cfbfd7",
+      "sourceSha256": "35bbdbd95eda7968db2bf0b21a6b2d15a2635ffcc6a29b6d80caa726543ec7d3"
+    },
+    {
+      "id": "scene_005_capture_022",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 714076,
+      "firstBytes": 36902,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36890
+        },
+        {
+          "points": 9000,
+          "bytes": 108094
+        },
+        {
+          "points": 12000,
+          "bytes": 142248
+        },
+        {
+          "points": 12000,
+          "bytes": 142262
+        },
+        {
+          "points": 12000,
+          "bytes": 142272
+        },
+        {
+          "points": 12000,
+          "bytes": 142278
+        }
+      ],
+      "sha256": "8d9d19c5f52b4515471a6e2291bb258f9fb3b254cc0655d61ed9455f56a12eed",
+      "sourceSha256": "21317f5e0a454323dd5c5d18d9e5169f0f8add7cee2a3fb2e3d0815d974f4b54"
+    },
+    {
+      "id": "scene_005_capture_022",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 720984,
+      "firstBytes": 37038,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37026
+        },
+        {
+          "points": 9000,
+          "bytes": 108961
+        },
+        {
+          "points": 12000,
+          "bytes": 143708
+        },
+        {
+          "points": 12000,
+          "bytes": 143769
+        },
+        {
+          "points": 12000,
+          "bytes": 143719
+        },
+        {
+          "points": 12000,
+          "bytes": 143769
+        }
+      ],
+      "sha256": "e902ba9e08def0231c3a43557bcee23c5c0cae9b7eb90f1df2a2706d550d0f41",
+      "sourceSha256": "db7a75c7648634d67d3ec14033430d0204e9bacf76da26c867d5219a21f505d5"
+    },
+    {
+      "id": "scene_006_capture_023",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 714671,
+      "firstBytes": 36872,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36860
+        },
+        {
+          "points": 9000,
+          "bytes": 107725
+        },
+        {
+          "points": 12000,
+          "bytes": 142353
+        },
+        {
+          "points": 12000,
+          "bytes": 142620
+        },
+        {
+          "points": 12000,
+          "bytes": 142477
+        },
+        {
+          "points": 12000,
+          "bytes": 142604
+        }
+      ],
+      "sha256": "d9c294f8d45aa03f7ac4fde8ada95ef031233264baa460df3022c539de6f40d5",
+      "sourceSha256": "887d614e7c2f58b02185f0b5f70123ee5950c7cd1e7907f6ddfdcb531db7297d"
+    },
+    {
+      "id": "scene_006_capture_023",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 723018,
+      "firstBytes": 37267,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37255
+        },
+        {
+          "points": 9000,
+          "bytes": 109221
+        },
+        {
+          "points": 12000,
+          "bytes": 144226
+        },
+        {
+          "points": 12000,
+          "bytes": 144190
+        },
+        {
+          "points": 12000,
+          "bytes": 144058
+        },
+        {
+          "points": 12000,
+          "bytes": 144036
+        }
+      ],
+      "sha256": "e3a0882607505adb72afb53e19bbfc17c1673db369cd8edfddc2c5dfc6f2fcbf",
+      "sourceSha256": "001815be1e79883453ca4c653ef9043ca3ae55e10e4c6c1d890371f593f11bae"
+    },
+    {
+      "id": "scene_007_capture_024",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 714095,
+      "firstBytes": 36810,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36798
+        },
+        {
+          "points": 9000,
+          "bytes": 107803
+        },
+        {
+          "points": 12000,
+          "bytes": 142365
+        },
+        {
+          "points": 12000,
+          "bytes": 142364
+        },
+        {
+          "points": 12000,
+          "bytes": 142403
+        },
+        {
+          "points": 12000,
+          "bytes": 142330
+        }
+      ],
+      "sha256": "46e2a638eab75045ec44a68f6a9e00ae781c59cd356b9bd3e81222a08c8e9a2b",
+      "sourceSha256": "775fe9a637cda88696ce0793aa1238cb53e1ac6d46b9c9b7b87fbc913a26ce6c"
+    },
+    {
+      "id": "scene_007_capture_024",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 720094,
+      "firstBytes": 36943,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36931
+        },
+        {
+          "points": 9000,
+          "bytes": 108656
+        },
+        {
+          "points": 12000,
+          "bytes": 143672
+        },
+        {
+          "points": 12000,
+          "bytes": 143631
+        },
+        {
+          "points": 12000,
+          "bytes": 143648
+        },
+        {
+          "points": 12000,
+          "bytes": 143524
+        }
+      ],
+      "sha256": "cc992108dda3aced1490eb16483c33675bac1c75cf929f9ac3c3de965e1de854",
+      "sourceSha256": "0b22e85e7fa7701994ec87732734832fe3dc92996032d54c9957ce83ca8d73a9"
+    },
+    {
+      "id": "scene_007_capture_025",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 717967,
+      "firstBytes": 36876,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36864
+        },
+        {
+          "points": 9000,
+          "bytes": 108503
+        },
+        {
+          "points": 12000,
+          "bytes": 143174
+        },
+        {
+          "points": 12000,
+          "bytes": 143207
+        },
+        {
+          "points": 12000,
+          "bytes": 143056
+        },
+        {
+          "points": 12000,
+          "bytes": 143131
+        }
+      ],
+      "sha256": "a56dc66ee6f21a29b3dce71747ae2649c49430ee831a906cef08a91f80713c1c",
+      "sourceSha256": "f0fb217f09656716fbde42fe00605aef7592a9a0f518e495c7b98d8fe711d7f8"
+    },
+    {
+      "id": "scene_007_capture_025",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 727666,
+      "firstBytes": 37306,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37294
+        },
+        {
+          "points": 9000,
+          "bytes": 109862
+        },
+        {
+          "points": 12000,
+          "bytes": 145089
+        },
+        {
+          "points": 12000,
+          "bytes": 145076
+        },
+        {
+          "points": 12000,
+          "bytes": 145173
+        },
+        {
+          "points": 12000,
+          "bytes": 145140
+        }
+      ],
+      "sha256": "ca817f100d6a1a85fcb7da47daff149fdbab24d00aaf6f11d2d9486772e5d879",
+      "sourceSha256": "7c5c2e792a68642c08a66a3fabaee59c68e621866180ec60670711bc2ebd246a"
+    },
+    {
+      "id": "scene_008_capture_034",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 720411,
+      "firstBytes": 36926,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36914
+        },
+        {
+          "points": 9000,
+          "bytes": 108280
+        },
+        {
+          "points": 12000,
+          "bytes": 143811
+        },
+        {
+          "points": 12000,
+          "bytes": 143764
+        },
+        {
+          "points": 12000,
+          "bytes": 143864
+        },
+        {
+          "points": 12000,
+          "bytes": 143746
+        }
+      ],
+      "sha256": "c772b2cd8dfc0f6c75269563136d632455a1d0ad450e75699fb445a79f3931a3",
+      "sourceSha256": "12cd81d6bcb348d26cf70439a4ba3f9c1cab58fbba741f9be9f0a1f7d5829494"
+    },
+    {
+      "id": "scene_008_capture_034",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 722992,
+      "firstBytes": 37154,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37142
+        },
+        {
+          "points": 9000,
+          "bytes": 108933
+        },
+        {
+          "points": 12000,
+          "bytes": 144178
+        },
+        {
+          "points": 12000,
+          "bytes": 144267
+        },
+        {
+          "points": 12000,
+          "bytes": 144218
+        },
+        {
+          "points": 12000,
+          "bytes": 144222
+        }
+      ],
+      "sha256": "9fbcef7d98d0369efea64dab38934d948a4a01d8d181ac2c8e58ee1b1a20de28",
+      "sourceSha256": "21a661f4502b9ef97a0926805278cd47b572b43526bb784d9468c759f9c64a3b"
+    },
+    {
+      "id": "scene_009_20261204140946",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 713379,
+      "firstBytes": 36805,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36793
+        },
+        {
+          "points": 9000,
+          "bytes": 108073
+        },
+        {
+          "points": 12000,
+          "bytes": 141980
+        },
+        {
+          "points": 12000,
+          "bytes": 142146
+        },
+        {
+          "points": 12000,
+          "bytes": 142098
+        },
+        {
+          "points": 12000,
+          "bytes": 142257
+        }
+      ],
+      "sha256": "957ecc1ddc31b93b5149ca283ceb4f70a6cc1130ca6f24f4ba2447400f64cb24",
+      "sourceSha256": "7566697a9bd30a51f0abef0eefe13b58d20e50cf64cf9062ff605fd55afa1dd9"
+    },
+    {
+      "id": "scene_009_20261204140946",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 720530,
+      "firstBytes": 37025,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37013
+        },
+        {
+          "points": 9000,
+          "bytes": 108843
+        },
+        {
+          "points": 12000,
+          "bytes": 143611
+        },
+        {
+          "points": 12000,
+          "bytes": 143653
+        },
+        {
+          "points": 12000,
+          "bytes": 143634
+        },
+        {
+          "points": 12000,
+          "bytes": 143744
+        }
+      ],
+      "sha256": "418c13edc3c3d82daee4da231a0ecd4c78213f94ebea94cd0934d6945536a10e",
+      "sourceSha256": "7857ab2fa6fa98dad350d3ace3b1e5066f64c209989bae73d3c13c76e24ab9c0"
+    },
+    {
+      "id": "scene_009_capture_035",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 717566,
+      "firstBytes": 36876,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36864
+        },
+        {
+          "points": 9000,
+          "bytes": 108674
+        },
+        {
+          "points": 12000,
+          "bytes": 143049
+        },
+        {
+          "points": 12000,
+          "bytes": 143028
+        },
+        {
+          "points": 12000,
+          "bytes": 142970
+        },
+        {
+          "points": 12000,
+          "bytes": 142949
+        }
+      ],
+      "sha256": "9ddaba8393a99dac0448d93dc76a6b7ef5d2d3f5102a99b68d528e0b093787b8",
+      "sourceSha256": "64040c1a839bf88823023b237ec7c1ac13ef910038c2dab62b3b99f10841d747"
+    },
+    {
+      "id": "scene_009_capture_035",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 723939,
+      "firstBytes": 37113,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37101
+        },
+        {
+          "points": 9000,
+          "bytes": 109246
+        },
+        {
+          "points": 12000,
+          "bytes": 144460
+        },
+        {
+          "points": 12000,
+          "bytes": 144387
+        },
+        {
+          "points": 12000,
+          "bytes": 144320
+        },
+        {
+          "points": 12000,
+          "bytes": 144393
+        }
+      ],
+      "sha256": "8129101d127e4d2c04cf718595e29ecd8850c2c5454a5e1a6a7e8f1bde86b1fb",
+      "sourceSha256": "dc5a03f234aac200e4c0d8ed26a59aac6e091664fb1467aa6c9db31196ea4620"
+    },
+    {
+      "id": "scene_009_capture_037",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 722021,
+      "firstBytes": 37024,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37012
+        },
+        {
+          "points": 9000,
+          "bytes": 109307
+        },
+        {
+          "points": 12000,
+          "bytes": 143926
+        },
+        {
+          "points": 12000,
+          "bytes": 143932
+        },
+        {
+          "points": 12000,
+          "bytes": 143883
+        },
+        {
+          "points": 12000,
+          "bytes": 143929
+        }
+      ],
+      "sha256": "33c709b1d8f868c12673072b72c28f3f8298492cbc2f0d957ab04057941ebf60",
+      "sourceSha256": "c40e0d9d394da5bffbc1026646137a952d42ac9834873066c6b2108c13b2d125"
+    },
+    {
+      "id": "scene_009_capture_037",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 729769,
+      "firstBytes": 37331,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37319
+        },
+        {
+          "points": 9000,
+          "bytes": 110250
+        },
+        {
+          "points": 12000,
+          "bytes": 145447
+        },
+        {
+          "points": 12000,
+          "bytes": 145666
+        },
+        {
+          "points": 12000,
+          "bytes": 145458
+        },
+        {
+          "points": 12000,
+          "bytes": 145597
+        }
+      ],
+      "sha256": "b201db015270a5b3c2630ff156b5e436812f6e7fbb8a71e935cf10c30507d7a4",
+      "sourceSha256": "828585f33ea18e6de61dc190512d9d0ddc50d6c18713c928c225a77a73f7f427"
+    },
+    {
+      "id": "scene_010_capture_039",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 718684,
+      "firstBytes": 36939,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36927
+        },
+        {
+          "points": 9000,
+          "bytes": 108155
+        },
+        {
+          "points": 12000,
+          "bytes": 143408
+        },
+        {
+          "points": 12000,
+          "bytes": 143395
+        },
+        {
+          "points": 12000,
+          "bytes": 143345
+        },
+        {
+          "points": 12000,
+          "bytes": 143422
+        }
+      ],
+      "sha256": "951e5acf9b1b5a536de187f51fe9a54b85f3e3211e01e113b6814b5b9a778641",
+      "sourceSha256": "4e3d24c472e24d7691f3d8b6ed21dba0c6a8c25527da62960d87b201a621cef5"
+    },
+    {
+      "id": "scene_010_capture_039",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 708878,
+      "firstBytes": 36889,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36877
+        },
+        {
+          "points": 9000,
+          "bytes": 107751
+        },
+        {
+          "points": 12000,
+          "bytes": 140984
+        },
+        {
+          "points": 12000,
+          "bytes": 141218
+        },
+        {
+          "points": 12000,
+          "bytes": 140842
+        },
+        {
+          "points": 12000,
+          "bytes": 141174
+        }
+      ],
+      "sha256": "f719122470d0883c8d02628505ccb78bac63a5a453e0d57f8602e5020b0e7a4f",
+      "sourceSha256": "73eba1b6c7ac575865e2b171b18b68ecb96548fd42090f485153a5d97e0be8c1"
+    },
+    {
+      "id": "scene_011_capture_040",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 701488,
+      "firstBytes": 36566,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36554
+        },
+        {
+          "points": 9000,
+          "bytes": 106752
+        },
+        {
+          "points": 12000,
+          "bytes": 139567
+        },
+        {
+          "points": 12000,
+          "bytes": 139465
+        },
+        {
+          "points": 12000,
+          "bytes": 139698
+        },
+        {
+          "points": 12000,
+          "bytes": 139420
+        }
+      ],
+      "sha256": "6e91ae14681ba3237a1ffe95dc618a7a217ca5faeb8f6c53fb8c1fd42c96ad40",
+      "sourceSha256": "81b998303954e13141b346336525884b1aa95e915f91dddb188b8a7a66811b78"
+    },
+    {
+      "id": "scene_011_capture_040",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 676715,
+      "firstBytes": 35657,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35645
+        },
+        {
+          "points": 9000,
+          "bytes": 102970
+        },
+        {
+          "points": 12000,
+          "bytes": 134310
+        },
+        {
+          "points": 12000,
+          "bytes": 134604
+        },
+        {
+          "points": 12000,
+          "bytes": 134619
+        },
+        {
+          "points": 12000,
+          "bytes": 134535
+        }
+      ],
+      "sha256": "8d0680f2e5a80165fad13e5492d3073ba5e4ab684f2a753cc22ac729d032fdf8",
+      "sourceSha256": "797f4dc31dbc00a9c72c86c6ea80e6f442cb017e5a140aead93bc13bd5d54af1"
+    },
+    {
+      "id": "scene_011_capture_041",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 707643,
+      "firstBytes": 36940,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36928
+        },
+        {
+          "points": 9000,
+          "bytes": 107751
+        },
+        {
+          "points": 12000,
+          "bytes": 140737
+        },
+        {
+          "points": 12000,
+          "bytes": 140761
+        },
+        {
+          "points": 12000,
+          "bytes": 140688
+        },
+        {
+          "points": 12000,
+          "bytes": 140746
+        }
+      ],
+      "sha256": "7374126e6a023e3baf35e076405b6248d53e28a1a5cea20c25b9d085ff9766d7",
+      "sourceSha256": "f2d609b8138073fb0048c2973788ff13f4d773426a853284671a2c79d31c4902"
+    },
+    {
+      "id": "scene_011_capture_041",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 685739,
+      "firstBytes": 35955,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35943
+        },
+        {
+          "points": 9000,
+          "bytes": 104129
+        },
+        {
+          "points": 12000,
+          "bytes": 136298
+        },
+        {
+          "points": 12000,
+          "bytes": 136474
+        },
+        {
+          "points": 12000,
+          "bytes": 136339
+        },
+        {
+          "points": 12000,
+          "bytes": 136524
+        }
+      ],
+      "sha256": "4827327795101ec6d24d0dd64b9f20fd412f1319f662b0a58e387c5f2ae5a5be",
+      "sourceSha256": "9306942206bca139117887b7beeeb680a3c0ed47e2ebae85266353b5c0a97eae"
+    },
+    {
+      "id": "scene_012_capture_044",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 712137,
+      "firstBytes": 36948,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36936
+        },
+        {
+          "points": 9000,
+          "bytes": 108226
+        },
+        {
+          "points": 12000,
+          "bytes": 141705
+        },
+        {
+          "points": 12000,
+          "bytes": 141730
+        },
+        {
+          "points": 12000,
+          "bytes": 141773
+        },
+        {
+          "points": 12000,
+          "bytes": 141735
+        }
+      ],
+      "sha256": "feba3d8825f0e34dafcdd07267e2368b283f4b807e4401a9f62184bced2e5824",
+      "sourceSha256": "1b1665002e63b435e4147893b1e2b5f419d488b89f0dae81c213ea37abc8f2fd"
+    },
+    {
+      "id": "scene_012_capture_044",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 719206,
+      "firstBytes": 36933,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36921
+        },
+        {
+          "points": 9000,
+          "bytes": 108969
+        },
+        {
+          "points": 12000,
+          "bytes": 143368
+        },
+        {
+          "points": 12000,
+          "bytes": 143299
+        },
+        {
+          "points": 12000,
+          "bytes": 143256
+        },
+        {
+          "points": 12000,
+          "bytes": 143361
+        }
+      ],
+      "sha256": "c5cbe5f4266afd38f2db44f6da406acbea0d66f84e2c61578d958ffbbf1aa931",
+      "sourceSha256": "65c0d77dcb146d1ed174d859b64abd2c21cae91b26221850081591befd0c3573"
+    },
+    {
+      "id": "scene_013_capture_045",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 714033,
+      "firstBytes": 37008,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36996
+        },
+        {
+          "points": 9000,
+          "bytes": 108046
+        },
+        {
+          "points": 12000,
+          "bytes": 142384
+        },
+        {
+          "points": 12000,
+          "bytes": 142161
+        },
+        {
+          "points": 12000,
+          "bytes": 142250
+        },
+        {
+          "points": 12000,
+          "bytes": 142164
+        }
+      ],
+      "sha256": "4613158a79098b220a4714bbd3c2c3304d1c50fe1650a686e7256f2c2d76e9e8",
+      "sourceSha256": "a110425b81c1fabe8b61504fcc0d9fb82d4bf194948dbd9883f8b21b7b45d2b7"
+    },
+    {
+      "id": "scene_013_capture_045",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 712241,
+      "firstBytes": 36604,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36592
+        },
+        {
+          "points": 9000,
+          "bytes": 107584
+        },
+        {
+          "points": 12000,
+          "bytes": 142042
+        },
+        {
+          "points": 12000,
+          "bytes": 142020
+        },
+        {
+          "points": 12000,
+          "bytes": 142005
+        },
+        {
+          "points": 12000,
+          "bytes": 141966
+        }
+      ],
+      "sha256": "75f5b408dda9abba5857e3eb46b45874d57f3d8490aa7967e66793134c469d00",
+      "sourceSha256": "1c3d08e6ece02e0ff5055371af404e33e8bf5b1bbfd6fbb0b065e44ee0bd7d4e"
+    },
+    {
+      "id": "scene_013_capture_046",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 718925,
+      "firstBytes": 37108,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37096
+        },
+        {
+          "points": 9000,
+          "bytes": 109123
+        },
+        {
+          "points": 12000,
+          "bytes": 143180
+        },
+        {
+          "points": 12000,
+          "bytes": 143112
+        },
+        {
+          "points": 12000,
+          "bytes": 143111
+        },
+        {
+          "points": 12000,
+          "bytes": 143271
+        }
+      ],
+      "sha256": "e0748e2f4cc03ba347917c48a29faa72967d6f8baf6cb26c532ccc602daa6f9b",
+      "sourceSha256": "5d1f40d6800327adb325370c7335e204cddbdd9845655656f822449ded9c4b06"
+    },
+    {
+      "id": "scene_013_capture_046",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 720431,
+      "firstBytes": 36949,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36937
+        },
+        {
+          "points": 9000,
+          "bytes": 109056
+        },
+        {
+          "points": 12000,
+          "bytes": 143577
+        },
+        {
+          "points": 12000,
+          "bytes": 143610
+        },
+        {
+          "points": 12000,
+          "bytes": 143667
+        },
+        {
+          "points": 12000,
+          "bytes": 143552
+        }
+      ],
+      "sha256": "a60f702a331857c2b47a0ba39272313ed22c814e16c2d20aa64ede086a96c238",
+      "sourceSha256": "dfc4aa1718c9bfc0fe5c427620b319427bf260761e63802466bd45b63a7ad8cd"
+    },
+    {
+      "id": "scene_014_capture_049",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 698014,
+      "firstBytes": 36319,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36307
+        },
+        {
+          "points": 9000,
+          "bytes": 105482
+        },
+        {
+          "points": 12000,
+          "bytes": 139042
+        },
+        {
+          "points": 12000,
+          "bytes": 139057
+        },
+        {
+          "points": 12000,
+          "bytes": 139019
+        },
+        {
+          "points": 12000,
+          "bytes": 139075
+        }
+      ],
+      "sha256": "87d3d819f8ada4189c5da1aa536e6c6181a88f213e7c2a7b3638b7e075845bf4",
+      "sourceSha256": "c6fbc67f6c127097cbeb01aaca2887182617dd92ee495541f953164b5ea7826d"
+    },
+    {
+      "id": "scene_014_capture_049",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 696189,
+      "firstBytes": 36419,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36407
+        },
+        {
+          "points": 9000,
+          "bytes": 105842
+        },
+        {
+          "points": 12000,
+          "bytes": 138527
+        },
+        {
+          "points": 12000,
+          "bytes": 138357
+        },
+        {
+          "points": 12000,
+          "bytes": 138665
+        },
+        {
+          "points": 12000,
+          "bytes": 138359
+        }
+      ],
+      "sha256": "b1d27a8ae7e2ea12cf53ae2a2224c3a06a6f3390977e017cafd708ef31134092",
+      "sourceSha256": "2cb5c82cec00b6704cd0d5ebc639fafb3080e7ed1fe5f8644e5fc21dace464fb"
+    },
+    {
+      "id": "scene_014_capture_051",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 708254,
+      "firstBytes": 36809,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36797
+        },
+        {
+          "points": 9000,
+          "bytes": 107024
+        },
+        {
+          "points": 12000,
+          "bytes": 141146
+        },
+        {
+          "points": 12000,
+          "bytes": 141045
+        },
+        {
+          "points": 12000,
+          "bytes": 141120
+        },
+        {
+          "points": 12000,
+          "bytes": 141090
+        }
+      ],
+      "sha256": "30e098b88212cbe96578f9081863d24ad0ba11e0b4cc426b0863cb1ee051c1a4",
+      "sourceSha256": "36737618f2c19304572625dca743fdea5d805c1c9debcb7769a02c7a393eea90"
+    },
+    {
+      "id": "scene_014_capture_051",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 704890,
+      "firstBytes": 36838,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36826
+        },
+        {
+          "points": 9000,
+          "bytes": 107211
+        },
+        {
+          "points": 12000,
+          "bytes": 140388
+        },
+        {
+          "points": 12000,
+          "bytes": 140276
+        },
+        {
+          "points": 12000,
+          "bytes": 140075
+        },
+        {
+          "points": 12000,
+          "bytes": 140082
+        }
+      ],
+      "sha256": "7682b933237a5ab6c137334e90bd2fefb5a365c2bb37a2da86ad1aef4f88fcdd",
+      "sourceSha256": "a4c73636a473ef528660308fd39157a70e72c7ca30dcdd3bd8ca994d1ca5cf4e"
+    },
+    {
+      "id": "scene_015_capture_053",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 703897,
+      "firstBytes": 36642,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36630
+        },
+        {
+          "points": 9000,
+          "bytes": 106946
+        },
+        {
+          "points": 12000,
+          "bytes": 140092
+        },
+        {
+          "points": 12000,
+          "bytes": 140121
+        },
+        {
+          "points": 12000,
+          "bytes": 140057
+        },
+        {
+          "points": 12000,
+          "bytes": 140019
+        }
+      ],
+      "sha256": "3275a173e9d58cf0b0de5981fad85949283cf2df57ca10719afadcee71abe725",
+      "sourceSha256": "8e239be2de2b6295360e6b10b6ed5d572e92858a4c283767237bd940a74726c9"
+    },
+    {
+      "id": "scene_015_capture_053",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 721252,
+      "firstBytes": 37239,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37227
+        },
+        {
+          "points": 9000,
+          "bytes": 109595
+        },
+        {
+          "points": 12000,
+          "bytes": 143510
+        },
+        {
+          "points": 12000,
+          "bytes": 143619
+        },
+        {
+          "points": 12000,
+          "bytes": 143626
+        },
+        {
+          "points": 12000,
+          "bytes": 143643
+        }
+      ],
+      "sha256": "430f9b837ddf4b04ff0b302ed23e5821acfcedb4e4cd2ff766179067928881f2",
+      "sourceSha256": "10fdf0f02f50b8d86b9b4aef809e523d8ba95a8a688286d1780d9c1a6f532a95"
+    },
+    {
+      "id": "scene_015_capture_055",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 701267,
+      "firstBytes": 36728,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36716
+        },
+        {
+          "points": 9000,
+          "bytes": 106806
+        },
+        {
+          "points": 12000,
+          "bytes": 139459
+        },
+        {
+          "points": 12000,
+          "bytes": 139469
+        },
+        {
+          "points": 12000,
+          "bytes": 139383
+        },
+        {
+          "points": 12000,
+          "bytes": 139402
+        }
+      ],
+      "sha256": "dd60dc550db9db21c77de32e6d0fc83f201b69b5b7abd09aac5bbd006dd4f0d9",
+      "sourceSha256": "3b8b21f7979ee6219d69bd75184ceac64e9bd5bf6413da45c285afdcf6bbfad2"
+    },
+    {
+      "id": "scene_015_capture_055",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 717545,
+      "firstBytes": 37153,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37141
+        },
+        {
+          "points": 9000,
+          "bytes": 108914
+        },
+        {
+          "points": 12000,
+          "bytes": 142843
+        },
+        {
+          "points": 12000,
+          "bytes": 142850
+        },
+        {
+          "points": 12000,
+          "bytes": 142884
+        },
+        {
+          "points": 12000,
+          "bytes": 142881
+        }
+      ],
+      "sha256": "754eb23afdfe8a5d09e100b653d6d4df09f97511d8f24ac595502fdd261fb45a",
+      "sourceSha256": "d4ff57613d727146e5479a158435af2e3cf87a959125bc686dd4b973317aaf03"
+    },
+    {
+      "id": "scene_016_capture_057",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 709257,
+      "firstBytes": 36622,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36610
+        },
+        {
+          "points": 9000,
+          "bytes": 107455
+        },
+        {
+          "points": 12000,
+          "bytes": 141325
+        },
+        {
+          "points": 12000,
+          "bytes": 141241
+        },
+        {
+          "points": 12000,
+          "bytes": 141195
+        },
+        {
+          "points": 12000,
+          "bytes": 141399
+        }
+      ],
+      "sha256": "044a17b37731a3b43986204a87229ec095ce0cfd16296a7a12756019b6d53ac9",
+      "sourceSha256": "c25e5a360cb0c470117372326fbd2f23da0bc879618c2695dedd87b60cabec6e"
+    },
+    {
+      "id": "scene_016_capture_057",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 731760,
+      "firstBytes": 37523,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37511
+        },
+        {
+          "points": 9000,
+          "bytes": 110526
+        },
+        {
+          "points": 12000,
+          "bytes": 145939
+        },
+        {
+          "points": 12000,
+          "bytes": 145865
+        },
+        {
+          "points": 12000,
+          "bytes": 146005
+        },
+        {
+          "points": 12000,
+          "bytes": 145882
+        }
+      ],
+      "sha256": "53de87c4ef7c3be90854d3477c70da93828a02718191cfdc8bde941c80820adc",
+      "sourceSha256": "02be666694fd093f97f4906854f13d231f96a4e873b7f73097e610cfcef400be"
+    },
+    {
+      "id": "scene_016_capture_058",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 695099,
+      "firstBytes": 36231,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36219
+        },
+        {
+          "points": 9000,
+          "bytes": 105428
+        },
+        {
+          "points": 12000,
+          "bytes": 138414
+        },
+        {
+          "points": 12000,
+          "bytes": 138259
+        },
+        {
+          "points": 12000,
+          "bytes": 138369
+        },
+        {
+          "points": 12000,
+          "bytes": 138378
+        }
+      ],
+      "sha256": "ed2f5fdbb1c760724d57626515664ba93c24ad8c0f679ff51f2b35528cb20b86",
+      "sourceSha256": "30158917a5bc40054cb6a6ccc0b5c45aeb58d5913e7ef0b994a85aeb1cab7fec"
+    },
+    {
+      "id": "scene_016_capture_058",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 729368,
+      "firstBytes": 37331,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37319
+        },
+        {
+          "points": 9000,
+          "bytes": 110018
+        },
+        {
+          "points": 12000,
+          "bytes": 145395
+        },
+        {
+          "points": 12000,
+          "bytes": 145496
+        },
+        {
+          "points": 12000,
+          "bytes": 145595
+        },
+        {
+          "points": 12000,
+          "bytes": 145513
+        }
+      ],
+      "sha256": "48ad8878ce37d0747fb814378c2a9a4fb902094887c9c0990b9cedfc16c2e415",
+      "sourceSha256": "55bafd957be730a77d06237f91c1b246d8c0f5cae653ca51ceaec410f790574b"
+    },
+    {
+      "id": "scene_016_capture_059",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 709110,
+      "firstBytes": 36646,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36634
+        },
+        {
+          "points": 9000,
+          "bytes": 107524
+        },
+        {
+          "points": 12000,
+          "bytes": 141276
+        },
+        {
+          "points": 12000,
+          "bytes": 141254
+        },
+        {
+          "points": 12000,
+          "bytes": 141199
+        },
+        {
+          "points": 12000,
+          "bytes": 141191
+        }
+      ],
+      "sha256": "40d03f18cb51024e9f4c6d1cc974e3e679270f6185304c138707f3f1f68feed5",
+      "sourceSha256": "1818c44a27d6ac51c1f549e4000821d6d20e2faa3e59d563e982c1dc33dea354"
+    },
+    {
+      "id": "scene_016_capture_059",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 726302,
+      "firstBytes": 37240,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37228
+        },
+        {
+          "points": 9000,
+          "bytes": 109424
+        },
+        {
+          "points": 12000,
+          "bytes": 144906
+        },
+        {
+          "points": 12000,
+          "bytes": 144931
+        },
+        {
+          "points": 12000,
+          "bytes": 144916
+        },
+        {
+          "points": 12000,
+          "bytes": 144865
+        }
+      ],
+      "sha256": "ac8d081d629a4f06f625e10de332e0a0e3e6cc63f0f102a8f6385ee45fde7ba8",
+      "sourceSha256": "4e7259bb5bbe0a138237d4658f0fd8af90948404f476f881651645b150449487"
+    },
+    {
+      "id": "scene_017_capture_060",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 717082,
+      "firstBytes": 36822,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36810
+        },
+        {
+          "points": 9000,
+          "bytes": 108477
+        },
+        {
+          "points": 12000,
+          "bytes": 142963
+        },
+        {
+          "points": 12000,
+          "bytes": 142941
+        },
+        {
+          "points": 12000,
+          "bytes": 143013
+        },
+        {
+          "points": 12000,
+          "bytes": 142846
+        }
+      ],
+      "sha256": "ad59ba945665232e90796b27a70d4419ebc83b489991f068e4c6e7d504784066",
+      "sourceSha256": "a6ab97c6646da0cd552849396c420fe19d28e3fd8ae43eb49734122e5a2c2b03"
+    },
+    {
+      "id": "scene_017_capture_060",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 722002,
+      "firstBytes": 36683,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36671
+        },
+        {
+          "points": 9000,
+          "bytes": 108662
+        },
+        {
+          "points": 12000,
+          "bytes": 144206
+        },
+        {
+          "points": 12000,
+          "bytes": 144170
+        },
+        {
+          "points": 12000,
+          "bytes": 144134
+        },
+        {
+          "points": 12000,
+          "bytes": 144127
+        }
+      ],
+      "sha256": "e15a532d0c9313dafaba38ad54455c2f6a981c506061ecfc8a47779e3223ab30",
+      "sourceSha256": "41a37cef08e2ca128bcfd82d517444f6c9319e93beb81e26b85ddbf9adecf9ea"
+    },
+    {
+      "id": "scene_018_capture_061",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 709575,
+      "firstBytes": 36964,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36952
+        },
+        {
+          "points": 9000,
+          "bytes": 107175
+        },
+        {
+          "points": 12000,
+          "bytes": 141425
+        },
+        {
+          "points": 12000,
+          "bytes": 141229
+        },
+        {
+          "points": 12000,
+          "bytes": 141307
+        },
+        {
+          "points": 12000,
+          "bytes": 141455
+        }
+      ],
+      "sha256": "0591bea4af3fbd85fe75365a0bf6158a30c6326161585881467da0030829d1af",
+      "sourceSha256": "3fc15d617ef2880787c8a5bd3c9cb88b65f1c9aea9756e0ea19d2c1667744bc4"
+    },
+    {
+      "id": "scene_018_capture_061",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 701504,
+      "firstBytes": 36628,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36616
+        },
+        {
+          "points": 9000,
+          "bytes": 106162
+        },
+        {
+          "points": 12000,
+          "bytes": 139587
+        },
+        {
+          "points": 12000,
+          "bytes": 139714
+        },
+        {
+          "points": 12000,
+          "bytes": 139641
+        },
+        {
+          "points": 12000,
+          "bytes": 139752
+        }
+      ],
+      "sha256": "db31dc789bbf462b5a982ab3b6f4975204b88a9d209b852cf5e8cdd04fd69eb1",
+      "sourceSha256": "4c2a175f22a5fafc6e412d6f3e3ca292e0fa7a240a5790722f0648eee72a0d0f"
+    },
+    {
+      "id": "scene_019_capture_062",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 692460,
+      "firstBytes": 36220,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36208
+        },
+        {
+          "points": 9000,
+          "bytes": 104937
+        },
+        {
+          "points": 12000,
+          "bytes": 137846
+        },
+        {
+          "points": 12000,
+          "bytes": 137931
+        },
+        {
+          "points": 12000,
+          "bytes": 137782
+        },
+        {
+          "points": 12000,
+          "bytes": 137724
+        }
+      ],
+      "sha256": "d39e288cff83f5fc0a7b24770ef38da0995d757ebce3113161eba8d9f79ea077",
+      "sourceSha256": "8ffbb9678aafbc004130cec2f6f59715c0bfa75dd8a600050cb6e974bddb7e9c"
+    },
+    {
+      "id": "scene_019_capture_062",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 670025,
+      "firstBytes": 35282,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35270
+        },
+        {
+          "points": 9000,
+          "bytes": 101933
+        },
+        {
+          "points": 12000,
+          "bytes": 133209
+        },
+        {
+          "points": 12000,
+          "bytes": 133229
+        },
+        {
+          "points": 12000,
+          "bytes": 133137
+        },
+        {
+          "points": 12000,
+          "bytes": 133215
+        }
+      ],
+      "sha256": "045f9b33afe0d2809f300d3f3fef88467ca79c9279ddf39c285e53cf664e3707",
+      "sourceSha256": "c162f0832e38cce66986ee2c73c9dae842a4fe56ca4b88b397b923de21e463d4"
+    },
+    {
+      "id": "scene_019_capture_064",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 700429,
+      "firstBytes": 36573,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36561
+        },
+        {
+          "points": 9000,
+          "bytes": 106165
+        },
+        {
+          "points": 12000,
+          "bytes": 139367
+        },
+        {
+          "points": 12000,
+          "bytes": 139436
+        },
+        {
+          "points": 12000,
+          "bytes": 139340
+        },
+        {
+          "points": 12000,
+          "bytes": 139528
+        }
+      ],
+      "sha256": "6458256bdb45b1034be0399ebaac62c1b4042551fb7deed4b66f316cd8c0297d",
+      "sourceSha256": "0568236fd3feba7db2f1e7b093366a7acd909760b9d21e077c2c0e66f37631a4"
+    },
+    {
+      "id": "scene_019_capture_064",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 669109,
+      "firstBytes": 35479,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35467
+        },
+        {
+          "points": 9000,
+          "bytes": 101881
+        },
+        {
+          "points": 12000,
+          "bytes": 132957
+        },
+        {
+          "points": 12000,
+          "bytes": 132933
+        },
+        {
+          "points": 12000,
+          "bytes": 132949
+        },
+        {
+          "points": 12000,
+          "bytes": 132890
+        }
+      ],
+      "sha256": "c474ac71f66d2b50c5ffd922b7cc5900c2d6f8ce979a30407dccc2b93b4f2d81",
+      "sourceSha256": "2fd5859096d3d35633ab11d72a98cc65385ade185406f0c089fd7efabff58c93"
+    },
+    {
+      "id": "scene_020_capture_066",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 695507,
+      "firstBytes": 36182,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36170
+        },
+        {
+          "points": 9000,
+          "bytes": 105288
+        },
+        {
+          "points": 12000,
+          "bytes": 138626
+        },
+        {
+          "points": 12000,
+          "bytes": 138451
+        },
+        {
+          "points": 12000,
+          "bytes": 138446
+        },
+        {
+          "points": 12000,
+          "bytes": 138494
+        }
+      ],
+      "sha256": "b08a716a0df701a113273927a857ffc253e19f6ed84757e6bfc9fb2913b159e9",
+      "sourceSha256": "d72139bbffd489cc0568e1931ca6320a5f30bca57bbf7bfcf2e2c574882eb003"
+    },
+    {
+      "id": "scene_020_capture_066",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 717189,
+      "firstBytes": 37010,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36998
+        },
+        {
+          "points": 9000,
+          "bytes": 108313
+        },
+        {
+          "points": 12000,
+          "bytes": 142976
+        },
+        {
+          "points": 12000,
+          "bytes": 142998
+        },
+        {
+          "points": 12000,
+          "bytes": 142975
+        },
+        {
+          "points": 12000,
+          "bytes": 142897
+        }
+      ],
+      "sha256": "db042057bec2d3475c2ca722e2dcb602a1aaf93729515fd4135d7d39fcfdd3bd",
+      "sourceSha256": "e550a6b64c472aeedae8a6ef35d6d60e1e477d93e0d88600f1ee38ba23a43d26"
+    },
+    {
+      "id": "scene_020_capture_067",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 689500,
+      "firstBytes": 36047,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36035
+        },
+        {
+          "points": 9000,
+          "bytes": 104350
+        },
+        {
+          "points": 12000,
+          "bytes": 137219
+        },
+        {
+          "points": 12000,
+          "bytes": 137412
+        },
+        {
+          "points": 12000,
+          "bytes": 137166
+        },
+        {
+          "points": 12000,
+          "bytes": 137286
+        }
+      ],
+      "sha256": "8f512503a5c6a211d97654616e78ed482ae9660e74352695b15db07f821774f0",
+      "sourceSha256": "da90623eef5326b4e5dee23ada2dc648921976538f82cf4ca186f45cd97e3928"
+    },
+    {
+      "id": "scene_020_capture_067",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 712536,
+      "firstBytes": 36912,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36900
+        },
+        {
+          "points": 9000,
+          "bytes": 107794
+        },
+        {
+          "points": 12000,
+          "bytes": 141848
+        },
+        {
+          "points": 12000,
+          "bytes": 142070
+        },
+        {
+          "points": 12000,
+          "bytes": 141967
+        },
+        {
+          "points": 12000,
+          "bytes": 141925
+        }
+      ],
+      "sha256": "a4995b6a6496b903caa56226c5ed7fc4d08421f286927f79ea1a5a92a4fcba8c",
+      "sourceSha256": "2a6c63db774f69e1ca2a9a745cdc308c9f72f2192011470d2d05eeeaf6ecf63b"
+    },
+    {
+      "id": "scene_021_capture_068",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 669599,
+      "firstBytes": 35001,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 34989
+        },
+        {
+          "points": 9000,
+          "bytes": 101347
+        },
+        {
+          "points": 12000,
+          "bytes": 133334
+        },
+        {
+          "points": 12000,
+          "bytes": 133244
+        },
+        {
+          "points": 12000,
+          "bytes": 133241
+        },
+        {
+          "points": 12000,
+          "bytes": 133412
+        }
+      ],
+      "sha256": "3a50e4203a7999d2078fca1946a66c71a559bd5a27fd5a44272b7a8211d51ea4",
+      "sourceSha256": "29e86d90ef00dd8306188d3b8f21b2bb7bf1f9f136985da240681d04f74156e2"
+    },
+    {
+      "id": "scene_021_capture_068",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 708236,
+      "firstBytes": 36907,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36895
+        },
+        {
+          "points": 9000,
+          "bytes": 107343
+        },
+        {
+          "points": 12000,
+          "bytes": 140922
+        },
+        {
+          "points": 12000,
+          "bytes": 140977
+        },
+        {
+          "points": 12000,
+          "bytes": 141030
+        },
+        {
+          "points": 12000,
+          "bytes": 141037
+        }
+      ],
+      "sha256": "86054d3624fc5ff5258b9a0336a0e4c296aefd3ff141d534e63353ae887b7cc2",
+      "sourceSha256": "4a7c97a7240d994f8522a3d5b2c4894d97e4942011f7f9e7891f3a9c9bfac5be"
+    },
+    {
+      "id": "scene_021_capture_070",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 686738,
+      "firstBytes": 36080,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36068
+        },
+        {
+          "points": 9000,
+          "bytes": 103998
+        },
+        {
+          "points": 12000,
+          "bytes": 136658
+        },
+        {
+          "points": 12000,
+          "bytes": 136656
+        },
+        {
+          "points": 12000,
+          "bytes": 136626
+        },
+        {
+          "points": 12000,
+          "bytes": 136700
+        }
+      ],
+      "sha256": "2f57a592370a4fa2266caab710085da2b430d08b0788f474068d3880f207b2e3",
+      "sourceSha256": "55c6010fdb4cbfdd46715f68d8e54f2a331ed62a75fe0c92602f0cbe075d3a7e"
+    },
+    {
+      "id": "scene_021_capture_070",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 707136,
+      "firstBytes": 36869,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36857
+        },
+        {
+          "points": 9000,
+          "bytes": 107349
+        },
+        {
+          "points": 12000,
+          "bytes": 140654
+        },
+        {
+          "points": 12000,
+          "bytes": 140763
+        },
+        {
+          "points": 12000,
+          "bytes": 140818
+        },
+        {
+          "points": 12000,
+          "bytes": 140663
+        }
+      ],
+      "sha256": "a2c0528b0e1fa05954643f931ce579a94101714ad7aa369b9121a12e72cbe664",
+      "sourceSha256": "1418b6cf999b6b77369609b078389a2a416bdb0678251c43d8135e1c3941e348"
+    },
+    {
+      "id": "scene_022_capture_071",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 679532,
+      "firstBytes": 35464,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35452
+        },
+        {
+          "points": 9000,
+          "bytes": 102882
+        },
+        {
+          "points": 12000,
+          "bytes": 135252
+        },
+        {
+          "points": 12000,
+          "bytes": 135309
+        },
+        {
+          "points": 12000,
+          "bytes": 135209
+        },
+        {
+          "points": 12000,
+          "bytes": 135396
+        }
+      ],
+      "sha256": "0bed3ddb4fe36b54ba359db7c9ca7e5de6860a5dd4634f7e353f4621b32fdd25",
+      "sourceSha256": "c30d610e017af37801ddacfb9473239bffd4fee8a1fca2c3f82c2b134124ff71"
+    },
+    {
+      "id": "scene_022_capture_071",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 702368,
+      "firstBytes": 36463,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36451
+        },
+        {
+          "points": 9000,
+          "bytes": 106190
+        },
+        {
+          "points": 12000,
+          "bytes": 139851
+        },
+        {
+          "points": 12000,
+          "bytes": 139928
+        },
+        {
+          "points": 12000,
+          "bytes": 139927
+        },
+        {
+          "points": 12000,
+          "bytes": 139989
+        }
+      ],
+      "sha256": "d09ac26b457b59d320055ea09dc812a489462ee06600ddad28aae12049431a26",
+      "sourceSha256": "b7ada24dfbe62c80e467e0c4d58b587e721a2be7b1be13cc82ec4bfd83245b96"
+    },
+    {
+      "id": "scene_023_capture_072",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 705254,
+      "firstBytes": 36698,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36686
+        },
+        {
+          "points": 9000,
+          "bytes": 106595
+        },
+        {
+          "points": 12000,
+          "bytes": 140556
+        },
+        {
+          "points": 12000,
+          "bytes": 140345
+        },
+        {
+          "points": 12000,
+          "bytes": 140535
+        },
+        {
+          "points": 12000,
+          "bytes": 140505
+        }
+      ],
+      "sha256": "13c27f39e3b0c05120958c13109a8f402aee0d914c38c499a974cdd1abcb5f59",
+      "sourceSha256": "dc676c948c8fa08e0a4b9140591de3d1901398fce553a618e259d187d515b7e1"
+    },
+    {
+      "id": "scene_023_capture_072",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 718257,
+      "firstBytes": 36964,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36952
+        },
+        {
+          "points": 9000,
+          "bytes": 108207
+        },
+        {
+          "points": 12000,
+          "bytes": 143361
+        },
+        {
+          "points": 12000,
+          "bytes": 143146
+        },
+        {
+          "points": 12000,
+          "bytes": 143294
+        },
+        {
+          "points": 12000,
+          "bytes": 143265
+        }
+      ],
+      "sha256": "fc8b10ebd3dc28d3e2ea89ffe12723b4d4e729e33b13cc54c7e423cab1fd6bf8",
+      "sourceSha256": "d8ad524070c6a973c649c1c7b206495f799ecbfe61d9660383e2173fd219c7a0"
+    },
+    {
+      "id": "scene_024_capture_073",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 711025,
+      "firstBytes": 36784,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36772
+        },
+        {
+          "points": 9000,
+          "bytes": 107515
+        },
+        {
+          "points": 12000,
+          "bytes": 141723
+        },
+        {
+          "points": 12000,
+          "bytes": 141708
+        },
+        {
+          "points": 12000,
+          "bytes": 141591
+        },
+        {
+          "points": 12000,
+          "bytes": 141684
+        }
+      ],
+      "sha256": "2a1c92865b6d76426c95adfd1361754e8b283c6b42c3665308c02474267087cb",
+      "sourceSha256": "22c98069c04641018f470593027960287a710427ab4b1d51f68d877c652d7b39"
+    },
+    {
+      "id": "scene_024_capture_073",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 719952,
+      "firstBytes": 37046,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37034
+        },
+        {
+          "points": 9000,
+          "bytes": 108869
+        },
+        {
+          "points": 12000,
+          "bytes": 143426
+        },
+        {
+          "points": 12000,
+          "bytes": 143481
+        },
+        {
+          "points": 12000,
+          "bytes": 143509
+        },
+        {
+          "points": 12000,
+          "bytes": 143601
+        }
+      ],
+      "sha256": "97ec6a7b0e72c665437136ad407bf0c9a543adc4754b19fbe3c0ca40fe02551d",
+      "sourceSha256": "de462974547077727745e36c321fd8fb5ae5e4c3d267b722211418ea411111b0"
+    },
+    {
+      "id": "scene_024_capture_074",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 716285,
+      "firstBytes": 37089,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37077
+        },
+        {
+          "points": 9000,
+          "bytes": 108490
+        },
+        {
+          "points": 12000,
+          "bytes": 142571
+        },
+        {
+          "points": 12000,
+          "bytes": 142683
+        },
+        {
+          "points": 12000,
+          "bytes": 142724
+        },
+        {
+          "points": 12000,
+          "bytes": 142708
+        }
+      ],
+      "sha256": "254eaecab67ab61deda533677e7691757d799e4f20ce3469c9acebd4922ff2ca",
+      "sourceSha256": "d17cc5316dd93ad2882b1c033ee91c68e0917848605095a58077af48274465bb"
+    },
+    {
+      "id": "scene_024_capture_074",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 729014,
+      "firstBytes": 37413,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37401
+        },
+        {
+          "points": 9000,
+          "bytes": 110123
+        },
+        {
+          "points": 12000,
+          "bytes": 145367
+        },
+        {
+          "points": 12000,
+          "bytes": 145407
+        },
+        {
+          "points": 12000,
+          "bytes": 145308
+        },
+        {
+          "points": 12000,
+          "bytes": 145376
+        }
+      ],
+      "sha256": "99cfff7712a1ab2b0869d1a857887114cbe04dd6e3f7f2d011bf205ba1029202",
+      "sourceSha256": "63d1d5161251f9a36e81536680d9c88ddf8aacd2fbbdfe6f0eec92fe4c568e6d"
+    },
+    {
+      "id": "scene_025_capture_077",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 705626,
+      "firstBytes": 36579,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36567
+        },
+        {
+          "points": 9000,
+          "bytes": 106677
+        },
+        {
+          "points": 12000,
+          "bytes": 140579
+        },
+        {
+          "points": 12000,
+          "bytes": 140672
+        },
+        {
+          "points": 12000,
+          "bytes": 140522
+        },
+        {
+          "points": 12000,
+          "bytes": 140577
+        }
+      ],
+      "sha256": "af8d9b32036ac9dd8304611aa3670cfb22076a0e34e6c329d03e6a1696c5e8cf",
+      "sourceSha256": "7e35989d58bd9b31652daafecbbd9aa9e24116ff1e5c0d006b25e79523af990f"
+    },
+    {
+      "id": "scene_025_capture_077",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 710994,
+      "firstBytes": 36421,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36409
+        },
+        {
+          "points": 9000,
+          "bytes": 107724
+        },
+        {
+          "points": 12000,
+          "bytes": 141797
+        },
+        {
+          "points": 12000,
+          "bytes": 141496
+        },
+        {
+          "points": 12000,
+          "bytes": 141800
+        },
+        {
+          "points": 12000,
+          "bytes": 141736
+        }
+      ],
+      "sha256": "8b275c2a94e77ad1b44ccfec0b4e5b754c416244f8eedcb6e1c50f9f8ef34d95",
+      "sourceSha256": "9bad80dc013358510b7c11a153238b0ce81a70564412506c18fb1cfb85bed066"
+    },
+    {
+      "id": "scene_026_capture_078",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 722033,
+      "firstBytes": 37255,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37243
+        },
+        {
+          "points": 9000,
+          "bytes": 109060
+        },
+        {
+          "points": 12000,
+          "bytes": 143856
+        },
+        {
+          "points": 12000,
+          "bytes": 143999
+        },
+        {
+          "points": 12000,
+          "bytes": 143947
+        },
+        {
+          "points": 12000,
+          "bytes": 143896
+        }
+      ],
+      "sha256": "c35d5176e54067883c5559660e4e21f15aa2128ac9c443d8aaa99bda8783c125",
+      "sourceSha256": "eb5361d2bd57b9ba96c1fb999868b90e84bc64bce9a0ecb05fa5db287817f020"
+    },
+    {
+      "id": "scene_026_capture_078",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 723916,
+      "firstBytes": 37073,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37061
+        },
+        {
+          "points": 9000,
+          "bytes": 109323
+        },
+        {
+          "points": 12000,
+          "bytes": 144488
+        },
+        {
+          "points": 12000,
+          "bytes": 144358
+        },
+        {
+          "points": 12000,
+          "bytes": 144332
+        },
+        {
+          "points": 12000,
+          "bytes": 144322
+        }
+      ],
+      "sha256": "81545f17d97512f42b201634b48c967d599d361e2cc8e850b16ea3989e9edbec",
+      "sourceSha256": "992cfcf6824e984a01089fbb3510e9ea25cd99e114f1fcd5dd71e2e1fce1406a"
+    },
+    {
+      "id": "scene_026_capture_080",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 713104,
+      "firstBytes": 36956,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36944
+        },
+        {
+          "points": 9000,
+          "bytes": 107671
+        },
+        {
+          "points": 12000,
+          "bytes": 142048
+        },
+        {
+          "points": 12000,
+          "bytes": 142209
+        },
+        {
+          "points": 12000,
+          "bytes": 142088
+        },
+        {
+          "points": 12000,
+          "bytes": 142112
+        }
+      ],
+      "sha256": "403431105bd74af14b6eccac599058a0bf50bea8cab14de77150807592e59cd7",
+      "sourceSha256": "61cad4e28e459d72ada5d8325b1304dd08795915f1acdbb6ca0889cce8e4f323"
+    },
+    {
+      "id": "scene_026_capture_080",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 720474,
+      "firstBytes": 36973,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36961
+        },
+        {
+          "points": 9000,
+          "bytes": 108680
+        },
+        {
+          "points": 12000,
+          "bytes": 143695
+        },
+        {
+          "points": 12000,
+          "bytes": 143787
+        },
+        {
+          "points": 12000,
+          "bytes": 143645
+        },
+        {
+          "points": 12000,
+          "bytes": 143674
+        }
+      ],
+      "sha256": "bbcfa7aa7f7516d0d426ec910973f9bf3e355f22875c2446ffdf82109ce4128f",
+      "sourceSha256": "05e6d578a82cfa5d3d5467f3afe24bbe81c20e89bbe789e39573d4b0dfbb9bb0"
+    },
+    {
+      "id": "scene_027_capture_081",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 695270,
+      "firstBytes": 36360,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36348
+        },
+        {
+          "points": 9000,
+          "bytes": 105730
+        },
+        {
+          "points": 12000,
+          "bytes": 138256
+        },
+        {
+          "points": 12000,
+          "bytes": 138341
+        },
+        {
+          "points": 12000,
+          "bytes": 138289
+        },
+        {
+          "points": 12000,
+          "bytes": 138274
+        }
+      ],
+      "sha256": "f4e40dd92d5578e18a0c347bcb67a6485eb5f94bb510bc9119ad354a649290ce",
+      "sourceSha256": "8bc8e71e40aaa89883b627895fa1ebdf946a3211f7ed01424a80acef1e33f9f6"
+    },
+    {
+      "id": "scene_027_capture_081",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 718011,
+      "firstBytes": 36983,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36971
+        },
+        {
+          "points": 9000,
+          "bytes": 108553
+        },
+        {
+          "points": 12000,
+          "bytes": 143116
+        },
+        {
+          "points": 12000,
+          "bytes": 143153
+        },
+        {
+          "points": 12000,
+          "bytes": 143011
+        },
+        {
+          "points": 12000,
+          "bytes": 143175
+        }
+      ],
+      "sha256": "bc32d733fa26f13f29c15dfb5f7da098aa081889756f79ecd2907f2e530b2af9",
+      "sourceSha256": "c9fb04fd8ca019417ae131ebf1449d07f7482f961e3ba459716892615b81a33a"
+    },
+    {
+      "id": "scene_027_capture_082",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 696681,
+      "firstBytes": 36311,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36299
+        },
+        {
+          "points": 9000,
+          "bytes": 106168
+        },
+        {
+          "points": 12000,
+          "bytes": 138511
+        },
+        {
+          "points": 12000,
+          "bytes": 138576
+        },
+        {
+          "points": 12000,
+          "bytes": 138565
+        },
+        {
+          "points": 12000,
+          "bytes": 138530
+        }
+      ],
+      "sha256": "47a752c5eba1a4c101d08d1deee6600ff90fdf62fe82ce746c9f5dab6f093428",
+      "sourceSha256": "1588ffc99b95021b3321198982a2233e41a50b4202deb980d1cbd5a275f2f551"
+    },
+    {
+      "id": "scene_027_capture_082",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 723051,
+      "firstBytes": 37077,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37065
+        },
+        {
+          "points": 9000,
+          "bytes": 109448
+        },
+        {
+          "points": 12000,
+          "bytes": 144127
+        },
+        {
+          "points": 12000,
+          "bytes": 144166
+        },
+        {
+          "points": 12000,
+          "bytes": 144102
+        },
+        {
+          "points": 12000,
+          "bytes": 144111
+        }
+      ],
+      "sha256": "26713f11b45abef5406becfa2ca50ce4c842c607c1852eb9cf737702b23aaf5e",
+      "sourceSha256": "53640c724c90cbb26e175214a6605a2e76ee457314241921e3bcf7bd2ec51aa1"
+    },
+    {
+      "id": "scene_028_capture_083",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 688062,
+      "firstBytes": 36016,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36004
+        },
+        {
+          "points": 9000,
+          "bytes": 104845
+        },
+        {
+          "points": 12000,
+          "bytes": 136918
+        },
+        {
+          "points": 12000,
+          "bytes": 136897
+        },
+        {
+          "points": 12000,
+          "bytes": 136717
+        },
+        {
+          "points": 12000,
+          "bytes": 136649
+        }
+      ],
+      "sha256": "a9447090aadd07fcbacc40ff65517cb86fba52b29e6f6b26ad0d9ad76003378a",
+      "sourceSha256": "1cf81fb78df0e54087177ef07468c7a2ac08968024ce536696ee809f8f855570"
+    },
+    {
+      "id": "scene_028_capture_083",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 700595,
+      "firstBytes": 36499,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36487
+        },
+        {
+          "points": 9000,
+          "bytes": 106495
+        },
+        {
+          "points": 12000,
+          "bytes": 139353
+        },
+        {
+          "points": 12000,
+          "bytes": 139389
+        },
+        {
+          "points": 12000,
+          "bytes": 139434
+        },
+        {
+          "points": 12000,
+          "bytes": 139405
+        }
+      ],
+      "sha256": "61b08815ecb3cbf00867b854849f417dc955bd1857d8fbf1dc4cbaea97dc8af7",
+      "sourceSha256": "d6f4459129d21653bbf9bf2356c6b51e0cb865d9a9e92242158948af66636d1b"
+    },
+    {
+      "id": "scene_029_capture_085",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 729503,
+      "firstBytes": 37331,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37319
+        },
+        {
+          "points": 9000,
+          "bytes": 109956
+        },
+        {
+          "points": 12000,
+          "bytes": 145622
+        },
+        {
+          "points": 12000,
+          "bytes": 145561
+        },
+        {
+          "points": 12000,
+          "bytes": 145555
+        },
+        {
+          "points": 12000,
+          "bytes": 145458
+        }
+      ],
+      "sha256": "74373d38968a1dfea54405bc2676b563fe927df87b966fc67aeeebeb81a482b0",
+      "sourceSha256": "aab12f9eb1824f17ff05f61ea85b30653c1f15df204bcba07403942bb49d3f44"
+    },
+    {
+      "id": "scene_029_capture_085",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 734361,
+      "firstBytes": 37503,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37491
+        },
+        {
+          "points": 9000,
+          "bytes": 110722
+        },
+        {
+          "points": 12000,
+          "bytes": 146522
+        },
+        {
+          "points": 12000,
+          "bytes": 146546
+        },
+        {
+          "points": 12000,
+          "bytes": 146481
+        },
+        {
+          "points": 12000,
+          "bytes": 146567
+        }
+      ],
+      "sha256": "56f3870b9ee9c6a55d43d09495c01b6f8280eeadeeab1dc78fbdc684b58c3806",
+      "sourceSha256": "c848b46f9fb2964359229a11792a4ba50b29d5db652cb9c643d251709d01db6f"
+    },
+    {
+      "id": "scene_030_capture_086",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 716234,
+      "firstBytes": 36851,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36839
+        },
+        {
+          "points": 9000,
+          "bytes": 108030
+        },
+        {
+          "points": 12000,
+          "bytes": 142839
+        },
+        {
+          "points": 12000,
+          "bytes": 142824
+        },
+        {
+          "points": 12000,
+          "bytes": 142787
+        },
+        {
+          "points": 12000,
+          "bytes": 142883
+        }
+      ],
+      "sha256": "01faaaac6c56aa54e537c63d6b18a455381e3c4906ac116243eaf3508448c53b",
+      "sourceSha256": "411604acbcf2a55af2ee782ef215c305f9bc904ed8ad0604c4ef508128586d1d"
+    },
+    {
+      "id": "scene_030_capture_086",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 717200,
+      "firstBytes": 37053,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37041
+        },
+        {
+          "points": 9000,
+          "bytes": 108456
+        },
+        {
+          "points": 12000,
+          "bytes": 142873
+        },
+        {
+          "points": 12000,
+          "bytes": 143029
+        },
+        {
+          "points": 12000,
+          "bytes": 142816
+        },
+        {
+          "points": 12000,
+          "bytes": 142953
+        }
+      ],
+      "sha256": "890d2a16ea8ae3a62c3792c3b1b539fdc770ec52b2caa2f5bb7bc0aeb4c37e9b",
+      "sourceSha256": "6fb8568e9031b755a7e34c457cba07f88236a35aa870ddb0c47ce7f5744d7096"
+    },
+    {
+      "id": "scene_030_capture_087",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 719010,
+      "firstBytes": 37207,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37195
+        },
+        {
+          "points": 9000,
+          "bytes": 108787
+        },
+        {
+          "points": 12000,
+          "bytes": 143270
+        },
+        {
+          "points": 12000,
+          "bytes": 143254
+        },
+        {
+          "points": 12000,
+          "bytes": 143205
+        },
+        {
+          "points": 12000,
+          "bytes": 143267
+        }
+      ],
+      "sha256": "6f948683ce317db87cabd98a464122a821c95720a61d99bc739b366b2a2ed8c1",
+      "sourceSha256": "f68c5624df1801eca312f45aa042b96e8c0c9273325bc85833b3591625039c6a"
+    },
+    {
+      "id": "scene_030_capture_087",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 714513,
+      "firstBytes": 36892,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36880
+        },
+        {
+          "points": 9000,
+          "bytes": 108068
+        },
+        {
+          "points": 12000,
+          "bytes": 142431
+        },
+        {
+          "points": 12000,
+          "bytes": 142327
+        },
+        {
+          "points": 12000,
+          "bytes": 142362
+        },
+        {
+          "points": 12000,
+          "bytes": 142413
+        }
+      ],
+      "sha256": "3dc8208c6a9f65c1b9fd6f7dbd443140c075eb132b06e1c1cd345aaf6f4e2ee8",
+      "sourceSha256": "d6ae03158e48ee71f796fba9f2e115ee404e9a855ea95a564ba94c740dbb483e"
+    },
+    {
+      "id": "scene_031_capture_088",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 698069,
+      "firstBytes": 36348,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36336
+        },
+        {
+          "points": 9000,
+          "bytes": 105626
+        },
+        {
+          "points": 12000,
+          "bytes": 139103
+        },
+        {
+          "points": 12000,
+          "bytes": 138951
+        },
+        {
+          "points": 12000,
+          "bytes": 139021
+        },
+        {
+          "points": 12000,
+          "bytes": 139000
+        }
+      ],
+      "sha256": "50945623fcfef4f96736e8f942cc534444efc20803e0f517c7efdf57b40bf386",
+      "sourceSha256": "15aac76d18c1cfb9c0394bf178e00a6ae4b45248c5818b5201465c5c04595863"
+    },
+    {
+      "id": "scene_031_capture_088",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 703007,
+      "firstBytes": 36502,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36490
+        },
+        {
+          "points": 9000,
+          "bytes": 106915
+        },
+        {
+          "points": 12000,
+          "bytes": 139994
+        },
+        {
+          "points": 12000,
+          "bytes": 139842
+        },
+        {
+          "points": 12000,
+          "bytes": 139933
+        },
+        {
+          "points": 12000,
+          "bytes": 139801
+        }
+      ],
+      "sha256": "57b22eee7bd1cb8d540123f5a28e8305405b244dcabe7221bbd9350d187aaf07",
+      "sourceSha256": "db40bcf23eb2911ce5b8144c7c76ac058796c3a1d9df1c71010451160fd6a5ad"
+    },
+    {
+      "id": "scene_032_capture_089",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 709571,
+      "firstBytes": 36763,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36751
+        },
+        {
+          "points": 9000,
+          "bytes": 106958
+        },
+        {
+          "points": 12000,
+          "bytes": 141533
+        },
+        {
+          "points": 12000,
+          "bytes": 141293
+        },
+        {
+          "points": 12000,
+          "bytes": 141525
+        },
+        {
+          "points": 12000,
+          "bytes": 141479
+        }
+      ],
+      "sha256": "f9698d4514046455f9bce260a4d1c0ff6f9d589913356f4d7464ace9d8178310",
+      "sourceSha256": "b91369bd434afeaab158d29a70ed5d3953256426082142cebae6e705e10d2632"
+    },
+    {
+      "id": "scene_032_capture_089",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 716850,
+      "firstBytes": 37034,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37022
+        },
+        {
+          "points": 9000,
+          "bytes": 107996
+        },
+        {
+          "points": 12000,
+          "bytes": 142853
+        },
+        {
+          "points": 12000,
+          "bytes": 142978
+        },
+        {
+          "points": 12000,
+          "bytes": 142994
+        },
+        {
+          "points": 12000,
+          "bytes": 142975
+        }
+      ],
+      "sha256": "ea1ab12f20597bd2e2eaeb35a6336efdb501cb995df93e9959888332a94faf55",
+      "sourceSha256": "0e0997d5734030d2b7c214c4d3aca00c0ab6d8469e702e04981611321e775fa0"
+    },
+    {
+      "id": "scene_033_capture_090",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 640607,
+      "firstBytes": 34364,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 34352
+        },
+        {
+          "points": 9000,
+          "bytes": 98171
+        },
+        {
+          "points": 12000,
+          "bytes": 126772
+        },
+        {
+          "points": 12000,
+          "bytes": 127100
+        },
+        {
+          "points": 12000,
+          "bytes": 126983
+        },
+        {
+          "points": 12000,
+          "bytes": 127197
+        }
+      ],
+      "sha256": "b7c5b7415beb3d94e4e9b2682235ea5856e988841ef2380726b7bca6f40a8a17",
+      "sourceSha256": "a2ed52fd2b196234a1edf6f0acdbaf6262bd055862a68f0f50b00bc774c0376e"
+    },
+    {
+      "id": "scene_033_capture_090",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 646844,
+      "firstBytes": 34576,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 34564
+        },
+        {
+          "points": 9000,
+          "bytes": 100082
+        },
+        {
+          "points": 12000,
+          "bytes": 128101
+        },
+        {
+          "points": 12000,
+          "bytes": 128160
+        },
+        {
+          "points": 12000,
+          "bytes": 127943
+        },
+        {
+          "points": 12000,
+          "bytes": 127962
+        }
+      ],
+      "sha256": "6068ce406377daf948c3de94ad6168d6cd034bab9224e2cd8958bb413d9a2dc1",
+      "sourceSha256": "8abd4300daced31309fafeb481f488e4fd6cafddfd0f5b4debfa67eb3cf8d7c3"
+    },
+    {
+      "id": "scene_034_capture_091",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 700082,
+      "firstBytes": 36707,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36695
+        },
+        {
+          "points": 9000,
+          "bytes": 106066
+        },
+        {
+          "points": 12000,
+          "bytes": 139413
+        },
+        {
+          "points": 12000,
+          "bytes": 139171
+        },
+        {
+          "points": 12000,
+          "bytes": 139325
+        },
+        {
+          "points": 12000,
+          "bytes": 139380
+        }
+      ],
+      "sha256": "505d4b7bf24ebe877fb8ce3b6f11cb732536b41d968027e07ded0e762551b498",
+      "sourceSha256": "864efab244ff5ed4093b2cabf3d96eef0fe99dba0fd8d10722c0a5cbece6eaf5"
+    },
+    {
+      "id": "scene_034_capture_091",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 692837,
+      "firstBytes": 36215,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36203
+        },
+        {
+          "points": 9000,
+          "bytes": 104907
+        },
+        {
+          "points": 12000,
+          "bytes": 138044
+        },
+        {
+          "points": 12000,
+          "bytes": 137860
+        },
+        {
+          "points": 12000,
+          "bytes": 137935
+        },
+        {
+          "points": 12000,
+          "bytes": 137856
+        }
+      ],
+      "sha256": "6526be25d24efdb1614b22f4ddfe2b3381732d4afdba32434cb27db042f2fd4b",
+      "sourceSha256": "4d8f9497cf1385e53856544eb3e9e8105ebc03f1205f56325d5b15b6c682d04a"
+    },
+    {
+      "id": "scene_034_capture_094",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 698991,
+      "firstBytes": 36744,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36732
+        },
+        {
+          "points": 9000,
+          "bytes": 105993
+        },
+        {
+          "points": 12000,
+          "bytes": 139117
+        },
+        {
+          "points": 12000,
+          "bytes": 138906
+        },
+        {
+          "points": 12000,
+          "bytes": 139050
+        },
+        {
+          "points": 12000,
+          "bytes": 139161
+        }
+      ],
+      "sha256": "c3dfc85e86223fa68566b73e05ca88b3e48a61e9f7f38507b6c852dcee84d553",
+      "sourceSha256": "35f848f59974b250ff9e8c96321bef821ab3a62487f5b9face4286782d72f79b"
+    },
+    {
+      "id": "scene_034_capture_094",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 689607,
+      "firstBytes": 36040,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36028
+        },
+        {
+          "points": 9000,
+          "bytes": 104651
+        },
+        {
+          "points": 12000,
+          "bytes": 137165
+        },
+        {
+          "points": 12000,
+          "bytes": 137221
+        },
+        {
+          "points": 12000,
+          "bytes": 137330
+        },
+        {
+          "points": 12000,
+          "bytes": 137180
+        }
+      ],
+      "sha256": "3a0a1be86727e5175bf7e4b8f4a6eec9093c74a29b4f5bf57042c211a38dce3f",
+      "sourceSha256": "37c9c2d805c5824fa284576fe40e89d59071886ef7a17431f9306561b61d47db"
+    },
+    {
+      "id": "scene_035_capture_095",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 722299,
+      "firstBytes": 37115,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37103
+        },
+        {
+          "points": 9000,
+          "bytes": 108956
+        },
+        {
+          "points": 12000,
+          "bytes": 144018
+        },
+        {
+          "points": 12000,
+          "bytes": 144007
+        },
+        {
+          "points": 12000,
+          "bytes": 144100
+        },
+        {
+          "points": 12000,
+          "bytes": 144083
+        }
+      ],
+      "sha256": "7c87f0343997a398e314079179b79183948605258c3fe73a1f9d3ecf4cb4881d",
+      "sourceSha256": "9d42e4ee2b0c12a6a478019ff5d63e528313a8933f083fee48215dca8a2c98bb"
+    },
+    {
+      "id": "scene_035_capture_095",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 700518,
+      "firstBytes": 36372,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36360
+        },
+        {
+          "points": 9000,
+          "bytes": 106012
+        },
+        {
+          "points": 12000,
+          "bytes": 139539
+        },
+        {
+          "points": 12000,
+          "bytes": 139514
+        },
+        {
+          "points": 12000,
+          "bytes": 139454
+        },
+        {
+          "points": 12000,
+          "bytes": 139607
+        }
+      ],
+      "sha256": "92f478b6dc753c16d416c088a55695a2d85b35300a52ccfa37d473ef57fb4835",
+      "sourceSha256": "e9e50a60736f09c360eedd9ceaa232fb42ebeb5acb88c45d73e54229727f322a"
+    },
+    {
+      "id": "scene_035_capture_096",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 722195,
+      "firstBytes": 37131,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37119
+        },
+        {
+          "points": 9000,
+          "bytes": 109063
+        },
+        {
+          "points": 12000,
+          "bytes": 144060
+        },
+        {
+          "points": 12000,
+          "bytes": 143911
+        },
+        {
+          "points": 12000,
+          "bytes": 144023
+        },
+        {
+          "points": 12000,
+          "bytes": 143987
+        }
+      ],
+      "sha256": "738b481032312fc4e23901fe175d33b5d2426d58b20a9994797e6ea8101222cb",
+      "sourceSha256": "029f3a0c26e3ff36f67719539c4cf25af23085c59e38201e680e1341426781df"
+    },
+    {
+      "id": "scene_035_capture_096",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 702104,
+      "firstBytes": 36385,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36373
+        },
+        {
+          "points": 9000,
+          "bytes": 106230
+        },
+        {
+          "points": 12000,
+          "bytes": 139915
+        },
+        {
+          "points": 12000,
+          "bytes": 139795
+        },
+        {
+          "points": 12000,
+          "bytes": 139917
+        },
+        {
+          "points": 12000,
+          "bytes": 139842
+        }
+      ],
+      "sha256": "27febfe6329ec9773fbe47e3d4ae92fcb06e4cf9d8bf51111dc79aa6cf71084c",
+      "sourceSha256": "96fcd238a0abbe24b7434e3536a4b8976acd65c54581dedbe66d7ead1c0b64ba"
+    },
+    {
+      "id": "scene_036_capture_097",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 711951,
+      "firstBytes": 36725,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36713
+        },
+        {
+          "points": 9000,
+          "bytes": 108071
+        },
+        {
+          "points": 12000,
+          "bytes": 141698
+        },
+        {
+          "points": 12000,
+          "bytes": 141825
+        },
+        {
+          "points": 12000,
+          "bytes": 141866
+        },
+        {
+          "points": 12000,
+          "bytes": 141746
+        }
+      ],
+      "sha256": "baab70b4ffdf00e64c6a8218bef78cbd810880e68647dc7054c46449f20c9ac0",
+      "sourceSha256": "1ddef49a7b3b06af0ba344c5dd70bb1a9631a8e49619c884a29ae4f784249d3a"
+    },
+    {
+      "id": "scene_036_capture_097",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 702654,
+      "firstBytes": 36440,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36428
+        },
+        {
+          "points": 9000,
+          "bytes": 106586
+        },
+        {
+          "points": 12000,
+          "bytes": 140018
+        },
+        {
+          "points": 12000,
+          "bytes": 139941
+        },
+        {
+          "points": 12000,
+          "bytes": 139841
+        },
+        {
+          "points": 12000,
+          "bytes": 139808
+        }
+      ],
+      "sha256": "76492b096a1af6308362f057e8155404bfee53f388e68c96ad17e5a5c1515fc6",
+      "sourceSha256": "da982e90621d6b572dcd9de3057afc81a306a16b0587a60daef520565555c79d"
+    },
+    {
+      "id": "scene_036_capture_098",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 717053,
+      "firstBytes": 36870,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36858
+        },
+        {
+          "points": 9000,
+          "bytes": 108665
+        },
+        {
+          "points": 12000,
+          "bytes": 142953
+        },
+        {
+          "points": 12000,
+          "bytes": 142870
+        },
+        {
+          "points": 12000,
+          "bytes": 142855
+        },
+        {
+          "points": 12000,
+          "bytes": 142820
+        }
+      ],
+      "sha256": "b5f5b3f66f6e3623e85a16ae9a1c8693f6d3b3e57ef7fc39bc2c1deead9cffc2",
+      "sourceSha256": "d3ec015a2b95f330a941d207abb0811cc661d5e1e5695fc5ab4d4df51d96dd55"
+    },
+    {
+      "id": "scene_036_capture_098",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 710050,
+      "firstBytes": 36647,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36635
+        },
+        {
+          "points": 9000,
+          "bytes": 107716
+        },
+        {
+          "points": 12000,
+          "bytes": 141286
+        },
+        {
+          "points": 12000,
+          "bytes": 141399
+        },
+        {
+          "points": 12000,
+          "bytes": 141441
+        },
+        {
+          "points": 12000,
+          "bytes": 141541
+        }
+      ],
+      "sha256": "5f0f88eb19f0191d227955378da1219f65a4acb147fe7262649a3ae41944919a",
+      "sourceSha256": "9a2b9d26d43883d8b73a094270f5805bb874ee82c1fa3ac4ff0b40850c65355e"
+    },
+    {
+      "id": "scene_037_capture_099",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 698197,
+      "firstBytes": 36823,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36811
+        },
+        {
+          "points": 9000,
+          "bytes": 106169
+        },
+        {
+          "points": 12000,
+          "bytes": 138760
+        },
+        {
+          "points": 12000,
+          "bytes": 138830
+        },
+        {
+          "points": 12000,
+          "bytes": 138801
+        },
+        {
+          "points": 12000,
+          "bytes": 138794
+        }
+      ],
+      "sha256": "ff06f28056e7cbcf8cc6b34bb74170de0a5753e7557e1547fae87048f16e6e42",
+      "sourceSha256": "16394a39ebabb8f255bee33330ad3d0bc32c5c4872c3eb768a3ea4fdc4f5771e"
+    },
+    {
+      "id": "scene_037_capture_099",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 706717,
+      "firstBytes": 37057,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37045
+        },
+        {
+          "points": 9000,
+          "bytes": 107647
+        },
+        {
+          "points": 12000,
+          "bytes": 140369
+        },
+        {
+          "points": 12000,
+          "bytes": 140649
+        },
+        {
+          "points": 12000,
+          "bytes": 140501
+        },
+        {
+          "points": 12000,
+          "bytes": 140474
+        }
+      ],
+      "sha256": "631888dd82b90504998ecd6831930362107b898442e8d5d9e428b5008e00241b",
+      "sourceSha256": "4ca4e3f5434c346a99cc6104ae78a5a9229149c9d44a6c1b8d51eeb1b032d28a"
+    },
+    {
+      "id": "scene_038_capture_100",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 711394,
+      "firstBytes": 37086,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37074
+        },
+        {
+          "points": 9000,
+          "bytes": 108377
+        },
+        {
+          "points": 12000,
+          "bytes": 141541
+        },
+        {
+          "points": 12000,
+          "bytes": 141411
+        },
+        {
+          "points": 12000,
+          "bytes": 141498
+        },
+        {
+          "points": 12000,
+          "bytes": 141461
+        }
+      ],
+      "sha256": "e0a7666c4ff617c8f1b7e92b99e3417c4cf97fafb4c4f365548e6e85edbba6f0",
+      "sourceSha256": "015358e65cb7767ea5c737a9c388d4d87c01c614c8b3fdb8881c6536a3a1285d"
+    },
+    {
+      "id": "scene_038_capture_100",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 715195,
+      "firstBytes": 37265,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37253
+        },
+        {
+          "points": 9000,
+          "bytes": 108916
+        },
+        {
+          "points": 12000,
+          "bytes": 142236
+        },
+        {
+          "points": 12000,
+          "bytes": 142313
+        },
+        {
+          "points": 12000,
+          "bytes": 142092
+        },
+        {
+          "points": 12000,
+          "bytes": 142353
+        }
+      ],
+      "sha256": "3fb9abc6ddcb383211e6391c85aa20ff54cc8891e8bdbbc04aa76ee5278df4b3",
+      "sourceSha256": "12c9d1cda67bf8dbcb725eb28b5b565c6515adf63b946d6ccb22bb31b5b86ab0"
+    },
+    {
+      "id": "scene_039_capture_101",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 655538,
+      "firstBytes": 35081,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35069
+        },
+        {
+          "points": 9000,
+          "bytes": 99876
+        },
+        {
+          "points": 12000,
+          "bytes": 130142
+        },
+        {
+          "points": 12000,
+          "bytes": 130084
+        },
+        {
+          "points": 12000,
+          "bytes": 130181
+        },
+        {
+          "points": 12000,
+          "bytes": 130154
+        }
+      ],
+      "sha256": "d0abef0201cf279ce2f124d0e3ce74d70dfd63f80beb458d8141d9dc73571b82",
+      "sourceSha256": "f9a9fc0faf97ba5afe0c9f2fabe0fd6829791f98faee67e8c697fa349139a098"
+    },
+    {
+      "id": "scene_039_capture_101",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 689963,
+      "firstBytes": 36228,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36216
+        },
+        {
+          "points": 9000,
+          "bytes": 104886
+        },
+        {
+          "points": 12000,
+          "bytes": 137227
+        },
+        {
+          "points": 12000,
+          "bytes": 137166
+        },
+        {
+          "points": 12000,
+          "bytes": 137008
+        },
+        {
+          "points": 12000,
+          "bytes": 137428
+        }
+      ],
+      "sha256": "6f2cdf1bf9188931acd87c25433b3fa2bd86afb5c7ce108dd4edfa21fa42af4e",
+      "sourceSha256": "de5d07dca0ad3d3f0278d609d0e9774561762a24f944cb94448180c7499ac207"
+    },
+    {
+      "id": "scene_040_20261208123215",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 623176,
+      "firstBytes": 33715,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 33703
+        },
+        {
+          "points": 9000,
+          "bytes": 94781
+        },
+        {
+          "points": 12000,
+          "bytes": 123718
+        },
+        {
+          "points": 12000,
+          "bytes": 123639
+        },
+        {
+          "points": 12000,
+          "bytes": 123856
+        },
+        {
+          "points": 12000,
+          "bytes": 123447
+        }
+      ],
+      "sha256": "35c597f56ae84ab03b4aa6a7a7033b9e1dfd7db63d24f25f5c00dc7303f96efc",
+      "sourceSha256": "79316da5d56dc013101c25d74b4e641ea70e66d57af3e61f5ebc4fff5a903471"
+    },
+    {
+      "id": "scene_040_20261208123215",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 680853,
+      "firstBytes": 35804,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35792
+        },
+        {
+          "points": 9000,
+          "bytes": 103174
+        },
+        {
+          "points": 12000,
+          "bytes": 135404
+        },
+        {
+          "points": 12000,
+          "bytes": 135443
+        },
+        {
+          "points": 12000,
+          "bytes": 135584
+        },
+        {
+          "points": 12000,
+          "bytes": 135424
+        }
+      ],
+      "sha256": "149a1c3f0ba02e7def5d9b369097a58dbc1176946eb27cdae8cba5baf0ebba66",
+      "sourceSha256": "8c1783a33a53c9cb4e170ce160bb94d39767f8fe2327d5c6d860a20d16ecf95a"
+    },
+    {
+      "id": "scene_040_capture_102",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 674749,
+      "firstBytes": 35827,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35815
+        },
+        {
+          "points": 9000,
+          "bytes": 103056
+        },
+        {
+          "points": 12000,
+          "bytes": 133996
+        },
+        {
+          "points": 12000,
+          "bytes": 133916
+        },
+        {
+          "points": 12000,
+          "bytes": 133922
+        },
+        {
+          "points": 12000,
+          "bytes": 134012
+        }
+      ],
+      "sha256": "8ea0ae83bf37a6901b2c27ddf84fb9c59d65d34b2d1fb688bc760d6a29359c8c",
+      "sourceSha256": "95cfcd3250079eedd1f4424e88bc5a363734d60b7658a7b201c7223f9108c0d9"
+    },
+    {
+      "id": "scene_040_capture_102",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 698708,
+      "firstBytes": 36233,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36221
+        },
+        {
+          "points": 9000,
+          "bytes": 105977
+        },
+        {
+          "points": 12000,
+          "bytes": 139079
+        },
+        {
+          "points": 12000,
+          "bytes": 139140
+        },
+        {
+          "points": 12000,
+          "bytes": 139056
+        },
+        {
+          "points": 12000,
+          "bytes": 139203
+        }
+      ],
+      "sha256": "733991518b6568052291e380acc2a194e8481f2dad0e70e367e26ba3bd6c41c0",
+      "sourceSha256": "fd2fca748de7a42e5aa5e25cf5b94f93b2460a42eece708f2852324d66baebe4"
+    },
+    {
+      "id": "scene_040_capture_103",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 672447,
+      "firstBytes": 35861,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35849
+        },
+        {
+          "points": 9000,
+          "bytes": 102706
+        },
+        {
+          "points": 12000,
+          "bytes": 133570
+        },
+        {
+          "points": 12000,
+          "bytes": 133394
+        },
+        {
+          "points": 12000,
+          "bytes": 133514
+        },
+        {
+          "points": 12000,
+          "bytes": 133382
+        }
+      ],
+      "sha256": "2ed9c26059853ef2aa82079a6e97ffc71b54ea0a7bab76b39978f0816f825995",
+      "sourceSha256": "ebd57cc7bced7c7f6498cf8ab78cb9299631cbb04aa05713bc70c668e17997bf"
+    },
+    {
+      "id": "scene_040_capture_103",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 698980,
+      "firstBytes": 36287,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36275
+        },
+        {
+          "points": 9000,
+          "bytes": 106076
+        },
+        {
+          "points": 12000,
+          "bytes": 139363
+        },
+        {
+          "points": 12000,
+          "bytes": 138995
+        },
+        {
+          "points": 12000,
+          "bytes": 139168
+        },
+        {
+          "points": 12000,
+          "bytes": 139071
+        }
+      ],
+      "sha256": "b8be4698ee7940dadf8e71115833d73eb1329868bc073e0b5e98514f7c55c303",
+      "sourceSha256": "6a503d5a2e814f6fe9be9be76f43fa415d9996f2b9cff72ef3599fa32aa615fa"
+    },
+    {
+      "id": "scene_041_capture_104",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 702040,
+      "firstBytes": 36694,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36682
+        },
+        {
+          "points": 9000,
+          "bytes": 106646
+        },
+        {
+          "points": 12000,
+          "bytes": 139667
+        },
+        {
+          "points": 12000,
+          "bytes": 139699
+        },
+        {
+          "points": 12000,
+          "bytes": 139663
+        },
+        {
+          "points": 12000,
+          "bytes": 139651
+        }
+      ],
+      "sha256": "7f3cf63a0e380f93e4fb610c43da6d214f6208a126d34286cbacd3c31ffb4096",
+      "sourceSha256": "d3c0d9b72303d8334526d9f535dec624090b70afb435982f79a0b9c640965574"
+    },
+    {
+      "id": "scene_041_capture_104",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 699058,
+      "firstBytes": 36488,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36476
+        },
+        {
+          "points": 9000,
+          "bytes": 106433
+        },
+        {
+          "points": 12000,
+          "bytes": 138992
+        },
+        {
+          "points": 12000,
+          "bytes": 139146
+        },
+        {
+          "points": 12000,
+          "bytes": 138899
+        },
+        {
+          "points": 12000,
+          "bytes": 139080
+        }
+      ],
+      "sha256": "9949bf89094d9777745e9e6a1e7da5afe771f462fdc2b6e9da13f581c2f0e165",
+      "sourceSha256": "4bd606de5b3a2d025af8583d44bab553f4980b59bd96e73b778addd3b08f324d"
+    },
+    {
+      "id": "scene_041_capture_105",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 711783,
+      "firstBytes": 37100,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37088
+        },
+        {
+          "points": 9000,
+          "bytes": 108354
+        },
+        {
+          "points": 12000,
+          "bytes": 141447
+        },
+        {
+          "points": 12000,
+          "bytes": 141601
+        },
+        {
+          "points": 12000,
+          "bytes": 141656
+        },
+        {
+          "points": 12000,
+          "bytes": 141605
+        }
+      ],
+      "sha256": "b45be30db5dcf4c4eaee62c6e3c7f2a18cdf95f9bf51d016295f78a0a063a153",
+      "sourceSha256": "336865da7a54e3cb0d4607ead4988e350f2aa0f233ba86ee72059065eca3d42e"
+    },
+    {
+      "id": "scene_041_capture_105",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 714484,
+      "firstBytes": 37203,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37191
+        },
+        {
+          "points": 9000,
+          "bytes": 108487
+        },
+        {
+          "points": 12000,
+          "bytes": 142137
+        },
+        {
+          "points": 12000,
+          "bytes": 142134
+        },
+        {
+          "points": 12000,
+          "bytes": 142289
+        },
+        {
+          "points": 12000,
+          "bytes": 142214
+        }
+      ],
+      "sha256": "5b95067c84c843386ca88e25373931996959c428218adbf8df2541a17f02a301",
+      "sourceSha256": "ede3e44e116028834eab89785b4b8b9c62e55b0b4628ce1d27ead8ceef229701"
+    },
+    {
+      "id": "scene_042_capture_107",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 699962,
+      "firstBytes": 36308,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36296
+        },
+        {
+          "points": 9000,
+          "bytes": 105975
+        },
+        {
+          "points": 12000,
+          "bytes": 139407
+        },
+        {
+          "points": 12000,
+          "bytes": 139429
+        },
+        {
+          "points": 12000,
+          "bytes": 139539
+        },
+        {
+          "points": 12000,
+          "bytes": 139284
+        }
+      ],
+      "sha256": "30b5f8c123b49965f81664286059f3d12a09acf2c1f7bb2ccfcb43a0d530141b",
+      "sourceSha256": "9ec20c52ef52974aaeb4c05ab2859bb1dc1472e399218ad09b42a5d2d2f4b550"
+    },
+    {
+      "id": "scene_042_capture_107",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 705678,
+      "firstBytes": 36348,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36336
+        },
+        {
+          "points": 9000,
+          "bytes": 106161
+        },
+        {
+          "points": 12000,
+          "bytes": 140852
+        },
+        {
+          "points": 12000,
+          "bytes": 140752
+        },
+        {
+          "points": 12000,
+          "bytes": 140790
+        },
+        {
+          "points": 12000,
+          "bytes": 140755
+        }
+      ],
+      "sha256": "4b0d393fd66b85d51a70cb2a57197e5335c90c757635817484f780a238f7363a",
+      "sourceSha256": "7129d986477a05f9698fa66160a1bec9627738ffdb2361156b988d3912b42656"
+    },
+    {
+      "id": "scene_043_capture_108",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 687135,
+      "firstBytes": 35600,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35588
+        },
+        {
+          "points": 9000,
+          "bytes": 103676
+        },
+        {
+          "points": 12000,
+          "bytes": 136892
+        },
+        {
+          "points": 12000,
+          "bytes": 136949
+        },
+        {
+          "points": 12000,
+          "bytes": 136995
+        },
+        {
+          "points": 12000,
+          "bytes": 137003
+        }
+      ],
+      "sha256": "53f9ac9188d9ce3d0242aed3f3ca2a682177db44ac4da31d107a842df72bc3c0",
+      "sourceSha256": "9c0eb1f57ac0df826cdc4433947645bbb5892e0d3af74e42e9650fb7a5ff12eb"
+    },
+    {
+      "id": "scene_043_capture_108",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 705721,
+      "firstBytes": 36635,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36623
+        },
+        {
+          "points": 9000,
+          "bytes": 106283
+        },
+        {
+          "points": 12000,
+          "bytes": 140717
+        },
+        {
+          "points": 12000,
+          "bytes": 140675
+        },
+        {
+          "points": 12000,
+          "bytes": 140739
+        },
+        {
+          "points": 12000,
+          "bytes": 140652
+        }
+      ],
+      "sha256": "a8aac2ee617d16a8ace4161fc3cd9c51a47e8fe94ce04cdbccbf1c4771e56bfe",
+      "sourceSha256": "b9f89a928379ea36a9a5570cf415e725be37f548b65365a8ab4adb3d2d46353e"
+    },
+    {
+      "id": "scene_043_capture_109",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 691168,
+      "firstBytes": 35803,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35791
+        },
+        {
+          "points": 9000,
+          "bytes": 104564
+        },
+        {
+          "points": 12000,
+          "bytes": 137661
+        },
+        {
+          "points": 12000,
+          "bytes": 137749
+        },
+        {
+          "points": 12000,
+          "bytes": 137585
+        },
+        {
+          "points": 12000,
+          "bytes": 137786
+        }
+      ],
+      "sha256": "547cfde15f8ab0651f25bb36d0a0d903569610103c40c7e6634b6928f2ae1422",
+      "sourceSha256": "b23330bc62438948d4583bf11ef0673b3602ccba846b1f0f4d4a2fdbbb65150b"
+    },
+    {
+      "id": "scene_043_capture_109",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 712019,
+      "firstBytes": 36984,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36972
+        },
+        {
+          "points": 9000,
+          "bytes": 107229
+        },
+        {
+          "points": 12000,
+          "bytes": 141979
+        },
+        {
+          "points": 12000,
+          "bytes": 141920
+        },
+        {
+          "points": 12000,
+          "bytes": 142015
+        },
+        {
+          "points": 12000,
+          "bytes": 141872
+        }
+      ],
+      "sha256": "d4ccda97e9571c5d065bddda3368f21389464af6f1888f9416e0a0343d705ad1",
+      "sourceSha256": "be6b51facf34fac3a5470b3b861954a39ffa4a71f602f8f598f7333558d5f850"
+    },
+    {
+      "id": "scene_044_capture_110",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 701093,
+      "firstBytes": 36490,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36478
+        },
+        {
+          "points": 9000,
+          "bytes": 105800
+        },
+        {
+          "points": 12000,
+          "bytes": 139610
+        },
+        {
+          "points": 12000,
+          "bytes": 139744
+        },
+        {
+          "points": 12000,
+          "bytes": 139675
+        },
+        {
+          "points": 12000,
+          "bytes": 139754
+        }
+      ],
+      "sha256": "2cf42c42bfb2f2b4df802e86d49552a681edd91c3858eb53291783b8459132c0",
+      "sourceSha256": "85adb03bab2e003577334c8c8f26d27cd4d327306ef0b2fc08735bf484efbb92"
+    },
+    {
+      "id": "scene_044_capture_110",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 683237,
+      "firstBytes": 35918,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35906
+        },
+        {
+          "points": 9000,
+          "bytes": 103835
+        },
+        {
+          "points": 12000,
+          "bytes": 135703
+        },
+        {
+          "points": 12000,
+          "bytes": 135986
+        },
+        {
+          "points": 12000,
+          "bytes": 135986
+        },
+        {
+          "points": 12000,
+          "bytes": 135789
+        }
+      ],
+      "sha256": "56a479eb456ac7a0b797cea8d0e68496a68f87ec72c41d009a2772f5b4656329",
+      "sourceSha256": "413d09f8d31b4a845d19a5eb4b0a24f6b0dcde3c6e7dbb270c95041ff495c82c"
+    },
+    {
+      "id": "scene_045_capture_111",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 676459,
+      "firstBytes": 35854,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35842
+        },
+        {
+          "points": 9000,
+          "bytes": 102636
+        },
+        {
+          "points": 12000,
+          "bytes": 134498
+        },
+        {
+          "points": 12000,
+          "bytes": 134590
+        },
+        {
+          "points": 12000,
+          "bytes": 134353
+        },
+        {
+          "points": 12000,
+          "bytes": 134508
+        }
+      ],
+      "sha256": "9a5d3f73b23a4ab21ccc26f1bb8e50cdfc56144fc60a297c91782ca61855ace9",
+      "sourceSha256": "45ce415f7e1332c312e586da9879e733e7c60c3f938247f6f161602cb45d7875"
+    },
+    {
+      "id": "scene_045_capture_111",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 713849,
+      "firstBytes": 37238,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37226
+        },
+        {
+          "points": 9000,
+          "bytes": 107548
+        },
+        {
+          "points": 12000,
+          "bytes": 142357
+        },
+        {
+          "points": 12000,
+          "bytes": 142269
+        },
+        {
+          "points": 12000,
+          "bytes": 142264
+        },
+        {
+          "points": 12000,
+          "bytes": 142153
+        }
+      ],
+      "sha256": "37d8f2ad47f97c546eaf8b589cb7ca1d5ad60ceacbdaa44b3cedf5dbe8db76ae",
+      "sourceSha256": "b2f853afb2a0c3fddbb23688b80f694dd08ddcff7cae6e14877952ca3a8715e4"
+    },
+    {
+      "id": "scene_046_capture_112",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 692792,
+      "firstBytes": 36307,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36295
+        },
+        {
+          "points": 9000,
+          "bytes": 105302
+        },
+        {
+          "points": 12000,
+          "bytes": 137740
+        },
+        {
+          "points": 12000,
+          "bytes": 137769
+        },
+        {
+          "points": 12000,
+          "bytes": 137701
+        },
+        {
+          "points": 12000,
+          "bytes": 137953
+        }
+      ],
+      "sha256": "993b9ef58373413b54a45cfb2049071278ecbc23419b1fcc90f7ea51a3a0328c",
+      "sourceSha256": "5fe14b9a792d1ed7e7c2a2f3ed65b48666a8e73533fb897945b5d69622502b9b"
+    },
+    {
+      "id": "scene_046_capture_112",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 701345,
+      "firstBytes": 36381,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36369
+        },
+        {
+          "points": 9000,
+          "bytes": 106147
+        },
+        {
+          "points": 12000,
+          "bytes": 139743
+        },
+        {
+          "points": 12000,
+          "bytes": 139697
+        },
+        {
+          "points": 12000,
+          "bytes": 139594
+        },
+        {
+          "points": 12000,
+          "bytes": 139763
+        }
+      ],
+      "sha256": "fca02ca9a7ff2517531b5400453033041c19eec246ab834289eca3a982ff343d",
+      "sourceSha256": "b6c05489ce2f3bd38e8adffc5f05d62f3c52c7345e2e303d4a56f728abbc3f7b"
+    },
+    {
+      "id": "scene_046_capture_115",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 689362,
+      "firstBytes": 36262,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36250
+        },
+        {
+          "points": 9000,
+          "bytes": 104781
+        },
+        {
+          "points": 12000,
+          "bytes": 137263
+        },
+        {
+          "points": 12000,
+          "bytes": 137024
+        },
+        {
+          "points": 12000,
+          "bytes": 137089
+        },
+        {
+          "points": 12000,
+          "bytes": 136923
+        }
+      ],
+      "sha256": "4777bab8e84038b9520ceeca007655e2f498a2146b2d38bab58a1b421da6f732",
+      "sourceSha256": "08d029235fc805bfce4e8e863813214a21dcb2f59b192a09c14b4e770d6ae52b"
+    },
+    {
+      "id": "scene_046_capture_115",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 701719,
+      "firstBytes": 36254,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36242
+        },
+        {
+          "points": 9000,
+          "bytes": 106159
+        },
+        {
+          "points": 12000,
+          "bytes": 139688
+        },
+        {
+          "points": 12000,
+          "bytes": 139853
+        },
+        {
+          "points": 12000,
+          "bytes": 139923
+        },
+        {
+          "points": 12000,
+          "bytes": 139822
+        }
+      ],
+      "sha256": "728559ca998378031d7869f3d6153aee001b0f5b1cc00ac3acc0f9ba65c42909",
+      "sourceSha256": "ffa787c211e97f6f22086227042a9de676eea105a38db156e592e8650c96f2ad"
+    },
+    {
+      "id": "scene_047_capture_116",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 690933,
+      "firstBytes": 36416,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36404
+        },
+        {
+          "points": 9000,
+          "bytes": 104974
+        },
+        {
+          "points": 12000,
+          "bytes": 137452
+        },
+        {
+          "points": 12000,
+          "bytes": 137197
+        },
+        {
+          "points": 12000,
+          "bytes": 137483
+        },
+        {
+          "points": 12000,
+          "bytes": 137391
+        }
+      ],
+      "sha256": "0a97a1cd735421bffa29cabccb223f8dfb8f07f6d5bc5d3635375c35642250b7",
+      "sourceSha256": "89618686cf93a23e9f06c7ee02f4baf18595153cec05f1194ac0a0c2748ffb2e"
+    },
+    {
+      "id": "scene_047_capture_116",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 711763,
+      "firstBytes": 37278,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37266
+        },
+        {
+          "points": 9000,
+          "bytes": 107721
+        },
+        {
+          "points": 12000,
+          "bytes": 141725
+        },
+        {
+          "points": 12000,
+          "bytes": 141706
+        },
+        {
+          "points": 12000,
+          "bytes": 141653
+        },
+        {
+          "points": 12000,
+          "bytes": 141660
+        }
+      ],
+      "sha256": "6677c067875da481d141e6b2decb50298fd40ffe4b0c627bce9860d486a12597",
+      "sourceSha256": "232d3960ded7d645963a698911ec1c55cbd270585086e5b79aa414ed9238ea67"
+    },
+    {
+      "id": "scene_048_capture_117",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 717744,
+      "firstBytes": 37489,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37477
+        },
+        {
+          "points": 9000,
+          "bytes": 108597
+        },
+        {
+          "points": 12000,
+          "bytes": 142834
+        },
+        {
+          "points": 12000,
+          "bytes": 142855
+        },
+        {
+          "points": 12000,
+          "bytes": 142979
+        },
+        {
+          "points": 12000,
+          "bytes": 142970
+        }
+      ],
+      "sha256": "b02049712110452fae88c672d035b5fba5aed484cabd0126ff51a2fe39a18eda",
+      "sourceSha256": "9b06ad4a8301b5fc14b6fe040d094c190787de7c253cd20730bad01503166faf"
+    },
+    {
+      "id": "scene_048_capture_117",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 707974,
+      "firstBytes": 36809,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36797
+        },
+        {
+          "points": 9000,
+          "bytes": 107484
+        },
+        {
+          "points": 12000,
+          "bytes": 140969
+        },
+        {
+          "points": 12000,
+          "bytes": 140896
+        },
+        {
+          "points": 12000,
+          "bytes": 140922
+        },
+        {
+          "points": 12000,
+          "bytes": 140874
+        }
+      ],
+      "sha256": "fcffd02d6e6e58a0e3b95fa1636238ef0270abcc56fb0ede92edfe14e9945fa4",
+      "sourceSha256": "9be9045db7df1ea05b5ae5d19b4e98ed05a44fee0acc5c541e1ead1178d84c08"
+    },
+    {
+      "id": "scene_049_capture_118",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 713535,
+      "firstBytes": 36855,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36843
+        },
+        {
+          "points": 9000,
+          "bytes": 108301
+        },
+        {
+          "points": 12000,
+          "bytes": 142144
+        },
+        {
+          "points": 12000,
+          "bytes": 142016
+        },
+        {
+          "points": 12000,
+          "bytes": 142059
+        },
+        {
+          "points": 12000,
+          "bytes": 142140
+        }
+      ],
+      "sha256": "e07d6782bd832451fa663ae0756223e61e38ebf88a288e5d798907bf9d188fbe",
+      "sourceSha256": "49cf435986706455b63821cbf8273fc4818393d25d2ef5e5f0450221ff78002f"
+    },
+    {
+      "id": "scene_049_capture_118",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 711111,
+      "firstBytes": 37048,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37036
+        },
+        {
+          "points": 9000,
+          "bytes": 107841
+        },
+        {
+          "points": 12000,
+          "bytes": 141651
+        },
+        {
+          "points": 12000,
+          "bytes": 141611
+        },
+        {
+          "points": 12000,
+          "bytes": 141372
+        },
+        {
+          "points": 12000,
+          "bytes": 141568
+        }
+      ],
+      "sha256": "febb5bab60c7e4821c2f6c057d48e52304379aad9acb41a571ce707f2f582a7a",
+      "sourceSha256": "233b205a28d05ac5dc9bc694a2bb3c915bf22fdfe659c3bbc59accf2241119c8"
+    },
+    {
+      "id": "scene_050_capture_119",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 717479,
+      "firstBytes": 37088,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37076
+        },
+        {
+          "points": 9000,
+          "bytes": 108980
+        },
+        {
+          "points": 12000,
+          "bytes": 142826
+        },
+        {
+          "points": 12000,
+          "bytes": 142802
+        },
+        {
+          "points": 12000,
+          "bytes": 142863
+        },
+        {
+          "points": 12000,
+          "bytes": 142900
+        }
+      ],
+      "sha256": "b8a16625475210c0cb792391ccf54107d01eec91ebf093ff7df657bb52a579df",
+      "sourceSha256": "1d91b8cd810b7c2a0037eccf3a15ae2bdc3fc4af476a97ddeb4a74573bbc202f"
+    },
+    {
+      "id": "scene_050_capture_119",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 727941,
+      "firstBytes": 37594,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37582
+        },
+        {
+          "points": 9000,
+          "bytes": 110065
+        },
+        {
+          "points": 12000,
+          "bytes": 145138
+        },
+        {
+          "points": 12000,
+          "bytes": 144979
+        },
+        {
+          "points": 12000,
+          "bytes": 145113
+        },
+        {
+          "points": 12000,
+          "bytes": 145032
+        }
+      ],
+      "sha256": "5e3b76fa1d3682db7f3775f2354bb2f56bc366760d72b3c8d8ce489091226134",
+      "sourceSha256": "abc1b4bb5bf0d4135345b5c02ce3b8cd439be39db51ecafe2e00cf2aa8b0cd54"
+    },
+    {
+      "id": "scene_050_capture_122",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 712781,
+      "firstBytes": 36881,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36869
+        },
+        {
+          "points": 9000,
+          "bytes": 107968
+        },
+        {
+          "points": 12000,
+          "bytes": 142106
+        },
+        {
+          "points": 12000,
+          "bytes": 141970
+        },
+        {
+          "points": 12000,
+          "bytes": 141997
+        },
+        {
+          "points": 12000,
+          "bytes": 141839
+        }
+      ],
+      "sha256": "b83a02292cb16c9b97bf0a5e45cdc3ba95e03537b29cf0c5a5635053f6384c22",
+      "sourceSha256": "385e38aa0fbada34be8ef327ce90711578c9989e2ea72b1d938563bd037f8111"
+    },
+    {
+      "id": "scene_050_capture_122",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 722603,
+      "firstBytes": 37450,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37438
+        },
+        {
+          "points": 9000,
+          "bytes": 109272
+        },
+        {
+          "points": 12000,
+          "bytes": 143994
+        },
+        {
+          "points": 12000,
+          "bytes": 143958
+        },
+        {
+          "points": 12000,
+          "bytes": 144090
+        },
+        {
+          "points": 12000,
+          "bytes": 143819
+        }
+      ],
+      "sha256": "ea2d1d07c1b1ea571728201a1977503663049a54ce692a615dfc2518a2c7dc2e",
+      "sourceSha256": "2ad3c7a981edb5756426527bd3c55302587759632b0670f6865cc73dd2fccf7f"
+    },
+    {
+      "id": "scene_051_capture_123",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 694573,
+      "firstBytes": 36304,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36292
+        },
+        {
+          "points": 9000,
+          "bytes": 105802
+        },
+        {
+          "points": 12000,
+          "bytes": 138149
+        },
+        {
+          "points": 12000,
+          "bytes": 138162
+        },
+        {
+          "points": 12000,
+          "bytes": 138013
+        },
+        {
+          "points": 12000,
+          "bytes": 138123
+        }
+      ],
+      "sha256": "0f2b8093bfe06fcba44f56bca676e6f4eb80a112222ddb7cdc1db42e40413fa0",
+      "sourceSha256": "75022c6f5bb750ee5da30203abee8121cfe0de467a4ebce9328c5560acdb9067"
+    },
+    {
+      "id": "scene_051_capture_123",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 697392,
+      "firstBytes": 36386,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36374
+        },
+        {
+          "points": 9000,
+          "bytes": 106411
+        },
+        {
+          "points": 12000,
+          "bytes": 138585
+        },
+        {
+          "points": 12000,
+          "bytes": 138687
+        },
+        {
+          "points": 12000,
+          "bytes": 138620
+        },
+        {
+          "points": 12000,
+          "bytes": 138683
+        }
+      ],
+      "sha256": "f6b3629efac399a66f51dcfa0a446e44d3e540002ca609541a8eff7880f13b80",
+      "sourceSha256": "4c5d9dc979e4d802eeeabad44937ad3c2cb490f3fa53c1402501447af8702380"
+    },
+    {
+      "id": "scene_052_capture_124",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 688369,
+      "firstBytes": 36103,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36091
+        },
+        {
+          "points": 9000,
+          "bytes": 104537
+        },
+        {
+          "points": 12000,
+          "bytes": 136743
+        },
+        {
+          "points": 12000,
+          "bytes": 136973
+        },
+        {
+          "points": 12000,
+          "bytes": 137035
+        },
+        {
+          "points": 12000,
+          "bytes": 136958
+        }
+      ],
+      "sha256": "7fad2c5fe3fbc696d4726c4f43821847b849b4f9ddb153bc87afc2307b422f98",
+      "sourceSha256": "4dfe96e20c792e8f73bfe0c5d5997f1e98693b612f64790c095ca65da1a4cb92"
+    },
+    {
+      "id": "scene_052_capture_124",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 702454,
+      "firstBytes": 36506,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36494
+        },
+        {
+          "points": 9000,
+          "bytes": 106329
+        },
+        {
+          "points": 12000,
+          "bytes": 139859
+        },
+        {
+          "points": 12000,
+          "bytes": 139873
+        },
+        {
+          "points": 12000,
+          "bytes": 139966
+        },
+        {
+          "points": 12000,
+          "bytes": 139901
+        }
+      ],
+      "sha256": "4789e9da7254bfa23ef86265ff38c574128963b5711ed4aeb8ff74ccfa267a29",
+      "sourceSha256": "aa84095f0d40400a35a5b9bb2e195483b2e2a49550b02f367db4ae83599cee0c"
+    },
+    {
+      "id": "scene_053_capture_125",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 722747,
+      "firstBytes": 37335,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37323
+        },
+        {
+          "points": 9000,
+          "bytes": 109029
+        },
+        {
+          "points": 12000,
+          "bytes": 144064
+        },
+        {
+          "points": 12000,
+          "bytes": 144150
+        },
+        {
+          "points": 12000,
+          "bytes": 144068
+        },
+        {
+          "points": 12000,
+          "bytes": 144081
+        }
+      ],
+      "sha256": "3e33929e454eb599b99b28ae8dd2c17ec85e162bdafcf29a4ccf8c51f5ba0695",
+      "sourceSha256": "d4f51ca9a2a9b7d629fa6921c3626ad602485355455530e28e37388767e6a150"
+    },
+    {
+      "id": "scene_053_capture_125",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 715202,
+      "firstBytes": 36707,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36695
+        },
+        {
+          "points": 9000,
+          "bytes": 107882
+        },
+        {
+          "points": 12000,
+          "bytes": 142620
+        },
+        {
+          "points": 12000,
+          "bytes": 142556
+        },
+        {
+          "points": 12000,
+          "bytes": 142726
+        },
+        {
+          "points": 12000,
+          "bytes": 142691
+        }
+      ],
+      "sha256": "cce52118eed0ee593059079162ecb52b069ef2b45f78da34205e4c62961afac6",
+      "sourceSha256": "3248c8187befde64fa1d54f7d47d547583014a6c52a7c770bcf7bba1dfec774a"
+    },
+    {
+      "id": "scene_054_capture_126",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 698852,
+      "firstBytes": 36400,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36388
+        },
+        {
+          "points": 9000,
+          "bytes": 105995
+        },
+        {
+          "points": 12000,
+          "bytes": 139133
+        },
+        {
+          "points": 12000,
+          "bytes": 139201
+        },
+        {
+          "points": 12000,
+          "bytes": 139072
+        },
+        {
+          "points": 12000,
+          "bytes": 139031
+        }
+      ],
+      "sha256": "5540243b9e8a6349ea252d9476399a933fa28ecff9976977636ffab6c0321a79",
+      "sourceSha256": "c52398a8d41c2f3383adff906c8ffc49bd44f0e60eb0ae768eee45b46750b0f9"
+    },
+    {
+      "id": "scene_054_capture_126",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 696378,
+      "firstBytes": 36232,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36220
+        },
+        {
+          "points": 9000,
+          "bytes": 105532
+        },
+        {
+          "points": 12000,
+          "bytes": 138585
+        },
+        {
+          "points": 12000,
+          "bytes": 138692
+        },
+        {
+          "points": 12000,
+          "bytes": 138634
+        },
+        {
+          "points": 12000,
+          "bytes": 138683
+        }
+      ],
+      "sha256": "c20005e6b8202a7eee51789eb9325982e8b3ecee89bf0bb638b09fb9d63cc17a",
+      "sourceSha256": "11fb2bc7b67daddcc0058f7dce67e459ce0c56e74cb92f436fccc3a2bcead59c"
+    },
+    {
+      "id": "scene_054_capture_128",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 698810,
+      "firstBytes": 36388,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36376
+        },
+        {
+          "points": 9000,
+          "bytes": 105821
+        },
+        {
+          "points": 12000,
+          "bytes": 139201
+        },
+        {
+          "points": 12000,
+          "bytes": 139086
+        },
+        {
+          "points": 12000,
+          "bytes": 139167
+        },
+        {
+          "points": 12000,
+          "bytes": 139127
+        }
+      ],
+      "sha256": "05f8ae5db8049a5dacc0ce0e2f0e34b075740ff66f98ddf54f224567f01d7237",
+      "sourceSha256": "fbfa47bb8bcef9f5978fb0ae3a96ef07a93f4f56d7c680f3093ac9fcdb097459"
+    },
+    {
+      "id": "scene_054_capture_128",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 696019,
+      "firstBytes": 36186,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36174
+        },
+        {
+          "points": 9000,
+          "bytes": 105642
+        },
+        {
+          "points": 12000,
+          "bytes": 138610
+        },
+        {
+          "points": 12000,
+          "bytes": 138605
+        },
+        {
+          "points": 12000,
+          "bytes": 138478
+        },
+        {
+          "points": 12000,
+          "bytes": 138478
+        }
+      ],
+      "sha256": "5b3722fde2ebac633811bbf5f9bc5338385d4acb97f64ac01c18ccc8aa2accaa",
+      "sourceSha256": "c50d89c2fb33df43b15450c3fe98900d071747d972efb1db975bea7bdc5dea16"
+    },
+    {
+      "id": "scene_055_capture_132",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 696987,
+      "firstBytes": 36302,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36290
+        },
+        {
+          "points": 9000,
+          "bytes": 105324
+        },
+        {
+          "points": 12000,
+          "bytes": 138928
+        },
+        {
+          "points": 12000,
+          "bytes": 138756
+        },
+        {
+          "points": 12000,
+          "bytes": 138739
+        },
+        {
+          "points": 12000,
+          "bytes": 138918
+        }
+      ],
+      "sha256": "71f9b50a91a90bd3a5b9c0285ad1dd4375adfde009c8e5f469392891116fda52",
+      "sourceSha256": "26de0ecfce7bdffc958bcd6b65ac1042cf6576b57c057e4fcd8d526e087dbb8c"
+    },
+    {
+      "id": "scene_055_capture_132",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 711601,
+      "firstBytes": 36911,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36899
+        },
+        {
+          "points": 9000,
+          "bytes": 107273
+        },
+        {
+          "points": 12000,
+          "bytes": 141930
+        },
+        {
+          "points": 12000,
+          "bytes": 141974
+        },
+        {
+          "points": 12000,
+          "bytes": 141695
+        },
+        {
+          "points": 12000,
+          "bytes": 141798
+        }
+      ],
+      "sha256": "0bf5fc74b27cb60cbc0d548abfa3e542ea8e743d20b5b5d3c595aa77534e4e28",
+      "sourceSha256": "eaa769b27ddf7fe562b370ce799555efc439e5aaef67ab4b6611ce5913c5462c"
+    },
+    {
+      "id": "scene_056_capture_133",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 716877,
+      "firstBytes": 37099,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37087
+        },
+        {
+          "points": 9000,
+          "bytes": 108552
+        },
+        {
+          "points": 12000,
+          "bytes": 142870
+        },
+        {
+          "points": 12000,
+          "bytes": 142691
+        },
+        {
+          "points": 12000,
+          "bytes": 142883
+        },
+        {
+          "points": 12000,
+          "bytes": 142762
+        }
+      ],
+      "sha256": "9e4b43d1976b7081be44843f2de81ca23f4fde232a2ccb48ddf53bd2212e2187",
+      "sourceSha256": "bca1f4535ca80b8af8e8f3781881485603efb16acea79e59622eed29784aef28"
+    },
+    {
+      "id": "scene_056_capture_133",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 705200,
+      "firstBytes": 36580,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36568
+        },
+        {
+          "points": 9000,
+          "bytes": 106614
+        },
+        {
+          "points": 12000,
+          "bytes": 140520
+        },
+        {
+          "points": 12000,
+          "bytes": 140401
+        },
+        {
+          "points": 12000,
+          "bytes": 140483
+        },
+        {
+          "points": 12000,
+          "bytes": 140582
+        }
+      ],
+      "sha256": "bb1a5fea140ee8db188470cf8e75146ae9246d9b1ed6afb9563048a08a7fc288",
+      "sourceSha256": "22b54d28437431e6a0df5ce0e9fb6b69736af3be40b7be29912af49941906d3c"
+    },
+    {
+      "id": "scene_057_capture_134",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 700128,
+      "firstBytes": 36141,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36129
+        },
+        {
+          "points": 9000,
+          "bytes": 105567
+        },
+        {
+          "points": 12000,
+          "bytes": 139523
+        },
+        {
+          "points": 12000,
+          "bytes": 139669
+        },
+        {
+          "points": 12000,
+          "bytes": 139600
+        },
+        {
+          "points": 12000,
+          "bytes": 139608
+        }
+      ],
+      "sha256": "653e33c616bb60f8571f156b92d103ae4a54d250b1975d9fca7b046454836770",
+      "sourceSha256": "82b0157cd6a9176d417e650ef52654f705ee73557931c9fc459fc120872b90cc"
+    },
+    {
+      "id": "scene_057_capture_134",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 704505,
+      "firstBytes": 36246,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36234
+        },
+        {
+          "points": 9000,
+          "bytes": 106300
+        },
+        {
+          "points": 12000,
+          "bytes": 140525
+        },
+        {
+          "points": 12000,
+          "bytes": 140529
+        },
+        {
+          "points": 12000,
+          "bytes": 140499
+        },
+        {
+          "points": 12000,
+          "bytes": 140386
+        }
+      ],
+      "sha256": "819393b1e97ab7d700880b6fe4123a8fb91597581ee85ef59f3940ef6e181353",
+      "sourceSha256": "e02c6760231505e88d816854ae069e643240f0c47b66e8e1d9fda30ea86cb63f"
+    },
+    {
+      "id": "scene_058_capture_135",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 709071,
+      "firstBytes": 37058,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37046
+        },
+        {
+          "points": 9000,
+          "bytes": 107361
+        },
+        {
+          "points": 12000,
+          "bytes": 141090
+        },
+        {
+          "points": 12000,
+          "bytes": 141156
+        },
+        {
+          "points": 12000,
+          "bytes": 141169
+        },
+        {
+          "points": 12000,
+          "bytes": 141217
+        }
+      ],
+      "sha256": "eb00646b54d6ba5140f95500b4393dc7163741edf15916e9baf4ecdbcf3fe621",
+      "sourceSha256": "ca917dbf89166eb3e90a911a5e54da08443ce730eb568614b751867f71c193c9"
+    },
+    {
+      "id": "scene_058_capture_135",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 688937,
+      "firstBytes": 35886,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35874
+        },
+        {
+          "points": 9000,
+          "bytes": 103916
+        },
+        {
+          "points": 12000,
+          "bytes": 137275
+        },
+        {
+          "points": 12000,
+          "bytes": 137318
+        },
+        {
+          "points": 12000,
+          "bytes": 137259
+        },
+        {
+          "points": 12000,
+          "bytes": 137263
+        }
+      ],
+      "sha256": "50b72a3bc61f73ed76881bd9a2fed610fcf91afc7a7cfc84e34c766a4c1bf58b",
+      "sourceSha256": "e31b839227150afd5027c1cf6b83e7100b326fd64c3db7c9feaa080a155e2a1a"
+    },
+    {
+      "id": "scene_059_capture_136",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 709962,
+      "firstBytes": 36650,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36638
+        },
+        {
+          "points": 9000,
+          "bytes": 107358
+        },
+        {
+          "points": 12000,
+          "bytes": 141472
+        },
+        {
+          "points": 12000,
+          "bytes": 141398
+        },
+        {
+          "points": 12000,
+          "bytes": 141569
+        },
+        {
+          "points": 12000,
+          "bytes": 141495
+        }
+      ],
+      "sha256": "e337b648592b857bb8a777e97c0a480a5c7cdfd9508d447e0a2c981fa96735cf",
+      "sourceSha256": "d6ecfce2d8dd7e5f9325f35e0de667a9c2a0eab4e285032cd64fd78702fbcaa1"
+    },
+    {
+      "id": "scene_059_capture_136",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 717112,
+      "firstBytes": 37086,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37074
+        },
+        {
+          "points": 9000,
+          "bytes": 108518
+        },
+        {
+          "points": 12000,
+          "bytes": 142939
+        },
+        {
+          "points": 12000,
+          "bytes": 142733
+        },
+        {
+          "points": 12000,
+          "bytes": 142916
+        },
+        {
+          "points": 12000,
+          "bytes": 142900
+        }
+      ],
+      "sha256": "f1b691020fc702b5845de8c37ccf4563a4481889f1e82d5f2c15909a641cac21",
+      "sourceSha256": "5e5dfbe50136df8fecad64568510d11bd8ea0b010f0b38cc6669afec6931da32"
+    },
+    {
+      "id": "scene_060_capture_137",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 702496,
+      "firstBytes": 36472,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36460
+        },
+        {
+          "points": 9000,
+          "bytes": 106344
+        },
+        {
+          "points": 12000,
+          "bytes": 139959
+        },
+        {
+          "points": 12000,
+          "bytes": 139845
+        },
+        {
+          "points": 12000,
+          "bytes": 139972
+        },
+        {
+          "points": 12000,
+          "bytes": 139884
+        }
+      ],
+      "sha256": "2172c68a59396e952cbb84f1ca1889d417aa3393cb7a0b610c18021c462a866f",
+      "sourceSha256": "274c29191e4ef55ffa333cd35fa5c44ca5df1c2e3b0a5df18385b282fe2a6785"
+    },
+    {
+      "id": "scene_060_capture_137",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 709731,
+      "firstBytes": 36839,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36827
+        },
+        {
+          "points": 9000,
+          "bytes": 107586
+        },
+        {
+          "points": 12000,
+          "bytes": 141330
+        },
+        {
+          "points": 12000,
+          "bytes": 141400
+        },
+        {
+          "points": 12000,
+          "bytes": 141273
+        },
+        {
+          "points": 12000,
+          "bytes": 141283
+        }
+      ],
+      "sha256": "965e411237b50f5a1009257c99f906cb019b8476d6c899c087a2a9f7ca70b95f",
+      "sourceSha256": "1e34ba0578aea754f24e4bf998fae44fabc276e3f1e901851374e3bebdcb3143"
+    },
+    {
+      "id": "scene_061_capture_138",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 722986,
+      "firstBytes": 37208,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37196
+        },
+        {
+          "points": 9000,
+          "bytes": 109326
+        },
+        {
+          "points": 12000,
+          "bytes": 144069
+        },
+        {
+          "points": 12000,
+          "bytes": 144157
+        },
+        {
+          "points": 12000,
+          "bytes": 144191
+        },
+        {
+          "points": 12000,
+          "bytes": 144015
+        }
+      ],
+      "sha256": "7e419a79d6be11b96e496431b2311a9f8ce4c4ec108728207099c2e14dc2c3bb",
+      "sourceSha256": "c8549b0e583aba6612e9a39f04f8e8237cec83d7cc7bdbfdf21d056083338a44"
+    },
+    {
+      "id": "scene_061_capture_138",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 730897,
+      "firstBytes": 37563,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37551
+        },
+        {
+          "points": 9000,
+          "bytes": 110475
+        },
+        {
+          "points": 12000,
+          "bytes": 145725
+        },
+        {
+          "points": 12000,
+          "bytes": 145708
+        },
+        {
+          "points": 12000,
+          "bytes": 145719
+        },
+        {
+          "points": 12000,
+          "bytes": 145687
+        }
+      ],
+      "sha256": "b4f85b61ec619779b1bdb97c1e2178d5dd22a3e05901828492c212462f935117",
+      "sourceSha256": "f6f7843fd2bca44ea24db76c7338a9c165b488d095cf3618c9df8864e26c8db5"
+    },
+    {
+      "id": "scene_062_capture_139",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 716013,
+      "firstBytes": 37253,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37241
+        },
+        {
+          "points": 9000,
+          "bytes": 108488
+        },
+        {
+          "points": 12000,
+          "bytes": 142574
+        },
+        {
+          "points": 12000,
+          "bytes": 142508
+        },
+        {
+          "points": 12000,
+          "bytes": 142651
+        },
+        {
+          "points": 12000,
+          "bytes": 142519
+        }
+      ],
+      "sha256": "8bd39f7c09a9be2e5ac5dfd70df06f85fedcb856f8821cea480e21015a6a0a82",
+      "sourceSha256": "d0644759a20826671e92b5e1db936dd774910e5551c122c6ed27e624eacaabd9"
+    },
+    {
+      "id": "scene_062_capture_139",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 713236,
+      "firstBytes": 36949,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36937
+        },
+        {
+          "points": 9000,
+          "bytes": 108211
+        },
+        {
+          "points": 12000,
+          "bytes": 141919
+        },
+        {
+          "points": 12000,
+          "bytes": 142106
+        },
+        {
+          "points": 12000,
+          "bytes": 141924
+        },
+        {
+          "points": 12000,
+          "bytes": 142107
+        }
+      ],
+      "sha256": "c3ea57baf352f8078e106582778280359cc430b25b740801301acd84e51f4b46",
+      "sourceSha256": "c8d24912d7bf52700226e9c70715a37e4fda010068d74042e0bcd85ae11ca831"
+    },
+    {
+      "id": "scene_063_capture_140",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 705494,
+      "firstBytes": 36519,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36507
+        },
+        {
+          "points": 9000,
+          "bytes": 106505
+        },
+        {
+          "points": 12000,
+          "bytes": 140554
+        },
+        {
+          "points": 12000,
+          "bytes": 140751
+        },
+        {
+          "points": 12000,
+          "bytes": 140413
+        },
+        {
+          "points": 12000,
+          "bytes": 140732
+        }
+      ],
+      "sha256": "46dedbc3454e8d8c253e879284e37d644c68e5c18c75454c2cf73fe95c22d155",
+      "sourceSha256": "40d8cb16398b8e9c97ef2824b170af0378ffd92f4d6858d388b2b744cf8bc968"
+    },
+    {
+      "id": "scene_063_capture_140",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 705900,
+      "firstBytes": 36540,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36528
+        },
+        {
+          "points": 9000,
+          "bytes": 106472
+        },
+        {
+          "points": 12000,
+          "bytes": 140708
+        },
+        {
+          "points": 12000,
+          "bytes": 140711
+        },
+        {
+          "points": 12000,
+          "bytes": 140741
+        },
+        {
+          "points": 12000,
+          "bytes": 140708
+        }
+      ],
+      "sha256": "061dc4474f612aaeb4556784c42846593342b82ef13dc4a2ab7245f45b926e8c",
+      "sourceSha256": "43a67a8aedbebd8a7b04757be00adaa34d5b6d8d7b66bb0a73fa2aaaf5a65ea2"
+    },
+    {
+      "id": "scene_064_capture_141",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 712558,
+      "firstBytes": 36805,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36793
+        },
+        {
+          "points": 9000,
+          "bytes": 107618
+        },
+        {
+          "points": 12000,
+          "bytes": 141904
+        },
+        {
+          "points": 12000,
+          "bytes": 142174
+        },
+        {
+          "points": 12000,
+          "bytes": 141892
+        },
+        {
+          "points": 12000,
+          "bytes": 142145
+        }
+      ],
+      "sha256": "02fb8cfce666b5ce5d8477eb8933586eddce84031f3ac94a0a63de10614b832b",
+      "sourceSha256": "ec55adc2510e48a94af2d218eae4f64c8ce5ca521cb1e2ddf0a594fa9879a76e"
+    },
+    {
+      "id": "scene_064_capture_141",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 716019,
+      "firstBytes": 36768,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36756
+        },
+        {
+          "points": 9000,
+          "bytes": 108251
+        },
+        {
+          "points": 12000,
+          "bytes": 142629
+        },
+        {
+          "points": 12000,
+          "bytes": 142812
+        },
+        {
+          "points": 12000,
+          "bytes": 142811
+        },
+        {
+          "points": 12000,
+          "bytes": 142728
+        }
+      ],
+      "sha256": "67de70a734a92b0acb2d2be37e229cfe626a5d4c526cbd981bc55de09d394a35",
+      "sourceSha256": "6b0eb9a56aa5fefbfb00f14e45b756960e300d19de3940826ae6096b4e7653e7"
+    },
+    {
+      "id": "scene_065_capture_142",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 710801,
+      "firstBytes": 36913,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36901
+        },
+        {
+          "points": 9000,
+          "bytes": 107668
+        },
+        {
+          "points": 12000,
+          "bytes": 141572
+        },
+        {
+          "points": 12000,
+          "bytes": 141489
+        },
+        {
+          "points": 12000,
+          "bytes": 141649
+        },
+        {
+          "points": 12000,
+          "bytes": 141490
+        }
+      ],
+      "sha256": "6123ba8f2a013f2b483d6a6f186689b1f928d496d4ab2a292c4bb00fd85d9e89",
+      "sourceSha256": "9d72fca0aa089ff5e577d4723a094b4a39187c87e264ff434e177d9d60a26795"
+    },
+    {
+      "id": "scene_065_capture_142",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 723439,
+      "firstBytes": 37501,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 37489
+        },
+        {
+          "points": 9000,
+          "bytes": 109730
+        },
+        {
+          "points": 12000,
+          "bytes": 143912
+        },
+        {
+          "points": 12000,
+          "bytes": 144197
+        },
+        {
+          "points": 12000,
+          "bytes": 143968
+        },
+        {
+          "points": 12000,
+          "bytes": 144111
+        }
+      ],
+      "sha256": "5d320188dfb3fc6abacf887b73e1a18813cee49f050f1aa918f3954f3bc28c40",
+      "sourceSha256": "7d45f7449e91893cfa5b21534081b421398f8ffd3e9074bb17e1916e13ac65cc"
+    },
+    {
+      "id": "snow_20261206131229_20261206131229",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 693278,
+      "firstBytes": 36428,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 36416
+        },
+        {
+          "points": 9000,
+          "bytes": 105290
+        },
+        {
+          "points": 12000,
+          "bytes": 137916
+        },
+        {
+          "points": 12000,
+          "bytes": 137812
+        },
+        {
+          "points": 12000,
+          "bytes": 137932
+        },
+        {
+          "points": 12000,
+          "bytes": 137880
+        }
+      ],
+      "sha256": "cda057e1732eed19c571ae37e64a8184fcabf08a41792ebe76842ab3c20a122b",
+      "sourceSha256": "8ea3bc692c929f03bb47eeaf8ac13616095463cac818c3524a6b658b71a867dc"
+    },
+    {
+      "id": "snow_20261206131229_20261206131229",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 662773,
+      "firstBytes": 35084,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35072
+        },
+        {
+          "points": 9000,
+          "bytes": 100941
+        },
+        {
+          "points": 12000,
+          "bytes": 131637
+        },
+        {
+          "points": 12000,
+          "bytes": 131649
+        },
+        {
+          "points": 12000,
+          "bytes": 131645
+        },
+        {
+          "points": 12000,
+          "bytes": 131797
+        }
+      ],
+      "sha256": "f4946f65f1b9dc6a458fd0fe4ea6c425923741c917eeab1c35ff166f8f938746",
+      "sourceSha256": "020097d6e16e37c4849176f5471ac03d36f126c4614a051d3d15ec662794ee8c"
+    },
+    {
+      "id": "snow_20261208140844_20261208140844",
+      "lens": "tele",
+      "points": 60000,
+      "bytes": 651393,
+      "firstBytes": 34521,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 34509
+        },
+        {
+          "points": 9000,
+          "bytes": 98924
+        },
+        {
+          "points": 12000,
+          "bytes": 129494
+        },
+        {
+          "points": 12000,
+          "bytes": 129456
+        },
+        {
+          "points": 12000,
+          "bytes": 129459
+        },
+        {
+          "points": 12000,
+          "bytes": 129519
+        }
+      ],
+      "sha256": "25f6cd8a7d75b66d45b989618f3b1aba12427fc0ad5b29c5e9898163174df42b",
+      "sourceSha256": "9353a0ca142e334374c2dddc02ebf00ac035000961b2a5f58ae6eb31168d8152"
+    },
+    {
+      "id": "snow_20261208140844_20261208140844",
+      "lens": "wide",
+      "points": 60000,
+      "bytes": 663942,
+      "firstBytes": 35299,
+      "blocks": [
+        {
+          "points": 3000,
+          "bytes": 35287
+        },
+        {
+          "points": 9000,
+          "bytes": 101568
+        },
+        {
+          "points": 12000,
+          "bytes": 131781
+        },
+        {
+          "points": 12000,
+          "bytes": 131731
+        },
+        {
+          "points": 12000,
+          "bytes": 131599
+        },
+        {
+          "points": 12000,
+          "bytes": 131944
+        }
+      ],
+      "sha256": "fc9cc68914b493660f9cd2292a5ee5c8be75ebd560d20cd934916b3f0f69c178",
+      "sourceSha256": "9297208659c7abfcb434a8d87590f693de944de020abc213be23cb8810652884"
+    }
+  ]
+}

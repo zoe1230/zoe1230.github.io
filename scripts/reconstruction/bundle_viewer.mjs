@@ -12,6 +12,7 @@ await build({
   outfile: 'public/reconstruction/app.bundle.js',
   bundle: true, minify: true, format: 'esm', target: 'es2022',
   external: ['./viewer.bundle.js?v=2'],
+  define:{__CLOUD_STREAM_WORKER__:JSON.stringify(await readFile('public/reconstruction/cloud-stream-worker.js','utf8'))},
   legalComments: 'inline',
 });
 // Embedded GLSL keeps source formatting after minification. Normalize its
@@ -28,6 +29,13 @@ const bootstrap = await build({
 const config = JSON.parse(await readFile('public/reconstruction/config.json', 'utf8'));
 const catalog = JSON.parse(await readFile('public/reconstruction/catalog.json', 'utf8'));
 const quick = JSON.parse(await readFile('public/reconstruction/quick/v2/manifest.json', 'utf8'));
+const stream = JSON.parse(await readFile('public/reconstruction/quick/stream-v1/manifest.json','utf8'));
+if(stream.release!==catalog.release || stream.views.length!==quick.views.length) throw Error('Streaming release mismatch');
+for(const view of stream.views) {
+  if(!/^[A-Za-z0-9_-]+$/.test(view.id) || !['wide','tele'].includes(view.lens)) throw Error('Invalid stream identifier');
+  const file=`public/reconstruction/quick/stream-v1/${view.id}-${view.lens}.bin`;
+  if((await stat(file)).size!==view.bytes) throw Error('Missing/incomplete progressive cloud: '+file);
+}
 if (catalog.release !== config.release) throw Error('Config/catalog release mismatch');
 if (quick.release === catalog.release) {
   const dimensions = new Map(quick.views.map(view => [view.id + '/' + view.lens, view]));
