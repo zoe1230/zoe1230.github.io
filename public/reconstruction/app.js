@@ -1,9 +1,11 @@
-import {setupImageViewer} from './image-viewer.js?v=7';
+import {setupImageViewer} from './image-viewer.js?v=8';
 import {filterCaptures,readSelection,assetUrl} from './data-utils.mjs';
+import {cachedCloud,getCloud} from './cloud-loader.mjs?v=1';
 const $ = id => document.getElementById(id);
 let catalog, config, sceneMap, current, lens = 'tele', matches = [], groups = [];
 let viewer = null, viewerPromise = null, revision = 0, controller = null, timer;
 const remembered = new Map();
+const QUICK_RELEASE = '20261210-redacted-v2';
 function toast(text) {
   $('toast').textContent = text; $('toast').hidden = false;
   clearTimeout(timer); timer = setTimeout(() => $('toast').hidden = true, 3500);
@@ -13,6 +15,10 @@ function asset(path) {
   const url = new URL(assetUrl(config.assetBaseUrl, path));
   url.searchParams.set('v', config.release);
   return url.href;
+}
+function quickAsset(capture, lens, extension) {
+  if (config.release !== QUICK_RELEASE) return null;
+  return new URL(`quick/v1/${encodeURIComponent(capture.id)}-${lens}.${extension}`, location.href).href;
 }
 function caption(c) {
   if (c.winter || c.snow) return '冬季';
@@ -89,8 +95,14 @@ function show(c, writeHash = true) {
   const ready = !!config.assetBaseUrl;
   for (const [id, path, label] of [['image',view.image,'参考图像'],['depth',view.depth,'深度图']]) {
     const img = $(id); img.classList.remove('load-failed'); img.alt = scene.name + ' · ' + label;
-    img.onerror = () => { img.classList.add('load-failed'); img.alt = label + '暂时不可用'; };
-    if (ready) img.src = asset(path); else img.removeAttribute('src');
+    const original = ready ? asset(path) : '';
+    img.dataset.originalSrc = original;
+    img.onerror = () => {
+      if (original && img.src !== original) { img.src = original; return; }
+      img.classList.add('load-failed'); img.alt = label + '暂时不可用';
+    };
+    if (ready) img.src = id === 'image' ? (quickAsset(c, lens, 'webp') || original) : original;
+    else img.removeAttribute('src');
   }
   $('download').removeAttribute('href'); if (ready) $('download').href = asset(view.cloud);
   $('download').setAttribute('aria-disabled', String(!ready)); $('loadCloud').disabled = !ready;
@@ -110,34 +122,67 @@ function stepCapture(n) {
   show(items[(index + n + items.length) % items.length]);
 }
 async function getViewer() {
-  if (!viewerPromise) viewerPromise = import('./viewer.js?v=8').then(({PointViewer}) => {
+  if (!viewerPromise) viewerPromise = import('./viewer.bundle.js?v=1').then(({PointViewer}) => {
     viewer = new PointViewer($('canvas'), $('stage')); return viewer;
   }).catch(e => { viewerPromise = null; throw e; });
   return viewerPromise;
 }
 async function load(full = false) {
   if (!current || !config.assetBaseUrl) return;
-  if (!full && !window.DecompressionStream) full = true;
   const token = ++revision; controller?.abort(); controller = new AbortController();
   const signal = controller.signal;
+  const selected = current, selectedLens = lens, v = selected.views[selectedLens];
+  const fullUrl = asset(v.cloud), previewUrl = asset(v.preview);
+  const quickUrl = quickAsset(selected, selectedLens, 'bin');
   $('loadCloud').disabled = true; $('loadFull').disabled = true;
   if (full) $('loadFull').textContent = '正在加载…';
   status('准备三维视图…');
-  try {
-    const pv = await getViewer(); if (token !== revision) return;
-    const v = current.views[lens], path = full ? v.cloud : v.preview;
-    await pv.load(asset(path), path.endsWith('.gz'), signal, (received,total) => {
-      if (token === revision) status('加载' + (full ? '完整细节 ' : '轻量预览 ') + (total ? Math.round(received / total * 100) + '%' : (received / 1048576).toFixed(1) + ' MB'));
-    }, v.viewMatrix);
-    if (token !== revision) return;
-    $('cover').hidden = true; $('controls').disabled = false; $('loadFull').disabled = full;
-    $('qualityLabel').textContent = full ? '完整细节已显示' : '轻量预览';
-    $('loadFull').textContent = full ? '已加载 ✓' : '加载完整细节';
+  let shown = false;
+  function progress(label) {
+    return (received,total,phase) => {
+      if (token !== revision) return;
+      status(phase === 'decode' ? '正在准备' + label + '…' : '加载' + label + ' ' +
+        (total ? Math.round(received / total * 100) + '%' : (received / 1048576).toFixed(1) + ' MB'));
+    };
+  }
+  function display(pv, data, quality) {
+    pv.setData(data); shown = true;
+    $('cover').hidden = true; $('controls').disabled = false;
+    $('loadFull').disabled = quality === '完整细节';
+    $('qualityLabel').textContent = quality;
+    $('loadFull').textContent = quality === '完整细节' ? '已加载 ✓' : '加载完整细节';
     pv.setStyle($('colorMode').value, +$('pointSize').value, +$('zLimit').value);
     status('');
+  }
+  try {
+    const storedFull = cachedCloud(fullUrl, v.viewMatrix);
+    const storedPreview = !full && window.DecompressionStream && cachedCloud(previewUrl, v.viewMatrix);
+    const initialUrl = full || storedFull ? fullUrl : storedPreview ? previewUrl : (quickUrl || (window.DecompressionStream ? previewUrl : fullUrl));
+    let quality = initialUrl === fullUrl ? '完整细节' : initialUrl === previewUrl ? '轻量预览' : '快速预览';
+    // Start downloading/decoding before the WebGL module has finished loading.
+    const dataPromise = getCloud(initialUrl, initialUrl === previewUrl, signal, progress(quality), v.viewMatrix)
+      .catch(error => {
+        if (initialUrl !== quickUrl || signal.aborted) throw error;
+        // Missing first-view assets must not make existing releases unusable.
+        const compressed = !!window.DecompressionStream;
+        quality = compressed ? '轻量预览' : '完整细节';
+        return getCloud(compressed ? previewUrl : fullUrl, compressed, signal, progress(quality), v.viewMatrix);
+      });
+    const [pv, data] = await Promise.all([getViewer(), dataPromise]);
+    if (token !== revision) return;
+    display(pv, data, quality);
+    if (quality === '快速预览' && window.DecompressionStream) {
+      // Yield a frame so the first cloud is visible and usable during refinement.
+      await new Promise(resolve => requestAnimationFrame(resolve));
+      if (token !== revision) return;
+      const refined = await getCloud(previewUrl, true, signal, progress('更多细节'), v.viewMatrix);
+      if (token !== revision) return;
+      display(pv, refined, '轻量预览');
+    }
   } catch (e) {
     if (token !== revision || e.name === 'AbortError') return;
-    console.error(e); status(e.message || '点云加载失败，请重试。');
+    if (!shown) controller.abort();
+    console.error(e); status(shown ? '预览已显示，更多细节暂未加载，可点击“加载完整细节”。' : (e.message || '点云加载失败，请重试。'));
     $('loadCloud').disabled = false; $('loadFull').disabled = false; $('loadCloud').textContent = '重新加载';
     $('loadFull').textContent = full ? '重试完整细节' : '加载完整细节';
   }

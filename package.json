@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "docs:dev": "node scripts/prepare-content.mjs && vitepress dev --host 127.0.0.1 --port 5173",
-    "docs:build": "node scripts/prepare-content.mjs && vitepress build && node scripts/postbuild.mjs",
+    "docs:build": "node scripts/reconstruction/bundle_viewer.mjs && node scripts/prepare-content.mjs && vitepress build && node scripts/postbuild.mjs",
     "docs:preview": "vitepress preview --host 127.0.0.1 --port 5173"
   },
   "devDependencies": {

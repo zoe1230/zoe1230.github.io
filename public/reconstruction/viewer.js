@@ -16,18 +16,8 @@ export class PointViewer{
  resize(){const w=this.stage.clientWidth,h=this.stage.clientHeight;if(!w||!h)return;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();this.render();}
  render(){if(this.pendingFrame)return;this.pendingFrame=requestAnimationFrame(()=>{this.pendingFrame=0;this.renderer.render(this.scene,this.camera);});}
  clear(){if(this.points){this.scene.remove(this.points);this.points.geometry.dispose();this.points.material.dispose();this.points=null;}this.count=0;this.canvas.hidden=true;this.render();}
- async load(url,compressed,signal,progress,viewMatrix){
-  const r=await fetch(url,{signal});if(!r.ok)throw Error('点云暂时不可用（'+r.status+'），请重试。');
-  const total=Number(r.headers.get('Content-Length'))||0;if(total>64000000)throw Error('点云超出单次浏览大小限制');
-  const chunks=[];let received=0;const reader=r.body.getReader();while(true){const {done,value}=await reader.read();if(done)break;received+=value.length;if(received>64000000){await reader.cancel();throw Error('点云超出单次浏览大小限制');}chunks.push(value);progress(received,total);}
-  const bytes=new Uint8Array(received);let off=0;for(const a of chunks){bytes.set(a,off);off+=a.length;}chunks.length=0;
-  signal.throwIfAborted();
-  const data=await new Promise((resolve,reject)=>{const worker=new Worker(new URL('./ply-worker.js',import.meta.url));const timeout=setTimeout(()=>finish(Error('点云解析超时，请重试。')),30000);
-   const abort=()=>finish(new DOMException('Aborted','AbortError'));
-   function finish(error,value){clearTimeout(timeout);signal.removeEventListener('abort',abort);worker.terminate();error?reject(error):resolve(value);}
-   worker.onmessage=e=>e.data.error?finish(Error(e.data.error)):finish(null,e.data);worker.onerror=()=>finish(Error('点云解析失败'));signal.addEventListener('abort',abort,{once:true});worker.postMessage({buffer:bytes.buffer,compressed,viewMatrix},[bytes.buffer]);if(signal.aborted)abort();
-  });
-  signal.throwIfAborted();if(!this.points)this.zLimit=1000;const previous=this.points?{camera:this.camera.position.clone(),target:this.controls.target.clone(),fov:this.camera.fov}:null;this.clear();const geometry=new THREE.BufferGeometry();
+ setData(data){
+  if(!this.points)this.zLimit=1000;const previous=this.points?{camera:this.camera.position.clone(),target:this.controls.target.clone(),fov:this.camera.fov}:null;this.clear();const geometry=new THREE.BufferGeometry();
   geometry.setAttribute('position',new THREE.BufferAttribute(data.positions,3));geometry.setAttribute('color',new THREE.BufferAttribute(data.colors,3,true));geometry.setDrawRange(0,data.count);geometry.computeBoundingBox();
   const mat=new THREE.ShaderMaterial({uniforms:{pointSize:{value:1.5*this.renderer.getPixelRatio()},zLimit:{value:1000},colorMode:{value:0}},vertexShader:`attribute vec3 color; varying vec3 vColor; varying float vDepth; uniform float pointSize; void main(){vColor=color;vDepth=position.z;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=pointSize;}`,fragmentShader:`varying vec3 vColor;varying float vDepth;uniform float zLimit;uniform int colorMode;vec3 ramp(float t){return clamp(vec3(1.5-abs(4.*t-3.),1.5-abs(4.*t-2.),1.5-abs(4.*t-1.)),0.,1.);}void main(){if(vDepth>zLimit||vDepth<=0.)discard;if(length(gl_PointCoord-.5)>.5)discard;vec3 c=colorMode==0?vColor:ramp(1.-log(1.+vDepth)/log(1.+zLimit));gl_FragColor=vec4(c,1.);}`});
   this.points=new THREE.Points(geometry,mat);this.points.rotation.x=Math.PI;this.scene.add(this.points);this.count=data.count;

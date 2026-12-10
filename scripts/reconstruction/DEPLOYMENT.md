@@ -149,9 +149,37 @@ pwsh -NoProfile -File commit_msgs/commit_v1.0.0.ps1 -Push -DirectNetwork
 - 本地取景逻辑测试通过；网页已做桌面与窄屏交互检查。
 - 用户已完成上传，并在本机成功运行完整发布核验：本地资源 SHA-256、远端抽样公共读/CORS、catalog 和 release-manifest 一致性全部通过。
 - 用户终端的 Python 原先指向 WindowsApps 占位程序，退出码为 9009；部署脚本已增加真实解释器选择和版本检查。
-- 本地 config.json 的 assetBaseUrl 已更新为正式 OSS 版本地址，线上资源已激活；网站仍需提交并由 GitHub Pages 工作流发布。
+- 本地 config.json 的 assetBaseUrl 已更新为正式 OSS 版本地址；v1.0.0 已提交并部署到正式页面。
 - 当前终端未发现 ossutil 或其认证配置；可以直接使用控制台上传。
-- 当前 Agent 的 Git 连接遇到本地代理不可用/Windows 凭据错误；未提交、未推送。
+- 后续发布继续通过本机提交脚本执行，GitHub 直连可使用 `-DirectNetwork`。
+
+## v1.0.1 加载优化
+
+本次仅发布网页与小型首屏资源，现有 OSS 版本不变，无需重新上传、核验或调整防盗链。
+
+- `public/reconstruction/quick/v1/` 包含 194 张同分辨率 WebP 浏览图和 194 份最多 12,000 点的二进制快速预览，共约 68 MB；单份快速点云约 180 KB。它们随网站发布，不包含原图或完整点云。
+- 快速点云从已有预览中取样，保留原坐标及 RGB，不量化坐标。显示后自动补充原有较密预览，过程保持当前视角、缩放和显示设置；完整细节仍按需加载。
+- 浏览图点击后才请求无损原图；图像查看器先显示浏览图，原图就绪后替换。深度 PNG 不做有损处理。
+- 点云下载/解析与三维引擎并行；解析结果按最近访问顺序缓存，最多 12 项、48 MiB，切换时取消过期下载。
+- `viewer.bundle.js` 由构建自动生成，约 485 KB；源代码和第三方许可证继续保留。
+- 默认长焦场景首次显示的图像、深度图和快速点云约 0.46 MB，原版本约 3.14 MB。不包含网页脚本、导航缩略图和之后补充的点云，不能直接换算为实测秒数。
+
+发布本次优化：
+
+```powershell
+pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.0.1.ps1 -Push -DirectNetwork
+```
+
+重建首屏资源时需本机已有 FFmpeg（libwebp）；常规发布不需要重新生成：
+
+```powershell
+& D:\minconda3\python.exe scripts/reconstruction/build_quick_assets.py --assets .local-assets/releases/20261210-redacted-v2
+node scripts/reconstruction/test_loading.mjs
+node scripts/reconstruction/test_quick_assets.mjs .local-assets/releases/20261210-redacted-v2
+```
+
+后续更换原始 release 时，应为快速资源创建新版本目录，并同步 `app.js` 的 `QUICK_RELEASE` 和路径。
+版本不匹配时当前前端回退到原始资源，避免将旧快速预览用于新成果。
 
 官方说明（核对日期 2026-12-10）：
 

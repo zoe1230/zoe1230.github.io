@@ -4,7 +4,8 @@
 <meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="面向真实室外应用的深度立体匹配成果，重点呈现树障枝叶、建筑边缘、塔杆结构与线缆细线的重建细节，支持参考图像、米制深度和交互彩色点云对照。">
 <meta name="theme-color" content="#ffffff"><title>下一代深度立体匹配 · Zhanhong Chen</title>
-<link rel="stylesheet" href="gallery.css?v=9"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="gallery.css?v=9">
+<link rel="modulepreload" href="app.bundle.js?v=1"><link rel="modulepreload" href="viewer.bundle.js?v=1">
 </head>
 <body>
 <a class="skip" href="#explore">跳转至结果浏览</a>
@@ -48,5 +49,5 @@
 </div></details>
 </div></section></main>
 <dialog id="lightbox" aria-label="图片查看器"><div class="lightbox-toolbar"><span id="lightboxTitle"></span><div class="image-zoom-controls"><button id="zoomOut" class="icon-button" aria-label="缩小图片">−</button><output id="zoomValue" aria-label="图片缩放比例">100%</output><button id="zoomIn" class="icon-button" aria-label="放大图片">+</button><button id="fitImage" class="outline">适应窗口</button><button id="closeLightbox" class="outline" aria-label="关闭图片查看器">关闭 ×</button></div></div><div id="lightboxViewport" class="lightbox-viewport" tabindex="0" aria-label="图像。滚轮缩放，拖动平移，双击放大或还原。方向键平移，加减键缩放，0 适应窗口。"><img id="lightboxImage" alt="" draggable="false"></div><div class="lightbox-help">滚轮 / 双指缩放 · 拖动平移 · 双击放大或还原</div></dialog>
-<div id="toast" role="status" hidden></div><noscript>请启用 JavaScript 以浏览场景及交互点云。</noscript><script type="module" src="app.js?v=7"></script>
+<div id="toast" role="status" hidden></div><noscript>请启用 JavaScript 以浏览场景及交互点云。</noscript><script type="module" src="app.bundle.js?v=1"></script>
 </body></html>

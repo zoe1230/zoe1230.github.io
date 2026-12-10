@@ -2,6 +2,7 @@ export function setupImageViewer() {
   const get = id => document.getElementById(id);
   const dialog = get('lightbox'), viewport = get('lightboxViewport'), image = get('lightboxImage');
   let scale = 1, fit = 1, x = 0, y = 0, fitted = true;
+  let generation = 0;
   const pointers = new Map();
   function paint() {
     const w = image.naturalWidth * scale, h = image.naturalHeight * scale;
@@ -31,7 +32,7 @@ export function setupImageViewer() {
     const rect = viewport.getBoundingClientRect();
     return {x: e.clientX - rect.left, y: e.clientY - rect.top};
   }
-  image.onload = reset;
+  image.onload = () => { if (fitted) reset(); else paint(); };
   image.ondragstart = e => e.preventDefault();
   get('zoomIn').onclick = () => zoom(scale * 1.4);
   get('zoomOut').onclick = () => zoom(scale / 1.4);
@@ -89,11 +90,26 @@ export function setupImageViewer() {
   }).observe(viewport);
   get('closeLightbox').onclick = () => dialog.close();
   dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
-  dialog.onclose = () => { pointers.clear(); viewport.classList.remove('dragging'); };
+  dialog.onclose = () => { generation++; pointers.clear(); viewport.classList.remove('dragging'); };
   return (source, title) => {
+    const token = ++generation;
     fitted = true; pointers.clear();
     image.src = source.src; image.alt = source.alt;
     get('lightboxTitle').textContent = title;
     dialog.showModal(); reset(); viewport.focus();
+    const original = source.dataset.originalSrc;
+    if (original && original !== source.src) {
+      get('lightboxTitle').textContent = title + ' · 正在加载原图…';
+      const fullImage = new Image();
+      fullImage.onload = () => {
+        if (token !== generation || !dialog.open) return;
+        image.src = original; get('lightboxTitle').textContent = title;
+      };
+      fullImage.onerror = () => {
+        if (token === generation && dialog.open)
+          get('lightboxTitle').textContent = title + ' · 原图暂不可用，当前显示浏览图';
+      };
+      fullImage.src = original;
+    }
   };
 }
