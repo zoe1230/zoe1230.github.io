@@ -18,10 +18,11 @@ export class PointViewer{
  clear(){if(this.points){this.scene.remove(this.points);this.points.geometry.dispose();this.points.material.dispose();this.points=null;}this.count=0;this.canvas.hidden=true;this.render();}
  setData(data){
   if(!this.points)this.zLimit=1000;const previous=this.points?{camera:this.camera.position.clone(),target:this.controls.target.clone(),fov:this.camera.fov}:null;this.clear();const geometry=new THREE.BufferGeometry();
-  geometry.setAttribute('position',new THREE.BufferAttribute(data.positions,3));geometry.setAttribute('color',new THREE.BufferAttribute(data.colors,3,true));geometry.setDrawRange(0,data.count);geometry.computeBoundingBox();
+  geometry.setAttribute('position',new THREE.BufferAttribute(data.positions,3));geometry.setAttribute('color',new THREE.BufferAttribute(data.colors,3,true));geometry.setDrawRange(0,data.count);
   const mat=new THREE.ShaderMaterial({uniforms:{pointSize:{value:1.5*this.renderer.getPixelRatio()},zLimit:{value:1000},colorMode:{value:0}},vertexShader:`attribute vec3 color; varying vec3 vColor; varying float vDepth; uniform float pointSize; void main(){vColor=color;vDepth=position.z;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=pointSize;}`,fragmentShader:`varying vec3 vColor;varying float vDepth;uniform float zLimit;uniform int colorMode;vec3 ramp(float t){return clamp(vec3(1.5-abs(4.*t-3.),1.5-abs(4.*t-2.),1.5-abs(4.*t-1.)),0.,1.);}void main(){if(vDepth>zLimit||vDepth<=0.)discard;if(length(gl_PointCoord-.5)>.5)discard;vec3 c=colorMode==0?vColor:ramp(1.-log(1.+vDepth)/log(1.+zLimit));gl_FragColor=vec4(c,1.);}`});
-  this.points=new THREE.Points(geometry,mat);this.points.rotation.x=Math.PI;this.scene.add(this.points);this.count=data.count;
-  this.canvas.hidden=false;this.resize();this.view('front');if(previous){this.camera.fov=previous.fov;this.camera.updateProjectionMatrix();this.camera.position.copy(previous.camera);this.controls.target.copy(previous.target);this.controls.update();this.render();}
+  // One cloud is always drawn. Avoid whole-cloud bounding-box/sphere scans.
+  this.points=new THREE.Points(geometry,mat);this.points.frustumCulled=false;this.points.rotation.x=Math.PI;this.scene.add(this.points);this.count=data.count;
+  this.canvas.hidden=false;this.resize();if(previous){this.camera.fov=previous.fov;this.camera.updateProjectionMatrix();this.camera.position.copy(previous.camera);this.controls.target.copy(previous.target);this.controls.update();this.render();}else{this.view('front');}
  }
  setStyle(mode,size,z){this.zLimit=z;if(!this.points)return;const u=this.points.material.uniforms;u.colorMode.value=mode==='depth'?1:0;u.pointSize.value=size*this.renderer.getPixelRatio();u.zLimit.value=z;this.render();}
  view(which){

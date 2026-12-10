@@ -1,11 +1,21 @@
 import {setupImageViewer} from './image-viewer.js?v=8';
 import {filterCaptures,readSelection,assetUrl} from './data-utils.mjs';
 import {cachedCloud,getCloud} from './cloud-loader.mjs?v=1';
+import {quickUrl,referenceSources,setReferenceImage} from './image-sources.mjs';
+import {CloudStartGate,yieldToBrowser} from './startup-scheduler.mjs';
+import {startPerformanceDebug} from './performance-debug.mjs';
 const $ = id => document.getElementById(id);
+const debug = startPerformanceDebug();
 let catalog, config, sceneMap, current, lens = 'tele', matches = [], groups = [];
 let viewer = null, viewerPromise = null, revision = 0, controller = null, timer;
 const remembered = new Map();
-const QUICK_RELEASE = '20261210-redacted-v2';
+let thumbnailObserver = null, thumbnailGeneration = 0, imageWaitTimer;
+const cloudGate = new CloudStartGate(() => { void load(false); });
+const stageObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+  cloudGate.update({near:entries.some(entry => entry.isIntersecting)});
+}, {rootMargin:'80px 0px', threshold:0.01}) : null;
+stageObserver?.observe($('stage'));
+cloudGate.update({near:!stageObserver, visible:document.visibilityState !== 'hidden', open:$('cloudPanel').open});
 function toast(text) {
   $('toast').textContent = text; $('toast').hidden = false;
   clearTimeout(timer); timer = setTimeout(() => $('toast').hidden = true, 3500);
@@ -17,8 +27,7 @@ function asset(path) {
   return url.href;
 }
 function quickAsset(capture, lens, extension) {
-  if (config.release !== QUICK_RELEASE) return null;
-  return new URL(`quick/v1/${encodeURIComponent(capture.id)}-${lens}.${extension}`, location.href).href;
+  return quickUrl(location.href, config.release, capture.id, lens, extension);
 }
 function caption(c) {
   if (c.winter || c.snow) return '冬季';
@@ -34,14 +43,15 @@ function preferred(scene) {
 }
 function thumbUrl(c) { return `thumbnails/${encodeURIComponent(c.id)}-${lens}.jpg?v=${encodeURIComponent(config.release)}`; }
 function renderThumbnails() {
+  thumbnailObserver?.disconnect(); const generation = ++thumbnailGeneration;
   $('sceneList').replaceChildren(...groups.map(s => {
     const c = preferred(s.id), button = document.createElement('button');
     button.className = 'scene-thumb'; button.dataset.scene = s.id;
     button.title = s.name; button.setAttribute('aria-label', '查看场景：' + s.name);
     const img = document.createElement('img'); img.alt = s.name;
-    img.width = 196; img.height = 136; img.loading = 'lazy'; img.decoding = 'async'; img.src = thumbUrl(c);
-    // Older releases without generated thumbnails can still use their source image.
-    img.onerror = () => { img.onerror = null; if (config.assetBaseUrl) img.src = asset(c.views[lens].image); };
+    img.width = 196; img.height = 136; img.loading = 'lazy'; img.decoding = 'async'; img.fetchPriority = 'low'; img.dataset.src = thumbUrl(c);
+    // A failed navigation thumbnail must not trigger a megabyte-sized original.
+    img.onerror = () => { img.onerror = null; img.classList.add('load-failed'); };
     button.append(img);
     if (records(s.id).some(r => r.snow)) {
       const snow = document.createElement('span'); snow.className = 'thumb-snow'; snow.textContent = '冬'; button.append(snow);
@@ -49,6 +59,19 @@ function renderThumbnails() {
     button.onclick = () => show(preferred(s.id));
     return button;
   }));
+  requestAnimationFrame(() => {
+    if (generation !== thumbnailGeneration) return;
+    if (!('IntersectionObserver' in window)) {
+      for (const img of $('sceneList').querySelectorAll('img')) img.src = img.dataset.src;
+      return;
+    }
+    thumbnailObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) {
+        entry.target.src = entry.target.dataset.src; thumbnailObserver.unobserve(entry.target);
+      }
+    }, {root:$('sceneList'), rootMargin:'0px 100px', threshold:0.01});
+    for (const img of $('sceneList').querySelectorAll('img')) thumbnailObserver.observe(img);
+  });
 }
 function revealThumbnail(button) {
   const strip = $('sceneList');
@@ -69,6 +92,7 @@ function list() {
   show(matches.find(c => c.id === current?.id) || (groups[0] && preferred(groups[0].id)));
 }
 function show(c, writeHash = true) {
+  cloudGate.reset(); clearTimeout(imageWaitTimer);
   revision++; controller?.abort(); controller = null; viewer?.clear(); status('');
   current = c; $('result').hidden = !c; $('controls').disabled = true;
   $('cover').hidden = false; $('loadCloud').disabled = false;
@@ -83,7 +107,11 @@ function show(c, writeHash = true) {
   for (const button of $('sceneList').children) {
     const active = button.dataset.scene === c.scene;
     button.setAttribute('aria-current', String(active));
-    if (active) { button.querySelector('img').src = thumbUrl(c); revealThumbnail(button); }
+    if (active) {
+      const img = button.querySelector('img'); img.dataset.src = thumbUrl(c);
+      if (img.hasAttribute('src')) img.src = img.dataset.src;
+      revealThumbnail(button);
+    }
   }
   $('sceneTitle').textContent = scene.name;
   $('capture').replaceChildren(...siblings.map(r => new Option(caption(r), r.id)));
@@ -95,13 +123,23 @@ function show(c, writeHash = true) {
   const ready = !!config.assetBaseUrl;
   for (const [id, path, label] of [['image',view.image,'参考图像'],['depth',view.depth,'深度图']]) {
     const img = $(id); img.classList.remove('load-failed'); img.alt = scene.name + ' · ' + label;
+    img.width = view.width || 880; img.height = view.height || 832;
     const original = ready ? asset(path) : '';
     img.dataset.originalSrc = original;
+    if (id === 'image' && ready) {
+      const selectedId = c.id, selectedLens = lens;
+      setReferenceImage(img, referenceSources(original, quickAsset(c, lens, 'webp'), view.width), original, success => {
+        if (current?.id !== selectedId || lens !== selectedLens) return;
+        clearTimeout(imageWaitTimer); cloudGate.update({imageReady:true});
+        debug('reference-image-ready', {success, source:img.currentSrc});
+      });
+      continue;
+    }
     img.onerror = () => {
       if (original && img.src !== original) { img.src = original; return; }
       img.classList.add('load-failed'); img.alt = label + '暂时不可用';
     };
-    if (ready) img.src = id === 'image' ? (quickAsset(c, lens, 'webp') || original) : original;
+    if (ready) { if (img.getAttribute('src') !== original) img.src = original; }
     else img.removeAttribute('src');
   }
   $('download').removeAttribute('href'); if (ready) $('download').href = asset(view.cloud);
@@ -109,7 +147,10 @@ function show(c, writeHash = true) {
   $('zLimit').max = String(catalog.maxDepthM || 1200); $('zLimit').value = String(Math.min(1000, +$('zLimit').max));
   $('zValue').textContent = $('zLimit').value + ' m';
   if (writeHash) history.replaceState(null, '', '#' + c.id + '/' + lens);
-  if (ready) void load(false);
+  cloudGate.update({ready, open:$('cloudPanel').open, visible:document.visibilityState !== 'hidden'});
+  // A broken/very slow image must not prevent an already-visible cloud forever.
+  if (ready && !cloudGate.state.imageReady) imageWaitTimer = setTimeout(() => cloudGate.update({imageReady:true}), 1800);
+  debug('scene-ready', {capture:c.id, lens});
 }
 function stepScene(n) {
   if (!current || !groups.length) return;
@@ -122,13 +163,15 @@ function stepCapture(n) {
   show(items[(index + n + items.length) % items.length]);
 }
 async function getViewer() {
-  if (!viewerPromise) viewerPromise = import('./viewer.bundle.js?v=1').then(({PointViewer}) => {
-    viewer = new PointViewer($('canvas'), $('stage')); return viewer;
+  if (!viewerPromise) viewerPromise = import('./viewer.bundle.js?v=2').then(async ({PointViewer}) => {
+    await yieldToBrowser(); debug('webgl-start');
+    viewer = new PointViewer($('canvas'), $('stage')); debug('webgl-ready'); return viewer;
   }).catch(e => { viewerPromise = null; throw e; });
   return viewerPromise;
 }
 async function load(full = false) {
   if (!current || !config.assetBaseUrl) return;
+  cloudGate.manual();
   const token = ++revision; controller?.abort(); controller = new AbortController();
   const signal = controller.signal;
   const selected = current, selectedLens = lens, v = selected.views[selectedLens];
@@ -147,6 +190,7 @@ async function load(full = false) {
   }
   function display(pv, data, quality) {
     pv.setData(data); shown = true;
+    debug('cloud-displayed', {quality, points:data.count});
     $('cover').hidden = true; $('controls').disabled = false;
     $('loadFull').disabled = quality === '完整细节';
     $('qualityLabel').textContent = quality;
@@ -173,7 +217,7 @@ async function load(full = false) {
     display(pv, data, quality);
     if (quality === '快速预览' && window.DecompressionStream) {
       // Yield a frame so the first cloud is visible and usable during refinement.
-      await new Promise(resolve => requestAnimationFrame(resolve));
+      await new Promise(resolve => requestAnimationFrame(resolve)); await yieldToBrowser();
       if (token !== revision) return;
       const refined = await getCloud(previewUrl, true, signal, progress('更多细节'), v.viewMatrix);
       if (token !== revision) return;
@@ -202,7 +246,8 @@ for (const id of ['colorMode','pointSize','zLimit']) $(id).oninput = () => {
 };
 $('cameraView').onclick = () => viewer?.view('front'); $('obliqueView').onclick = () => viewer?.view('oblique');
 $('resetView').onclick = () => viewer?.view('front');
-$('cloudPanel').ontoggle = () => { if ($('cloudPanel').open) viewer?.resize(); };
+$('cloudPanel').ontoggle = () => { cloudGate.update({open:$('cloudPanel').open}); if ($('cloudPanel').open) viewer?.resize(); };
+document.addEventListener('visibilitychange', () => cloudGate.update({visible:document.visibilityState !== 'hidden'}));
 async function fullscreen(element) {
   try { if (document.fullscreenElement) await document.exitFullscreen(); else await element.requestFullscreen(); }
   catch { toast('当前浏览器不支持全屏，可点击图片放大。'); }
@@ -226,11 +271,15 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') { e.preventDefault(); stepScene(1); }
   if (e.key === 'ArrowLeft') { e.preventDefault(); stepScene(-1); }
 });
-window.addEventListener('pagehide', () => { controller?.abort(); viewer?.dispose(); });
+window.addEventListener('pagehide', () => { cloudGate.dispose(); clearTimeout(imageWaitTimer); stageObserver?.disconnect(); thumbnailObserver?.disconnect(); controller?.abort(); viewer?.dispose(); });
 try {
-  const responses = await Promise.all([fetch('config.json',{cache:'no-cache'}), fetch('catalog.json',{cache:'no-cache'})]);
-  if (responses.some(r => !r.ok)) throw Error('场景目录暂时不可用，请稍后重试。');
-  [config,catalog] = await Promise.all(responses.map(r => r.json()));
+  if (window.reconstructionBoot) {
+    ({config,catalog} = window.reconstructionBoot);
+  } else {
+    const responses = await Promise.all([fetch('config.json',{cache:'no-cache'}), fetch('catalog.json',{cache:'no-cache'})]);
+    if (responses.some(r => !r.ok)) throw Error('场景目录暂时不可用，请稍后重试。');
+    [config,catalog] = await Promise.all(responses.map(r => r.json()));
+  }
   if (config.schemaVersion !== 1 || catalog.schemaVersion !== 1 || config.release !== catalog.release) throw Error('展示版本正在更新，请稍后刷新。');
   if (config.assetBaseUrl) {
     const u = new URL(config.assetBaseUrl, location.href);

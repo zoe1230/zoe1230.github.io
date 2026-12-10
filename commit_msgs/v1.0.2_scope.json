@@ -1,0 +1,25 @@
+{
+  "baseCommit": "7b03631ca67f1a6108cc96290771572cc2a77c70",
+  "paths": [
+    "commit_msgs/COMMIT_MSG_v1.0.2.txt",
+    "commit_msgs/commit_v1.0.2.ps1",
+    "commit_msgs/v1.0.2_scope.json",
+    "public/reconstruction/app.bundle.js",
+    "public/reconstruction/app.js",
+    "public/reconstruction/bootstrap.js",
+    "public/reconstruction/image-sources.mjs",
+    "public/reconstruction/image-viewer.js",
+    "public/reconstruction/index.html",
+    "public/reconstruction/performance-debug.mjs",
+    "public/reconstruction/quick/v1/manifest.json",
+    "public/reconstruction/startup-scheduler.mjs",
+    "public/reconstruction/viewer.bundle.js",
+    "public/reconstruction/viewer.js",
+    "scripts/reconstruction/DEPLOYMENT.md",
+    "scripts/reconstruction/MAINTENANCE.txt",
+    "scripts/reconstruction/build_quick_assets.py",
+    "scripts/reconstruction/bundle_viewer.mjs",
+    "scripts/reconstruction/test_startup.mjs",
+    "scripts/reconstruction/verify_processed_images.ps1"
+  ]
+}

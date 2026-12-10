@@ -2,7 +2,7 @@
 
 本次正式部署的精确 Bucket、路径、Referer/CORS 配置和本机发布命令见同目录 DEPLOYMENT.md。
 
-网站代码与点云资源分开发布。无需购买 ECS。GitHub Pages 托管页面；OSS 托管图片、轻量预览和完整 PLY。当前页面不展示具体技术路线。
+网站代码与点云资源分开发布。无需购买 ECS。GitHub Pages 托管页面及小型快速预览；OSS 托管原图、深度图、轻量预览和完整 PLY。正式站参考图优先使用 OSS 图片处理，Pages WebP 作为回退。当前页面不展示具体技术路线。
 
 ## 当前集成目录（2026-12-10）
 
@@ -18,8 +18,8 @@
 
 - 20261210-curated-v1：67 个场景、97 次采集、194 个视图，资源约 1.35 GiB。
 - 每场景最多两次常规采集，保留 4 次雪天记录及 scene_016/capture_058 的夜间记录。选择清单见同目录 curated-selection.json；未用亮度阈值猜测日夜。
-- 布局采用场景下拉框、横向缩略图、并排大图；可全屏对比，图片查看器支持滚轮/双指缩放、拖动平移、双击放大还原和固定“适应窗口”按钮。点云默认展开并自动加载轻量预览，正视按拍摄视角自动适配视野，斜视按可见点云取景；加载完整细节时保留当前视角。
-- public/reconstruction/thumbnails 是小型导航图；参考图先使用同分辨率 WebP 浏览图，点击放大后加载 OSS 无损原图，深度图继续使用原始 PNG。
+- 布局采用场景下拉框、横向缩略图、并排大图；可全屏对比，图片查看器支持滚轮/双指缩放、拖动平移、双击放大还原和固定“适应窗口”按钮。点云默认展开，接近视野后自动加载快速预览并补充细节，正视按拍摄视角自动适配视野，斜视按可见点云取景；加载完整细节时保留当前视角。
+- public/reconstruction/thumbnails 是小型导航图；参考图先使用适合显示尺寸的 WebP 浏览图，点击放大后加载 OSS 无损原图，深度图继续使用原始 PNG。
 - 原 145 次采集的全量源成果保存在 ../debug_outputs/reconstruction_gallery_full_20261210。
 - 旧网页资源包 ../debug_outputs/reconstruction_web_20261210/assets/releases/20261210 已删除：870 个原图/深度/完整点云文件 SHA-256 一致，290 个压缩预览可重建，精选版 776 个资源也已校验一致。
 - 校验记录位于 ../debug_outputs/reconstruction_web_20261210/duplicate-release-audit.json；原目录与清单元数据另存为 original-145-catalog.json 和 original-145-release-manifest.json。

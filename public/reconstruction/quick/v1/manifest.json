@@ -9,7 +9,9 @@
       "imageBytes": 203536,
       "cloudBytes": 180225,
       "originalImageBytes": 1522806,
-      "originalPreviewBytes": 1573166
+      "originalPreviewBytes": 1573166,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_001_capture_001",
@@ -18,7 +20,9 @@
       "imageBytes": 276236,
       "cloudBytes": 180225,
       "originalImageBytes": 1825622,
-      "originalPreviewBytes": 1594525
+      "originalPreviewBytes": 1594525,
+      "width": 880,
+      "height": 880
     },
     {
       "id": "scene_001_capture_003",
@@ -27,7 +31,9 @@
       "imageBytes": 227852,
       "cloudBytes": 180225,
       "originalImageBytes": 1576996,
-      "originalPreviewBytes": 1595215
+      "originalPreviewBytes": 1595215,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_001_capture_003",
@@ -36,7 +42,9 @@
       "imageBytes": 338774,
       "cloudBytes": 180225,
       "originalImageBytes": 2050524,
-      "originalPreviewBytes": 1651552
+      "originalPreviewBytes": 1651552,
+      "width": 880,
+      "height": 880
     },
     {
       "id": "scene_002_capture_006",
@@ -45,7 +53,9 @@
       "imageBytes": 212606,
       "cloudBytes": 180225,
       "originalImageBytes": 1420588,
-      "originalPreviewBytes": 1675432
+      "originalPreviewBytes": 1675432,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_002_capture_006",
@@ -54,7 +64,9 @@
       "imageBytes": 263528,
       "cloudBytes": 180225,
       "originalImageBytes": 1610417,
-      "originalPreviewBytes": 1675306
+      "originalPreviewBytes": 1675306,
+      "width": 880,
+      "height": 784
     },
     {
       "id": "scene_003_capture_007",
@@ -63,7 +75,9 @@
       "imageBytes": 156084,
       "cloudBytes": 180225,
       "originalImageBytes": 1188103,
-      "originalPreviewBytes": 1553786
+      "originalPreviewBytes": 1553786,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_003_capture_007",
@@ -72,7 +86,9 @@
       "imageBytes": 241924,
       "cloudBytes": 180225,
       "originalImageBytes": 1587167,
-      "originalPreviewBytes": 1586138
+      "originalPreviewBytes": 1586138,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_003_capture_008",
@@ -81,7 +97,9 @@
       "imageBytes": 164634,
       "cloudBytes": 180225,
       "originalImageBytes": 1267264,
-      "originalPreviewBytes": 1604054
+      "originalPreviewBytes": 1604054,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_003_capture_008",
@@ -90,7 +108,9 @@
       "imageBytes": 254618,
       "cloudBytes": 180225,
       "originalImageBytes": 1656060,
-      "originalPreviewBytes": 1587531
+      "originalPreviewBytes": 1587531,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_004_capture_011",
@@ -99,7 +119,9 @@
       "imageBytes": 144352,
       "cloudBytes": 180225,
       "originalImageBytes": 1128103,
-      "originalPreviewBytes": 1572982
+      "originalPreviewBytes": 1572982,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_004_capture_011",
@@ -108,7 +130,9 @@
       "imageBytes": 171744,
       "cloudBytes": 180225,
       "originalImageBytes": 1270409,
-      "originalPreviewBytes": 1609488
+      "originalPreviewBytes": 1609488,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_004_capture_013",
@@ -117,7 +141,9 @@
       "imageBytes": 146788,
       "cloudBytes": 180225,
       "originalImageBytes": 1153025,
-      "originalPreviewBytes": 1577778
+      "originalPreviewBytes": 1577778,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_004_capture_013",
@@ -126,7 +152,9 @@
       "imageBytes": 167596,
       "cloudBytes": 180225,
       "originalImageBytes": 1265009,
-      "originalPreviewBytes": 1619099
+      "originalPreviewBytes": 1619099,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_005_capture_021",
@@ -135,7 +163,9 @@
       "imageBytes": 179562,
       "cloudBytes": 180225,
       "originalImageBytes": 1279792,
-      "originalPreviewBytes": 1578432
+      "originalPreviewBytes": 1578432,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_005_capture_021",
@@ -144,7 +174,9 @@
       "imageBytes": 188362,
       "cloudBytes": 180225,
       "originalImageBytes": 1389513,
-      "originalPreviewBytes": 1629522
+      "originalPreviewBytes": 1629522,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_005_capture_022",
@@ -153,7 +185,9 @@
       "imageBytes": 192270,
       "cloudBytes": 180225,
       "originalImageBytes": 1339822,
-      "originalPreviewBytes": 1665743
+      "originalPreviewBytes": 1665743,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_005_capture_022",
@@ -162,7 +196,9 @@
       "imageBytes": 207800,
       "cloudBytes": 180225,
       "originalImageBytes": 1464009,
-      "originalPreviewBytes": 1658847
+      "originalPreviewBytes": 1658847,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_006_capture_023",
@@ -171,7 +207,9 @@
       "imageBytes": 198200,
       "cloudBytes": 180225,
       "originalImageBytes": 1406162,
-      "originalPreviewBytes": 1647219
+      "originalPreviewBytes": 1647219,
+      "width": 880,
+      "height": 784
     },
     {
       "id": "scene_006_capture_023",
@@ -180,7 +218,9 @@
       "imageBytes": 267042,
       "cloudBytes": 180225,
       "originalImageBytes": 1759973,
-      "originalPreviewBytes": 1613026
+      "originalPreviewBytes": 1613026,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_007_capture_024",
@@ -189,7 +229,9 @@
       "imageBytes": 217830,
       "cloudBytes": 180225,
       "originalImageBytes": 1525361,
-      "originalPreviewBytes": 1667253
+      "originalPreviewBytes": 1667253,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_007_capture_024",
@@ -198,7 +240,9 @@
       "imageBytes": 239732,
       "cloudBytes": 180225,
       "originalImageBytes": 1580777,
-      "originalPreviewBytes": 1639075
+      "originalPreviewBytes": 1639075,
+      "width": 880,
+      "height": 752
     },
     {
       "id": "scene_007_capture_025",
@@ -207,7 +251,9 @@
       "imageBytes": 237948,
       "cloudBytes": 180225,
       "originalImageBytes": 1558412,
-      "originalPreviewBytes": 1660610
+      "originalPreviewBytes": 1660610,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_007_capture_025",
@@ -216,7 +262,9 @@
       "imageBytes": 272304,
       "cloudBytes": 180225,
       "originalImageBytes": 1674586,
-      "originalPreviewBytes": 1611668
+      "originalPreviewBytes": 1611668,
+      "width": 880,
+      "height": 752
     },
     {
       "id": "scene_008_capture_034",
@@ -225,7 +273,9 @@
       "imageBytes": 138878,
       "cloudBytes": 180225,
       "originalImageBytes": 925509,
-      "originalPreviewBytes": 1669312
+      "originalPreviewBytes": 1669312,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_008_capture_034",
@@ -234,7 +284,9 @@
       "imageBytes": 156796,
       "cloudBytes": 180225,
       "originalImageBytes": 1010141,
-      "originalPreviewBytes": 1658943
+      "originalPreviewBytes": 1658943,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_009_20261204140946",
@@ -243,7 +295,9 @@
       "imageBytes": 193114,
       "cloudBytes": 180225,
       "originalImageBytes": 1355598,
-      "originalPreviewBytes": 1621671
+      "originalPreviewBytes": 1621671,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_009_20261204140946",
@@ -252,7 +306,9 @@
       "imageBytes": 251104,
       "cloudBytes": 180225,
       "originalImageBytes": 1801135,
-      "originalPreviewBytes": 1587431
+      "originalPreviewBytes": 1587431,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_009_capture_035",
@@ -261,7 +317,9 @@
       "imageBytes": 235162,
       "cloudBytes": 180225,
       "originalImageBytes": 1547328,
-      "originalPreviewBytes": 1673113
+      "originalPreviewBytes": 1673113,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_009_capture_035",
@@ -270,7 +328,9 @@
       "imageBytes": 324170,
       "cloudBytes": 180225,
       "originalImageBytes": 1986730,
-      "originalPreviewBytes": 1639277
+      "originalPreviewBytes": 1639277,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_009_capture_037",
@@ -279,7 +339,9 @@
       "imageBytes": 249276,
       "cloudBytes": 180225,
       "originalImageBytes": 1592961,
-      "originalPreviewBytes": 1678473
+      "originalPreviewBytes": 1678473,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_009_capture_037",
@@ -288,7 +350,9 @@
       "imageBytes": 349122,
       "cloudBytes": 180225,
       "originalImageBytes": 2078088,
-      "originalPreviewBytes": 1651857
+      "originalPreviewBytes": 1651857,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_010_capture_039",
@@ -297,7 +361,9 @@
       "imageBytes": 192646,
       "cloudBytes": 180225,
       "originalImageBytes": 1335929,
-      "originalPreviewBytes": 1607268
+      "originalPreviewBytes": 1607268,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_010_capture_039",
@@ -306,7 +372,9 @@
       "imageBytes": 236594,
       "cloudBytes": 180225,
       "originalImageBytes": 1556987,
-      "originalPreviewBytes": 1646748
+      "originalPreviewBytes": 1646748,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_011_capture_040",
@@ -315,7 +383,9 @@
       "imageBytes": 113630,
       "cloudBytes": 180225,
       "originalImageBytes": 1027739,
-      "originalPreviewBytes": 1536689
+      "originalPreviewBytes": 1536689,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_011_capture_040",
@@ -324,7 +394,9 @@
       "imageBytes": 184264,
       "cloudBytes": 180225,
       "originalImageBytes": 1471408,
-      "originalPreviewBytes": 1583949
+      "originalPreviewBytes": 1583949,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_011_capture_041",
@@ -333,7 +405,9 @@
       "imageBytes": 140512,
       "cloudBytes": 180225,
       "originalImageBytes": 1109034,
-      "originalPreviewBytes": 1568124
+      "originalPreviewBytes": 1568124,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_011_capture_041",
@@ -342,7 +416,9 @@
       "imageBytes": 220538,
       "cloudBytes": 180225,
       "originalImageBytes": 1588656,
-      "originalPreviewBytes": 1617256
+      "originalPreviewBytes": 1617256,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_012_capture_044",
@@ -351,7 +427,9 @@
       "imageBytes": 169662,
       "cloudBytes": 180225,
       "originalImageBytes": 1304811,
-      "originalPreviewBytes": 1651630
+      "originalPreviewBytes": 1651630,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_012_capture_044",
@@ -360,7 +438,9 @@
       "imageBytes": 228216,
       "cloudBytes": 180225,
       "originalImageBytes": 1587095,
-      "originalPreviewBytes": 1648308
+      "originalPreviewBytes": 1648308,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_013_capture_045",
@@ -369,7 +449,9 @@
       "imageBytes": 180474,
       "cloudBytes": 180225,
       "originalImageBytes": 1306241,
-      "originalPreviewBytes": 1643178
+      "originalPreviewBytes": 1643178,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_013_capture_045",
@@ -378,7 +460,9 @@
       "imageBytes": 194956,
       "cloudBytes": 180225,
       "originalImageBytes": 1446154,
-      "originalPreviewBytes": 1613564
+      "originalPreviewBytes": 1613564,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_013_capture_046",
@@ -387,7 +471,9 @@
       "imageBytes": 200396,
       "cloudBytes": 180225,
       "originalImageBytes": 1381202,
-      "originalPreviewBytes": 1654420
+      "originalPreviewBytes": 1654420,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_013_capture_046",
@@ -396,7 +482,9 @@
       "imageBytes": 245946,
       "cloudBytes": 180225,
       "originalImageBytes": 1621619,
-      "originalPreviewBytes": 1649436
+      "originalPreviewBytes": 1649436,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_014_capture_049",
@@ -405,7 +493,9 @@
       "imageBytes": 146826,
       "cloudBytes": 180225,
       "originalImageBytes": 1131281,
-      "originalPreviewBytes": 1611969
+      "originalPreviewBytes": 1611969,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_014_capture_049",
@@ -414,7 +504,9 @@
       "imageBytes": 170224,
       "cloudBytes": 180225,
       "originalImageBytes": 1306300,
-      "originalPreviewBytes": 1596550
+      "originalPreviewBytes": 1596550,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_014_capture_051",
@@ -423,7 +515,9 @@
       "imageBytes": 160192,
       "cloudBytes": 180225,
       "originalImageBytes": 1172831,
-      "originalPreviewBytes": 1570107
+      "originalPreviewBytes": 1570107,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_014_capture_051",
@@ -432,7 +526,9 @@
       "imageBytes": 197276,
       "cloudBytes": 180225,
       "originalImageBytes": 1395807,
-      "originalPreviewBytes": 1645085
+      "originalPreviewBytes": 1645085,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_015_capture_053",
@@ -441,7 +537,9 @@
       "imageBytes": 142340,
       "cloudBytes": 180225,
       "originalImageBytes": 1077676,
-      "originalPreviewBytes": 1660656
+      "originalPreviewBytes": 1660656,
+      "width": 880,
+      "height": 704
     },
     {
       "id": "scene_015_capture_053",
@@ -450,7 +548,9 @@
       "imageBytes": 156614,
       "cloudBytes": 180225,
       "originalImageBytes": 1131131,
-      "originalPreviewBytes": 1628264
+      "originalPreviewBytes": 1628264,
+      "width": 880,
+      "height": 688
     },
     {
       "id": "scene_015_capture_055",
@@ -459,7 +559,9 @@
       "imageBytes": 144628,
       "cloudBytes": 180225,
       "originalImageBytes": 1096002,
-      "originalPreviewBytes": 1657011
+      "originalPreviewBytes": 1657011,
+      "width": 880,
+      "height": 688
     },
     {
       "id": "scene_015_capture_055",
@@ -468,7 +570,9 @@
       "imageBytes": 156516,
       "cloudBytes": 180225,
       "originalImageBytes": 1149769,
-      "originalPreviewBytes": 1616265
+      "originalPreviewBytes": 1616265,
+      "width": 880,
+      "height": 688
     },
     {
       "id": "scene_016_capture_057",
@@ -477,7 +581,9 @@
       "imageBytes": 142084,
       "cloudBytes": 180225,
       "originalImageBytes": 991288,
-      "originalPreviewBytes": 1659856
+      "originalPreviewBytes": 1659856,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_016_capture_057",
@@ -486,7 +592,9 @@
       "imageBytes": 130748,
       "cloudBytes": 180225,
       "originalImageBytes": 1152581,
-      "originalPreviewBytes": 1625522
+      "originalPreviewBytes": 1625522,
+      "width": 960,
+      "height": 528
     },
     {
       "id": "scene_016_capture_058",
@@ -495,7 +603,9 @@
       "imageBytes": 98106,
       "cloudBytes": 180225,
       "originalImageBytes": 834909,
-      "originalPreviewBytes": 1641140
+      "originalPreviewBytes": 1641140,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_016_capture_058",
@@ -504,7 +614,9 @@
       "imageBytes": 121590,
       "cloudBytes": 180225,
       "originalImageBytes": 1060204,
-      "originalPreviewBytes": 1612053
+      "originalPreviewBytes": 1612053,
+      "width": 960,
+      "height": 528
     },
     {
       "id": "scene_016_capture_059",
@@ -513,7 +625,9 @@
       "imageBytes": 121390,
       "cloudBytes": 180225,
       "originalImageBytes": 920385,
-      "originalPreviewBytes": 1642629
+      "originalPreviewBytes": 1642629,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_016_capture_059",
@@ -522,7 +636,9 @@
       "imageBytes": 112208,
       "cloudBytes": 180225,
       "originalImageBytes": 1071341,
-      "originalPreviewBytes": 1626728
+      "originalPreviewBytes": 1626728,
+      "width": 960,
+      "height": 528
     },
     {
       "id": "scene_017_capture_060",
@@ -531,7 +647,9 @@
       "imageBytes": 121356,
       "cloudBytes": 180225,
       "originalImageBytes": 934403,
-      "originalPreviewBytes": 1650124
+      "originalPreviewBytes": 1650124,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_017_capture_060",
@@ -540,7 +658,9 @@
       "imageBytes": 133066,
       "cloudBytes": 180225,
       "originalImageBytes": 1018324,
-      "originalPreviewBytes": 1637529
+      "originalPreviewBytes": 1637529,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_018_capture_061",
@@ -549,7 +669,9 @@
       "imageBytes": 113778,
       "cloudBytes": 180225,
       "originalImageBytes": 834653,
-      "originalPreviewBytes": 1658085
+      "originalPreviewBytes": 1658085,
+      "width": 960,
+      "height": 480
     },
     {
       "id": "scene_018_capture_061",
@@ -558,7 +680,9 @@
       "imageBytes": 134252,
       "cloudBytes": 180225,
       "originalImageBytes": 942774,
-      "originalPreviewBytes": 1658253
+      "originalPreviewBytes": 1658253,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_019_capture_062",
@@ -567,7 +691,9 @@
       "imageBytes": 125272,
       "cloudBytes": 180225,
       "originalImageBytes": 1115663,
-      "originalPreviewBytes": 1534237
+      "originalPreviewBytes": 1534237,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_019_capture_062",
@@ -576,7 +702,9 @@
       "imageBytes": 105928,
       "cloudBytes": 180225,
       "originalImageBytes": 922343,
-      "originalPreviewBytes": 1528634
+      "originalPreviewBytes": 1528634,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_019_capture_064",
@@ -585,7 +713,9 @@
       "imageBytes": 118238,
       "cloudBytes": 180225,
       "originalImageBytes": 1063810,
-      "originalPreviewBytes": 1530985
+      "originalPreviewBytes": 1530985,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_019_capture_064",
@@ -594,7 +724,9 @@
       "imageBytes": 120248,
       "cloudBytes": 180225,
       "originalImageBytes": 972230,
-      "originalPreviewBytes": 1576518
+      "originalPreviewBytes": 1576518,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_020_capture_066",
@@ -603,7 +735,9 @@
       "imageBytes": 153552,
       "cloudBytes": 180225,
       "originalImageBytes": 1030455,
-      "originalPreviewBytes": 1673526
+      "originalPreviewBytes": 1673526,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_020_capture_066",
@@ -612,7 +746,9 @@
       "imageBytes": 178128,
       "cloudBytes": 180225,
       "originalImageBytes": 1125096,
-      "originalPreviewBytes": 1640769
+      "originalPreviewBytes": 1640769,
+      "width": 960,
+      "height": 448
     },
     {
       "id": "scene_020_capture_067",
@@ -621,7 +757,9 @@
       "imageBytes": 136474,
       "cloudBytes": 180225,
       "originalImageBytes": 969256,
-      "originalPreviewBytes": 1659056
+      "originalPreviewBytes": 1659056,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_020_capture_067",
@@ -630,7 +768,9 @@
       "imageBytes": 143282,
       "cloudBytes": 180225,
       "originalImageBytes": 1008743,
-      "originalPreviewBytes": 1610653
+      "originalPreviewBytes": 1610653,
+      "width": 960,
+      "height": 448
     },
     {
       "id": "scene_021_capture_068",
@@ -639,7 +779,9 @@
       "imageBytes": 137778,
       "cloudBytes": 180225,
       "originalImageBytes": 1043829,
-      "originalPreviewBytes": 1598805
+      "originalPreviewBytes": 1598805,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_021_capture_068",
@@ -648,7 +790,9 @@
       "imageBytes": 107698,
       "cloudBytes": 180225,
       "originalImageBytes": 856050,
-      "originalPreviewBytes": 1517304
+      "originalPreviewBytes": 1517304,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_021_capture_070",
@@ -657,7 +801,9 @@
       "imageBytes": 132866,
       "cloudBytes": 180225,
       "originalImageBytes": 1092082,
-      "originalPreviewBytes": 1511132
+      "originalPreviewBytes": 1511132,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_021_capture_070",
@@ -666,7 +812,9 @@
       "imageBytes": 114500,
       "cloudBytes": 180225,
       "originalImageBytes": 946661,
-      "originalPreviewBytes": 1498969
+      "originalPreviewBytes": 1498969,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_022_capture_071",
@@ -675,7 +823,9 @@
       "imageBytes": 137486,
       "cloudBytes": 180225,
       "originalImageBytes": 1173686,
-      "originalPreviewBytes": 1596005
+      "originalPreviewBytes": 1596005,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_022_capture_071",
@@ -684,7 +834,9 @@
       "imageBytes": 128976,
       "cloudBytes": 180225,
       "originalImageBytes": 1124673,
-      "originalPreviewBytes": 1522610
+      "originalPreviewBytes": 1522610,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_023_capture_072",
@@ -693,7 +845,9 @@
       "imageBytes": 188018,
       "cloudBytes": 180225,
       "originalImageBytes": 1330855,
-      "originalPreviewBytes": 1647241
+      "originalPreviewBytes": 1647241,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_023_capture_072",
@@ -702,7 +856,9 @@
       "imageBytes": 193236,
       "cloudBytes": 180225,
       "originalImageBytes": 1329019,
-      "originalPreviewBytes": 1629840
+      "originalPreviewBytes": 1629840,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_024_capture_073",
@@ -711,7 +867,9 @@
       "imageBytes": 159518,
       "cloudBytes": 180225,
       "originalImageBytes": 1333561,
-      "originalPreviewBytes": 1577625
+      "originalPreviewBytes": 1577625,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_024_capture_073",
@@ -720,7 +878,9 @@
       "imageBytes": 188528,
       "cloudBytes": 180225,
       "originalImageBytes": 1516959,
-      "originalPreviewBytes": 1581583
+      "originalPreviewBytes": 1581583,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_024_capture_074",
@@ -729,7 +889,9 @@
       "imageBytes": 240170,
       "cloudBytes": 180225,
       "originalImageBytes": 1645991,
-      "originalPreviewBytes": 1643240
+      "originalPreviewBytes": 1643240,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_024_capture_074",
@@ -738,7 +900,9 @@
       "imageBytes": 273558,
       "cloudBytes": 180225,
       "originalImageBytes": 1832965,
-      "originalPreviewBytes": 1632290
+      "originalPreviewBytes": 1632290,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_025_capture_077",
@@ -747,7 +911,9 @@
       "imageBytes": 203826,
       "cloudBytes": 180225,
       "originalImageBytes": 1426131,
-      "originalPreviewBytes": 1632892
+      "originalPreviewBytes": 1632892,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_025_capture_077",
@@ -756,7 +922,9 @@
       "imageBytes": 205230,
       "cloudBytes": 180225,
       "originalImageBytes": 1573036,
-      "originalPreviewBytes": 1594863
+      "originalPreviewBytes": 1594863,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_026_capture_078",
@@ -765,7 +933,9 @@
       "imageBytes": 271134,
       "cloudBytes": 180225,
       "originalImageBytes": 1726171,
-      "originalPreviewBytes": 1672906
+      "originalPreviewBytes": 1672906,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_026_capture_078",
@@ -774,7 +944,9 @@
       "imageBytes": 304942,
       "cloudBytes": 180225,
       "originalImageBytes": 1898855,
-      "originalPreviewBytes": 1655284
+      "originalPreviewBytes": 1655284,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_026_capture_080",
@@ -783,7 +955,9 @@
       "imageBytes": 232728,
       "cloudBytes": 180225,
       "originalImageBytes": 1578730,
-      "originalPreviewBytes": 1656389
+      "originalPreviewBytes": 1656389,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_026_capture_080",
@@ -792,7 +966,9 @@
       "imageBytes": 230374,
       "cloudBytes": 180225,
       "originalImageBytes": 1620752,
-      "originalPreviewBytes": 1614986
+      "originalPreviewBytes": 1614986,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_027_capture_081",
@@ -801,7 +977,9 @@
       "imageBytes": 158478,
       "cloudBytes": 180225,
       "originalImageBytes": 1130342,
-      "originalPreviewBytes": 1640897
+      "originalPreviewBytes": 1640897,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_027_capture_081",
@@ -810,7 +988,9 @@
       "imageBytes": 195806,
       "cloudBytes": 180225,
       "originalImageBytes": 1473996,
-      "originalPreviewBytes": 1592413
+      "originalPreviewBytes": 1592413,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_027_capture_082",
@@ -819,7 +999,9 @@
       "imageBytes": 169810,
       "cloudBytes": 180225,
       "originalImageBytes": 1157191,
-      "originalPreviewBytes": 1653924
+      "originalPreviewBytes": 1653924,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_027_capture_082",
@@ -828,7 +1010,9 @@
       "imageBytes": 199358,
       "cloudBytes": 180225,
       "originalImageBytes": 1479055,
-      "originalPreviewBytes": 1589389
+      "originalPreviewBytes": 1589389,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_028_capture_083",
@@ -837,7 +1021,9 @@
       "imageBytes": 152078,
       "cloudBytes": 180225,
       "originalImageBytes": 1195660,
-      "originalPreviewBytes": 1606054
+      "originalPreviewBytes": 1606054,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_028_capture_083",
@@ -846,7 +1032,9 @@
       "imageBytes": 184150,
       "cloudBytes": 180225,
       "originalImageBytes": 1437367,
-      "originalPreviewBytes": 1605477
+      "originalPreviewBytes": 1605477,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_029_capture_085",
@@ -855,7 +1043,9 @@
       "imageBytes": 187490,
       "cloudBytes": 180225,
       "originalImageBytes": 1199170,
-      "originalPreviewBytes": 1670038
+      "originalPreviewBytes": 1670038,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_029_capture_085",
@@ -864,7 +1054,9 @@
       "imageBytes": 187476,
       "cloudBytes": 180225,
       "originalImageBytes": 1229627,
-      "originalPreviewBytes": 1668876
+      "originalPreviewBytes": 1668876,
+      "width": 960,
+      "height": 528
     },
     {
       "id": "scene_030_capture_086",
@@ -873,7 +1065,9 @@
       "imageBytes": 176678,
       "cloudBytes": 180225,
       "originalImageBytes": 1351163,
-      "originalPreviewBytes": 1635680
+      "originalPreviewBytes": 1635680,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_030_capture_086",
@@ -882,7 +1076,9 @@
       "imageBytes": 188440,
       "cloudBytes": 180225,
       "originalImageBytes": 1421036,
-      "originalPreviewBytes": 1629706
+      "originalPreviewBytes": 1629706,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_030_capture_087",
@@ -891,7 +1087,9 @@
       "imageBytes": 185140,
       "cloudBytes": 180225,
       "originalImageBytes": 1438662,
-      "originalPreviewBytes": 1627107
+      "originalPreviewBytes": 1627107,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_030_capture_087",
@@ -900,7 +1098,9 @@
       "imageBytes": 210152,
       "cloudBytes": 180225,
       "originalImageBytes": 1483302,
-      "originalPreviewBytes": 1635556
+      "originalPreviewBytes": 1635556,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_031_capture_088",
@@ -909,7 +1109,9 @@
       "imageBytes": 86284,
       "cloudBytes": 180225,
       "originalImageBytes": 722926,
-      "originalPreviewBytes": 1629086
+      "originalPreviewBytes": 1629086,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_031_capture_088",
@@ -918,7 +1120,9 @@
       "imageBytes": 108070,
       "cloudBytes": 180225,
       "originalImageBytes": 820599,
-      "originalPreviewBytes": 1627310
+      "originalPreviewBytes": 1627310,
+      "width": 960,
+      "height": 464
     },
     {
       "id": "scene_032_capture_089",
@@ -927,7 +1131,9 @@
       "imageBytes": 107570,
       "cloudBytes": 180225,
       "originalImageBytes": 787813,
-      "originalPreviewBytes": 1635768
+      "originalPreviewBytes": 1635768,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_032_capture_089",
@@ -936,7 +1142,9 @@
       "imageBytes": 123550,
       "cloudBytes": 180225,
       "originalImageBytes": 907387,
-      "originalPreviewBytes": 1615302
+      "originalPreviewBytes": 1615302,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_033_capture_090",
@@ -945,7 +1153,9 @@
       "imageBytes": 187588,
       "cloudBytes": 180225,
       "originalImageBytes": 1299797,
-      "originalPreviewBytes": 1461705
+      "originalPreviewBytes": 1461705,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_033_capture_090",
@@ -954,7 +1164,9 @@
       "imageBytes": 208750,
       "cloudBytes": 180225,
       "originalImageBytes": 1466171,
-      "originalPreviewBytes": 1480453
+      "originalPreviewBytes": 1480453,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_034_capture_091",
@@ -963,7 +1175,9 @@
       "imageBytes": 86182,
       "cloudBytes": 180225,
       "originalImageBytes": 751037,
-      "originalPreviewBytes": 1614932
+      "originalPreviewBytes": 1614932,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_034_capture_091",
@@ -972,7 +1186,9 @@
       "imageBytes": 105682,
       "cloudBytes": 180225,
       "originalImageBytes": 865262,
-      "originalPreviewBytes": 1605250
+      "originalPreviewBytes": 1605250,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_034_capture_094",
@@ -981,7 +1197,9 @@
       "imageBytes": 84372,
       "cloudBytes": 180225,
       "originalImageBytes": 766074,
-      "originalPreviewBytes": 1587925
+      "originalPreviewBytes": 1587925,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_034_capture_094",
@@ -990,7 +1208,9 @@
       "imageBytes": 95308,
       "cloudBytes": 180225,
       "originalImageBytes": 817668,
-      "originalPreviewBytes": 1589104
+      "originalPreviewBytes": 1589104,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_035_capture_095",
@@ -999,7 +1219,9 @@
       "imageBytes": 208018,
       "cloudBytes": 180225,
       "originalImageBytes": 1506126,
-      "originalPreviewBytes": 1628897
+      "originalPreviewBytes": 1628897,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_035_capture_095",
@@ -1008,7 +1230,9 @@
       "imageBytes": 282478,
       "cloudBytes": 180225,
       "originalImageBytes": 1798031,
-      "originalPreviewBytes": 1660021
+      "originalPreviewBytes": 1660021,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_035_capture_096",
@@ -1017,7 +1241,9 @@
       "imageBytes": 207064,
       "cloudBytes": 180225,
       "originalImageBytes": 1517834,
-      "originalPreviewBytes": 1612204
+      "originalPreviewBytes": 1612204,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_035_capture_096",
@@ -1026,7 +1252,9 @@
       "imageBytes": 286670,
       "cloudBytes": 180225,
       "originalImageBytes": 1775433,
-      "originalPreviewBytes": 1662820
+      "originalPreviewBytes": 1662820,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_036_capture_097",
@@ -1035,7 +1263,9 @@
       "imageBytes": 162038,
       "cloudBytes": 180225,
       "originalImageBytes": 1229834,
-      "originalPreviewBytes": 1624379
+      "originalPreviewBytes": 1624379,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_036_capture_097",
@@ -1044,7 +1274,9 @@
       "imageBytes": 222288,
       "cloudBytes": 180225,
       "originalImageBytes": 1625965,
-      "originalPreviewBytes": 1595708
+      "originalPreviewBytes": 1595708,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_036_capture_098",
@@ -1053,7 +1285,9 @@
       "imageBytes": 188856,
       "cloudBytes": 180225,
       "originalImageBytes": 1361231,
-      "originalPreviewBytes": 1641473
+      "originalPreviewBytes": 1641473,
+      "width": 880,
+      "height": 784
     },
     {
       "id": "scene_036_capture_098",
@@ -1062,7 +1296,9 @@
       "imageBytes": 300210,
       "cloudBytes": 180225,
       "originalImageBytes": 1852184,
-      "originalPreviewBytes": 1637376
+      "originalPreviewBytes": 1637376,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_037_capture_099",
@@ -1071,7 +1307,9 @@
       "imageBytes": 162220,
       "cloudBytes": 180225,
       "originalImageBytes": 1246075,
-      "originalPreviewBytes": 1567979
+      "originalPreviewBytes": 1567979,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_037_capture_099",
@@ -1080,7 +1318,9 @@
       "imageBytes": 181726,
       "cloudBytes": 180225,
       "originalImageBytes": 1391288,
-      "originalPreviewBytes": 1557782
+      "originalPreviewBytes": 1557782,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_038_capture_100",
@@ -1089,7 +1329,9 @@
       "imageBytes": 130228,
       "cloudBytes": 180225,
       "originalImageBytes": 824177,
-      "originalPreviewBytes": 1661821
+      "originalPreviewBytes": 1661821,
+      "width": 960,
+      "height": 384
     },
     {
       "id": "scene_038_capture_100",
@@ -1098,7 +1340,9 @@
       "imageBytes": 215222,
       "cloudBytes": 180225,
       "originalImageBytes": 1270268,
-      "originalPreviewBytes": 1663558
+      "originalPreviewBytes": 1663558,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_039_capture_101",
@@ -1107,7 +1351,9 @@
       "imageBytes": 107174,
       "cloudBytes": 180225,
       "originalImageBytes": 964073,
-      "originalPreviewBytes": 1503038
+      "originalPreviewBytes": 1503038,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_039_capture_101",
@@ -1116,7 +1362,9 @@
       "imageBytes": 99636,
       "cloudBytes": 180225,
       "originalImageBytes": 983205,
-      "originalPreviewBytes": 1454124
+      "originalPreviewBytes": 1454124,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_040_20261208123215",
@@ -1125,7 +1373,9 @@
       "imageBytes": 99854,
       "cloudBytes": 180225,
       "originalImageBytes": 912127,
-      "originalPreviewBytes": 1519104
+      "originalPreviewBytes": 1519104,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_040_20261208123215",
@@ -1134,7 +1384,9 @@
       "imageBytes": 88714,
       "cloudBytes": 180225,
       "originalImageBytes": 750282,
-      "originalPreviewBytes": 1469012
+      "originalPreviewBytes": 1469012,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_040_capture_102",
@@ -1143,7 +1395,9 @@
       "imageBytes": 146290,
       "cloudBytes": 180225,
       "originalImageBytes": 1142263,
-      "originalPreviewBytes": 1620098
+      "originalPreviewBytes": 1620098,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_040_capture_102",
@@ -1152,7 +1406,9 @@
       "imageBytes": 133352,
       "cloudBytes": 180225,
       "originalImageBytes": 1083772,
-      "originalPreviewBytes": 1565178
+      "originalPreviewBytes": 1565178,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_040_capture_103",
@@ -1161,7 +1417,9 @@
       "imageBytes": 133084,
       "cloudBytes": 180225,
       "originalImageBytes": 1106276,
-      "originalPreviewBytes": 1599569
+      "originalPreviewBytes": 1599569,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_040_capture_103",
@@ -1170,7 +1428,9 @@
       "imageBytes": 128764,
       "cloudBytes": 180225,
       "originalImageBytes": 1062576,
-      "originalPreviewBytes": 1552982
+      "originalPreviewBytes": 1552982,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_041_capture_104",
@@ -1179,7 +1439,9 @@
       "imageBytes": 104304,
       "cloudBytes": 180225,
       "originalImageBytes": 847749,
-      "originalPreviewBytes": 1618604
+      "originalPreviewBytes": 1618604,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_041_capture_104",
@@ -1188,7 +1450,9 @@
       "imageBytes": 139382,
       "cloudBytes": 180225,
       "originalImageBytes": 994823,
-      "originalPreviewBytes": 1631793
+      "originalPreviewBytes": 1631793,
+      "width": 960,
+      "height": 480
     },
     {
       "id": "scene_041_capture_105",
@@ -1197,7 +1461,9 @@
       "imageBytes": 137196,
       "cloudBytes": 180225,
       "originalImageBytes": 950069,
-      "originalPreviewBytes": 1667345
+      "originalPreviewBytes": 1667345,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_041_capture_105",
@@ -1206,7 +1472,9 @@
       "imageBytes": 173108,
       "cloudBytes": 180225,
       "originalImageBytes": 1123306,
-      "originalPreviewBytes": 1672230
+      "originalPreviewBytes": 1672230,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_042_capture_107",
@@ -1215,7 +1483,9 @@
       "imageBytes": 107212,
       "cloudBytes": 180225,
       "originalImageBytes": 756031,
-      "originalPreviewBytes": 1659940
+      "originalPreviewBytes": 1659940,
+      "width": 960,
+      "height": 480
     },
     {
       "id": "scene_042_capture_107",
@@ -1224,7 +1494,9 @@
       "imageBytes": 105626,
       "cloudBytes": 180225,
       "originalImageBytes": 734983,
-      "originalPreviewBytes": 1658792
+      "originalPreviewBytes": 1658792,
+      "width": 960,
+      "height": 464
     },
     {
       "id": "scene_043_capture_108",
@@ -1233,7 +1505,9 @@
       "imageBytes": 98862,
       "cloudBytes": 180225,
       "originalImageBytes": 817856,
-      "originalPreviewBytes": 1612481
+      "originalPreviewBytes": 1612481,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_043_capture_108",
@@ -1242,7 +1516,9 @@
       "imageBytes": 102912,
       "cloudBytes": 180225,
       "originalImageBytes": 793528,
-      "originalPreviewBytes": 1582482
+      "originalPreviewBytes": 1582482,
+      "width": 960,
+      "height": 432
     },
     {
       "id": "scene_043_capture_109",
@@ -1251,7 +1527,9 @@
       "imageBytes": 85894,
       "cloudBytes": 180225,
       "originalImageBytes": 742975,
-      "originalPreviewBytes": 1595289
+      "originalPreviewBytes": 1595289,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_043_capture_109",
@@ -1260,7 +1538,9 @@
       "imageBytes": 92212,
       "cloudBytes": 180225,
       "originalImageBytes": 757012,
-      "originalPreviewBytes": 1588300
+      "originalPreviewBytes": 1588300,
+      "width": 960,
+      "height": 432
     },
     {
       "id": "scene_044_capture_110",
@@ -1269,7 +1549,9 @@
       "imageBytes": 90634,
       "cloudBytes": 180225,
       "originalImageBytes": 707201,
-      "originalPreviewBytes": 1619207
+      "originalPreviewBytes": 1619207,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_044_capture_110",
@@ -1278,7 +1560,9 @@
       "imageBytes": 123498,
       "cloudBytes": 180225,
       "originalImageBytes": 882027,
-      "originalPreviewBytes": 1634385
+      "originalPreviewBytes": 1634385,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_045_capture_111",
@@ -1287,7 +1571,9 @@
       "imageBytes": 94134,
       "cloudBytes": 180225,
       "originalImageBytes": 745001,
-      "originalPreviewBytes": 1634809
+      "originalPreviewBytes": 1634809,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_045_capture_111",
@@ -1296,7 +1582,9 @@
       "imageBytes": 103740,
       "cloudBytes": 180225,
       "originalImageBytes": 808232,
-      "originalPreviewBytes": 1589974
+      "originalPreviewBytes": 1589974,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_046_capture_112",
@@ -1305,7 +1593,9 @@
       "imageBytes": 153902,
       "cloudBytes": 180225,
       "originalImageBytes": 1160540,
-      "originalPreviewBytes": 1599758
+      "originalPreviewBytes": 1599758,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_046_capture_112",
@@ -1314,7 +1604,9 @@
       "imageBytes": 143142,
       "cloudBytes": 180225,
       "originalImageBytes": 1052091,
-      "originalPreviewBytes": 1645866
+      "originalPreviewBytes": 1645866,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_046_capture_115",
@@ -1323,7 +1615,9 @@
       "imageBytes": 140990,
       "cloudBytes": 180225,
       "originalImageBytes": 1166991,
-      "originalPreviewBytes": 1628698
+      "originalPreviewBytes": 1628698,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_046_capture_115",
@@ -1332,7 +1626,9 @@
       "imageBytes": 141616,
       "cloudBytes": 180225,
       "originalImageBytes": 1107783,
-      "originalPreviewBytes": 1631158
+      "originalPreviewBytes": 1631158,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_047_capture_116",
@@ -1341,7 +1637,9 @@
       "imageBytes": 123396,
       "cloudBytes": 180225,
       "originalImageBytes": 869338,
-      "originalPreviewBytes": 1633057
+      "originalPreviewBytes": 1633057,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_047_capture_116",
@@ -1350,7 +1648,9 @@
       "imageBytes": 179008,
       "cloudBytes": 180225,
       "originalImageBytes": 1159866,
-      "originalPreviewBytes": 1611440
+      "originalPreviewBytes": 1611440,
+      "width": 960,
+      "height": 528
     },
     {
       "id": "scene_048_capture_117",
@@ -1359,7 +1659,9 @@
       "imageBytes": 91784,
       "cloudBytes": 180225,
       "originalImageBytes": 701792,
-      "originalPreviewBytes": 1654989
+      "originalPreviewBytes": 1654989,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_048_capture_117",
@@ -1368,7 +1670,9 @@
       "imageBytes": 77240,
       "cloudBytes": 180225,
       "originalImageBytes": 602727,
-      "originalPreviewBytes": 1655994
+      "originalPreviewBytes": 1655994,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_049_capture_118",
@@ -1377,7 +1681,9 @@
       "imageBytes": 132080,
       "cloudBytes": 180225,
       "originalImageBytes": 925199,
-      "originalPreviewBytes": 1611363
+      "originalPreviewBytes": 1611363,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_049_capture_118",
@@ -1386,7 +1692,9 @@
       "imageBytes": 177522,
       "cloudBytes": 180225,
       "originalImageBytes": 1122198,
-      "originalPreviewBytes": 1640090
+      "originalPreviewBytes": 1640090,
+      "width": 960,
+      "height": 496
     },
     {
       "id": "scene_050_capture_119",
@@ -1395,7 +1703,9 @@
       "imageBytes": 198608,
       "cloudBytes": 180225,
       "originalImageBytes": 1331184,
-      "originalPreviewBytes": 1665319
+      "originalPreviewBytes": 1665319,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_050_capture_119",
@@ -1404,7 +1714,9 @@
       "imageBytes": 262824,
       "cloudBytes": 180225,
       "originalImageBytes": 1632494,
-      "originalPreviewBytes": 1663923
+      "originalPreviewBytes": 1663923,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_050_capture_122",
@@ -1413,7 +1725,9 @@
       "imageBytes": 151550,
       "cloudBytes": 180225,
       "originalImageBytes": 1232187,
-      "originalPreviewBytes": 1609737
+      "originalPreviewBytes": 1609737,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_050_capture_122",
@@ -1422,7 +1736,9 @@
       "imageBytes": 203334,
       "cloudBytes": 180225,
       "originalImageBytes": 1511657,
-      "originalPreviewBytes": 1581564
+      "originalPreviewBytes": 1581564,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_051_capture_123",
@@ -1431,7 +1747,9 @@
       "imageBytes": 191448,
       "cloudBytes": 180225,
       "originalImageBytes": 1411563,
-      "originalPreviewBytes": 1580023
+      "originalPreviewBytes": 1580023,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_051_capture_123",
@@ -1440,7 +1758,9 @@
       "imageBytes": 235130,
       "cloudBytes": 180225,
       "originalImageBytes": 1626526,
-      "originalPreviewBytes": 1598559
+      "originalPreviewBytes": 1598559,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_052_capture_124",
@@ -1449,7 +1769,9 @@
       "imageBytes": 84472,
       "cloudBytes": 180225,
       "originalImageBytes": 688951,
-      "originalPreviewBytes": 1642777
+      "originalPreviewBytes": 1642777,
+      "width": 960,
+      "height": 512
     },
     {
       "id": "scene_052_capture_124",
@@ -1458,7 +1780,9 @@
       "imageBytes": 84520,
       "cloudBytes": 180225,
       "originalImageBytes": 640123,
-      "originalPreviewBytes": 1616745
+      "originalPreviewBytes": 1616745,
+      "width": 960,
+      "height": 448
     },
     {
       "id": "scene_053_capture_125",
@@ -1467,7 +1791,9 @@
       "imageBytes": 185150,
       "cloudBytes": 180225,
       "originalImageBytes": 1286155,
-      "originalPreviewBytes": 1665116
+      "originalPreviewBytes": 1665116,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_053_capture_125",
@@ -1476,7 +1802,9 @@
       "imageBytes": 211086,
       "cloudBytes": 180225,
       "originalImageBytes": 1428876,
-      "originalPreviewBytes": 1668917
+      "originalPreviewBytes": 1668917,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_054_capture_126",
@@ -1485,7 +1813,9 @@
       "imageBytes": 136072,
       "cloudBytes": 180225,
       "originalImageBytes": 1050717,
-      "originalPreviewBytes": 1635681
+      "originalPreviewBytes": 1635681,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_054_capture_126",
@@ -1494,7 +1824,9 @@
       "imageBytes": 139728,
       "cloudBytes": 180225,
       "originalImageBytes": 1116442,
-      "originalPreviewBytes": 1592057
+      "originalPreviewBytes": 1592057,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_054_capture_128",
@@ -1503,7 +1835,9 @@
       "imageBytes": 134648,
       "cloudBytes": 180225,
       "originalImageBytes": 1054743,
-      "originalPreviewBytes": 1633120
+      "originalPreviewBytes": 1633120,
+      "width": 880,
+      "height": 768
     },
     {
       "id": "scene_054_capture_128",
@@ -1512,7 +1846,9 @@
       "imageBytes": 132276,
       "cloudBytes": 180225,
       "originalImageBytes": 1083950,
-      "originalPreviewBytes": 1594234
+      "originalPreviewBytes": 1594234,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_055_capture_132",
@@ -1521,7 +1857,9 @@
       "imageBytes": 164980,
       "cloudBytes": 180225,
       "originalImageBytes": 1268619,
-      "originalPreviewBytes": 1641005
+      "originalPreviewBytes": 1641005,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_055_capture_132",
@@ -1530,7 +1868,9 @@
       "imageBytes": 183574,
       "cloudBytes": 180225,
       "originalImageBytes": 1369120,
-      "originalPreviewBytes": 1599442
+      "originalPreviewBytes": 1599442,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_056_capture_133",
@@ -1539,7 +1879,9 @@
       "imageBytes": 180370,
       "cloudBytes": 180225,
       "originalImageBytes": 1266574,
-      "originalPreviewBytes": 1611698
+      "originalPreviewBytes": 1611698,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_056_capture_133",
@@ -1548,7 +1890,9 @@
       "imageBytes": 199246,
       "cloudBytes": 180225,
       "originalImageBytes": 1329022,
-      "originalPreviewBytes": 1667674
+      "originalPreviewBytes": 1667674,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_057_capture_134",
@@ -1557,7 +1901,9 @@
       "imageBytes": 150246,
       "cloudBytes": 180225,
       "originalImageBytes": 1155912,
-      "originalPreviewBytes": 1648102
+      "originalPreviewBytes": 1648102,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_057_capture_134",
@@ -1566,7 +1912,9 @@
       "imageBytes": 128452,
       "cloudBytes": 180225,
       "originalImageBytes": 1004182,
-      "originalPreviewBytes": 1628599
+      "originalPreviewBytes": 1628599,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_058_capture_135",
@@ -1575,7 +1923,9 @@
       "imageBytes": 88690,
       "cloudBytes": 180225,
       "originalImageBytes": 998777,
-      "originalPreviewBytes": 1533544
+      "originalPreviewBytes": 1533544,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_058_capture_135",
@@ -1584,7 +1934,9 @@
       "imageBytes": 151086,
       "cloudBytes": 180225,
       "originalImageBytes": 1266353,
-      "originalPreviewBytes": 1562967
+      "originalPreviewBytes": 1562967,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_059_capture_136",
@@ -1593,7 +1945,9 @@
       "imageBytes": 149190,
       "cloudBytes": 180225,
       "originalImageBytes": 1203119,
-      "originalPreviewBytes": 1642750
+      "originalPreviewBytes": 1642750,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_059_capture_136",
@@ -1602,7 +1956,9 @@
       "imageBytes": 208418,
       "cloudBytes": 180225,
       "originalImageBytes": 1418774,
-      "originalPreviewBytes": 1638747
+      "originalPreviewBytes": 1638747,
+      "width": 880,
+      "height": 784
     },
     {
       "id": "scene_060_capture_137",
@@ -1611,7 +1967,9 @@
       "imageBytes": 161770,
       "cloudBytes": 180225,
       "originalImageBytes": 1269279,
-      "originalPreviewBytes": 1594219
+      "originalPreviewBytes": 1594219,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_060_capture_137",
@@ -1620,7 +1978,9 @@
       "imageBytes": 163266,
       "cloudBytes": 180225,
       "originalImageBytes": 1254165,
-      "originalPreviewBytes": 1591104
+      "originalPreviewBytes": 1591104,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_061_capture_138",
@@ -1629,7 +1989,9 @@
       "imageBytes": 228218,
       "cloudBytes": 180225,
       "originalImageBytes": 1486437,
-      "originalPreviewBytes": 1678522
+      "originalPreviewBytes": 1678522,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_061_capture_138",
@@ -1638,7 +2000,9 @@
       "imageBytes": 280030,
       "cloudBytes": 180225,
       "originalImageBytes": 1731115,
-      "originalPreviewBytes": 1666182
+      "originalPreviewBytes": 1666182,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_062_capture_139",
@@ -1647,7 +2011,9 @@
       "imageBytes": 190512,
       "cloudBytes": 180225,
       "originalImageBytes": 1301184,
-      "originalPreviewBytes": 1668037
+      "originalPreviewBytes": 1668037,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_062_capture_139",
@@ -1656,7 +2022,9 @@
       "imageBytes": 238706,
       "cloudBytes": 180225,
       "originalImageBytes": 1481027,
-      "originalPreviewBytes": 1661180
+      "originalPreviewBytes": 1661180,
+      "width": 880,
+      "height": 784
     },
     {
       "id": "scene_063_capture_140",
@@ -1665,7 +2033,9 @@
       "imageBytes": 140504,
       "cloudBytes": 180225,
       "originalImageBytes": 1149252,
-      "originalPreviewBytes": 1637602
+      "originalPreviewBytes": 1637602,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "scene_063_capture_140",
@@ -1674,7 +2044,9 @@
       "imageBytes": 159992,
       "cloudBytes": 180225,
       "originalImageBytes": 1168448,
-      "originalPreviewBytes": 1643450
+      "originalPreviewBytes": 1643450,
+      "width": 880,
+      "height": 816
     },
     {
       "id": "scene_064_capture_141",
@@ -1683,7 +2055,9 @@
       "imageBytes": 195118,
       "cloudBytes": 180225,
       "originalImageBytes": 1367445,
-      "originalPreviewBytes": 1658157
+      "originalPreviewBytes": 1658157,
+      "width": 880,
+      "height": 848
     },
     {
       "id": "scene_064_capture_141",
@@ -1692,7 +2066,9 @@
       "imageBytes": 246378,
       "cloudBytes": 180225,
       "originalImageBytes": 1599700,
-      "originalPreviewBytes": 1653248
+      "originalPreviewBytes": 1653248,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "scene_065_capture_142",
@@ -1701,7 +2077,9 @@
       "imageBytes": 178508,
       "cloudBytes": 180225,
       "originalImageBytes": 1339204,
-      "originalPreviewBytes": 1655969
+      "originalPreviewBytes": 1655969,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "scene_065_capture_142",
@@ -1710,7 +2088,9 @@
       "imageBytes": 188740,
       "cloudBytes": 180225,
       "originalImageBytes": 1371281,
-      "originalPreviewBytes": 1628778
+      "originalPreviewBytes": 1628778,
+      "width": 880,
+      "height": 800
     },
     {
       "id": "snow_20261206131229_20261206131229",
@@ -1719,7 +2099,9 @@
       "imageBytes": 127418,
       "cloudBytes": 180225,
       "originalImageBytes": 1089387,
-      "originalPreviewBytes": 1489607
+      "originalPreviewBytes": 1489607,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "snow_20261206131229_20261206131229",
@@ -1728,7 +2110,9 @@
       "imageBytes": 153754,
       "cloudBytes": 180225,
       "originalImageBytes": 1260411,
-      "originalPreviewBytes": 1560858
+      "originalPreviewBytes": 1560858,
+      "width": 880,
+      "height": 864
     },
     {
       "id": "snow_20261208140844_20261208140844",
@@ -1737,7 +2121,9 @@
       "imageBytes": 114194,
       "cloudBytes": 180225,
       "originalImageBytes": 1005684,
-      "originalPreviewBytes": 1540385
+      "originalPreviewBytes": 1540385,
+      "width": 880,
+      "height": 832
     },
     {
       "id": "snow_20261208140844_20261208140844",
@@ -1746,7 +2132,9 @@
       "imageBytes": 102804,
       "cloudBytes": 180225,
       "originalImageBytes": 859938,
-      "originalPreviewBytes": 1506652
+      "originalPreviewBytes": 1506652,
+      "width": 880,
+      "height": 848
     }
   ]
 }

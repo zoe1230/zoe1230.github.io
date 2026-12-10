@@ -8,6 +8,7 @@ import pathlib
 import re
 import shutil
 import subprocess
+import struct
 
 p = argparse.ArgumentParser(description=__doc__)
 p.add_argument('--assets', type=pathlib.Path, required=True)
@@ -36,6 +37,10 @@ def build(item):
         if hashlib.sha256(path.read_bytes()).hexdigest() != sources[view[field]]['sha256']:
             raise ValueError('Source checksum mismatch: ' + view[field])
     stem = capture + '-' + lens
+    source_header = (a.assets / view['image']).read_bytes()[:24]
+    if source_header[:8] != b'\x89PNG\r\n\x1a\n':
+        raise ValueError('Expected PNG source')
+    width, height = struct.unpack('>II', source_header[16:24])
     image = out / (stem + '.webp')
     subprocess.run([a.ffmpeg, '-hide_banner', '-loglevel', 'error', '-y',
                     '-i', str(a.assets / view['image']), '-map_metadata', '-1',
@@ -53,7 +58,7 @@ def build(item):
     # Keep original float coordinates and RGB bytes; only sample existing points.
     cloud = out / (stem + '.bin')
     cloud.write_bytes(header + b''.join(raw[end + i*15:end + (i+1)*15] for i in selected))
-    return {'id': capture, 'lens': lens, 'points': target,
+    return {'id': capture, 'lens': lens, 'points': target, 'width': width, 'height': height,
             'imageBytes': image.stat().st_size, 'cloudBytes': cloud.stat().st_size,
             'originalImageBytes': sources[view['image']]['bytes'],
             'originalPreviewBytes': sources[view['preview']]['bytes']}

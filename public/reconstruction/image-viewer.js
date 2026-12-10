@@ -32,7 +32,13 @@ export function setupImageViewer() {
     const rect = viewport.getBoundingClientRect();
     return {x: e.clientX - rect.left, y: e.clientY - rect.top};
   }
-  image.onload = () => { if (fitted) reset(); else paint(); };
+  image.onload = () => {
+    if (fitted) reset();
+    else {
+      fit = Math.min(viewport.clientWidth / image.naturalWidth, viewport.clientHeight / image.naturalHeight, 1);
+      scale = Math.max(fit, scale); paint();
+    }
+  };
   image.ondragstart = e => e.preventDefault();
   get('zoomIn').onclick = () => zoom(scale * 1.4);
   get('zoomOut').onclick = () => zoom(scale / 1.4);
@@ -94,7 +100,7 @@ export function setupImageViewer() {
   return (source, title) => {
     const token = ++generation;
     fitted = true; pointers.clear();
-    image.src = source.src; image.alt = source.alt;
+    image.src = source.currentSrc || source.src; image.alt = source.alt;
     get('lightboxTitle').textContent = title;
     dialog.showModal(); reset(); viewport.focus();
     const original = source.dataset.originalSrc;
@@ -103,6 +109,8 @@ export function setupImageViewer() {
       const fullImage = new Image();
       fullImage.onload = () => {
         if (token !== generation || !dialog.open) return;
+        if (!fitted && image.naturalWidth && fullImage.naturalWidth)
+          scale *= image.naturalWidth / fullImage.naturalWidth;
         image.src = original; get('lightboxTitle').textContent = title;
       };
       fullImage.onerror = () => {

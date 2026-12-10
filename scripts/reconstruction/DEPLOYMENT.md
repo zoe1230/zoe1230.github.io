@@ -178,8 +178,34 @@ node scripts/reconstruction/test_loading.mjs
 node scripts/reconstruction/test_quick_assets.mjs .local-assets/releases/20261210-redacted-v2
 ```
 
-后续更换原始 release 时，应为快速资源创建新版本目录，并同步 `app.js` 的 `QUICK_RELEASE` 和路径。
+后续更换原始 release 时，应为快速资源创建新版本目录，并同步 `image-sources.mjs` 的 `QUICK_RELEASE` 和路径。
 版本不匹配时当前前端回退到原始资源，避免将旧快速预览用于新成果。
+
+## v1.0.2 首屏与参考图优化
+
+v1.0.1 已发布。新版本针对“深度图快、参考图慢”和刚打开页面卡顿进一步调整：
+
+- 正式站参考图优先走 OSS 原对象的图片处理接口，提供 480/880 像素 WebP 候选，质量 80；浏览器按显示尺寸选择。处理失败依次回退到 Pages 浏览图和 OSS 原图。原图链接不加处理参数，深度 PNG 不压缩、不缩放。
+- 首屏预加载只针对当前哈希选择的参考图。配置、目录与图片尺寸随 HTML 一起生成，消除主图之前的 config/catalog 请求链；提前预留图片空间。构建不修改 OSS 配套 catalog.json。
+- 移除三维引擎的首屏预加载；点云区域接近视野、面板展开且页面可见时才自动启动。优先等参考图，最长让出 1.8 秒；用户主动点击可立即加载。切换场景时取消待启动任务。
+- 横向缩略图按容器内可见范围加载，低优先级；失败不再回退到大原图。
+- 补充点云保留视角时不再重复取景计算，单点云绘制不做无用的全点边界扫描。
+- `?perf=1` 可启用浏览器控制台性能诊断，记录图片、WebGL、点云、LCP 和长任务；不上传、不保存用户浏览数据。
+
+发布命令（仅更新网页，无需再次上传资源）：
+
+```powershell
+pwsh -NoProfile -File E:\AndroidPrj\StereoMeasure\website\commit_msgs\commit_v1.0.2.ps1 -Push -DirectNetwork
+```
+
+此脚本会在本机先通过 curl GET 核验代表性 OSS 处理图片确实返回 WebP，再构建、提交和推送。
+当前 Agent 环境不能连接 OSS，不能把本地测试时间当成正式站网络速度。若这项线上核验失败，脚本会在提交前停止并显示原始错误。
+
+参考的公开方法（2026-12-10 核对）：
+
+- Google web.dev：缩短 LCP 图片请求链、优先加载主图：https://web.dev/articles/optimize-lcp
+- Google web.dev：拆分/推迟主线程长任务：https://web.dev/articles/optimize-long-tasks
+- 阿里云 OSS：公共读图片 URL 缩放处理：https://help.aliyun.com/zh/oss/user-guide/resize-images-4
 
 官方说明（核对日期 2026-12-10）：
 

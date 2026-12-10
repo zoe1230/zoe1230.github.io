@@ -11,7 +11,7 @@ await build({
   entryPoints: ['public/reconstruction/app.js'],
   outfile: 'public/reconstruction/app.bundle.js',
   bundle: true, minify: true, format: 'esm', target: 'es2022',
-  external: ['./viewer.bundle.js?v=1'],
+  external: ['./viewer.bundle.js?v=2'],
   legalComments: 'inline',
 });
 // Embedded GLSL keeps source formatting after minification. Normalize its
@@ -21,3 +21,26 @@ for (const name of ['viewer.bundle.js', 'app.bundle.js']) {
   const source = await readFile(file, 'utf8');
   await writeFile(file, source.replace(/^[\t ]+/gm, s => s.replace(/\t/g, '  ')).replace(/[\t ]+$/gm, ''));
 }
+const bootstrap = await build({
+  entryPoints:['public/reconstruction/bootstrap.js'], bundle:true, minify:true,
+  format:'iife', target:'es2022', write:false, legalComments:'none',
+});
+const config = JSON.parse(await readFile('public/reconstruction/config.json', 'utf8'));
+const catalog = JSON.parse(await readFile('public/reconstruction/catalog.json', 'utf8'));
+const quick = JSON.parse(await readFile('public/reconstruction/quick/v1/manifest.json', 'utf8'));
+if (catalog.release !== config.release) throw Error('Config/catalog release mismatch');
+if (quick.release === catalog.release) {
+  const dimensions = new Map(quick.views.map(view => [view.id + '/' + view.lens, view]));
+  for (const capture of catalog.captures) for (const [lens, view] of Object.entries(capture.views)) {
+    const size = dimensions.get(capture.id + '/' + lens);
+    if (!size || !size.width || !size.height) throw Error('Missing image dimensions: ' + capture.id + '/' + lens);
+    view.width = size.width; view.height = size.height;
+  }
+}
+const embedded = JSON.stringify({config,catalog}).replace(/</g, '\\u003c');
+const code = bootstrap.outputFiles[0].text.trim().replace(/<\/script/gi, '<\\/script');
+const block = `<!-- gallery-bootstrap:start -->\n<script id="gallery-data" type="application/json">${embedded}</script>\n<script>${code}</script>\n<!-- gallery-bootstrap:end -->`;
+const htmlPath = 'public/reconstruction/index.html';
+const html = await readFile(htmlPath, 'utf8');
+if (!html.includes('<!-- gallery-bootstrap:start -->')) throw Error('Missing bootstrap marker');
+await writeFile(htmlPath, html.replace(/<!-- gallery-bootstrap:start -->[\s\S]*?<!-- gallery-bootstrap:end -->/, () => block));
