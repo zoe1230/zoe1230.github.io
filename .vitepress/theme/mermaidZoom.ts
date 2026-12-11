@@ -109,10 +109,10 @@ function createViewerControls(
   const controls = document.createElement('div')
   controls.className = 'media-viewer-controls'
   controls.innerHTML = [
-    '<button type="button" data-action="in" aria-label="放大" title="放大">+</button>',
-    '<button type="button" data-action="out" aria-label="缩小" title="缩小">−</button>',
-    '<button type="button" data-action="reset" aria-label="重置" title="重置">重置</button>',
-    '<button type="button" data-action="close" aria-label="关闭" title="关闭">×</button>',
+    '<button type="button" data-action="in" aria-label="Zoom in" title="Zoom in">+</button>',
+    '<button type="button" data-action="out" aria-label="Zoom out" title="Zoom out">−</button>',
+    '<button type="button" data-action="reset" aria-label="Reset" title="Reset">Reset</button>',
+    '<button type="button" data-action="close" aria-label="Close" title="Close">×</button>',
   ].join('')
 
   controls.addEventListener('pointerdown', (event) => event.stopPropagation())
@@ -138,7 +138,7 @@ function openViewer(media: HTMLImageElement | SVGSVGElement) {
   overlay.className = 'media-viewer is-loading'
   overlay.setAttribute('role', 'dialog')
   overlay.setAttribute('aria-modal', 'true')
-  overlay.setAttribute('aria-label', '图片查看器')
+  overlay.setAttribute('aria-label', 'Image viewer')
 
   const stage = document.createElement('div')
   stage.className = 'media-viewer-stage'
@@ -152,7 +152,7 @@ function openViewer(media: HTMLImageElement | SVGSVGElement) {
   status.className = 'media-viewer-status'
   status.setAttribute('role', 'status')
   status.setAttribute('aria-live', 'polite')
-  status.textContent = '图片加载中…'
+  status.textContent = 'Loading image…'
   overlay.appendChild(status)
 
   let baseWidth = 1
@@ -266,7 +266,7 @@ function openViewer(media: HTMLImageElement | SVGSVGElement) {
   const showError = () => {
     overlay.classList.remove('is-loading')
     overlay.classList.add('has-error')
-    status.textContent = '图片加载失败，请关闭后重试'
+    status.textContent = 'Could not load the image. Close the viewer and try again.'
   }
 
   const initialize = () => {
@@ -376,8 +376,8 @@ function prepareMermaid(el: HTMLElement) {
 
   viewport.setAttribute('tabindex', '0')
   viewport.setAttribute('role', 'button')
-  viewport.setAttribute('aria-label', '点击放大示意图')
-  viewport.setAttribute('title', '点击放大')
+  viewport.setAttribute('aria-label', 'Enlarge diagram')
+  viewport.setAttribute('title', 'Click to enlarge')
   viewport.querySelector('.mermaid-zoom-controls')?.remove()
 
   const existing = previewStates.get(viewport)

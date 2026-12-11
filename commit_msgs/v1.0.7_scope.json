@@ -1,0 +1,31 @@
+{
+  "baseCommit": "e9e613bca1212503fa2fc615ea4f638716ddc15d",
+  "paths": [
+    ".vitepress/config.ts",
+    ".vitepress/theme/mermaidZoom.ts",
+    "blog.md",
+    "commit_msgs/COMMIT_MSG_v1.0.7.txt",
+    "commit_msgs/commit_v1.0.7.ps1",
+    "commit_msgs/v1.0.7_scope.json",
+    "index.md",
+    "public/reconstruction/app.bundle.js",
+    "public/reconstruction/app.js",
+    "public/reconstruction/bootstrap.js",
+    "public/reconstruction/cloud-loader.mjs",
+    "public/reconstruction/cloud-stream-worker.js",
+    "public/reconstruction/cloud-stream.mjs",
+    "public/reconstruction/data-utils.mjs",
+    "public/reconstruction/gallery.css",
+    "public/reconstruction/image-viewer.js",
+    "public/reconstruction/index.html",
+    "public/reconstruction/ply-worker.js",
+    "public/reconstruction/viewer.bundle.js",
+    "public/reconstruction/viewer.js",
+    "scripts/reconstruction/ENGLISH_UI_v1.0.7.md",
+    "scripts/reconstruction/bundle_viewer.mjs",
+    "scripts/reconstruction/test_english_ui.mjs",
+    "scripts/reconstruction/test_loading.mjs",
+    "scripts/reconstruction/test_startup.mjs"
+  ],
+  "deleted": []
+}

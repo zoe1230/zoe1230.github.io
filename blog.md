@@ -18,16 +18,16 @@ lastUpdated: false
 <section class="blog-section">
   <div class="blog-section-heading">
     <h2>Series</h2>
-    <span>2 notes · 20 chapters</span>
+    <span>2 series · 20 chapters</span>
   </div>
 
   <div class="blog-grid">
     <a class="blog-card" href="/generative-foundations/">
       <div class="blog-card-meta">
         <span>GENERATIVE MODELING</span>
-        <span>12 chapters</span>
+        <span>12 chapters · Chinese</span>
       </div>
-      <h3>从 VAE、扩散模型到 PXDepth</h3>
+      <h3>From VAEs and Diffusion to PXDepth</h3>
       <p>Builds a connected view of VAE, diffusion, DiT, Flow Matching, PixelDiT, and pixel-space depth modeling, with emphasis on what each representation preserves or discards.</p>
       <div class="blog-tags">
         <span>VAE</span>
@@ -40,9 +40,9 @@ lastUpdated: false
     <a class="blog-card" href="/fine-detail-depth/">
       <div class="blog-card-meta">
         <span>3D VISION</span>
-        <span>8 chapters</span>
+        <span>8 chapters · Chinese</span>
       </div>
-      <h3>细结构单目深度估计</h3>
+      <h3>Fine-Structure Monocular Depth Estimation</h3>
       <p>Compares where recent depth methods recover thin structures and sharp boundaries—across continuous fields, pixel-space generation, probabilistic outputs, and high-resolution refinement.</p>
       <div class="blog-tags">
         <span>Fine Structure</span>

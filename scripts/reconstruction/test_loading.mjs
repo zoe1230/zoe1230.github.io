@@ -39,6 +39,6 @@ await assert.rejects(getCloud('https://test.invalid/missing.bin', false, signal,
 let cancelled = false;
 await assert.rejects(getCloud('https://test.invalid/too-large.bin', false, signal, null, matrix, {
   ...dependencies, fetch: async () => ({ok:true, headers:new Headers({'Content-Length':'64000001'}), body:{cancel:async()=>{cancelled=true;}}}),
-}), /大小限制/);
+}), /download size limit/);
 assert(cancelled);
 console.log('PASS: cache reuse/eviction, camera transforms, aborts, download limits and error handling');

@@ -4,7 +4,7 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 export class PointViewer{
  constructor(canvas,stage){
   this.canvas=canvas;this.stage=stage;this.pendingFrame=0;this.count=0;this.zLimit=1000;
-  try{this.renderer=new THREE.WebGLRenderer({canvas,antialias:false,alpha:true,powerPreference:'low-power'});}catch{throw Error('当前浏览器无法启用三维显示，可下载点云查看。');}
+  try{this.renderer=new THREE.WebGLRenderer({canvas,antialias:false,alpha:true,powerPreference:'low-power'});}catch{throw Error('3D rendering is unavailable in this browser. Download the point cloud to view it locally.');}
   this.renderer.setPixelRatio(Math.min(devicePixelRatio,2));this.scene=new THREE.Scene();
   this.camera=new THREE.PerspectiveCamera(48,1,.05,100000);this.controls=new OrbitControls(this.camera,canvas);this.controls.enableDamping=false;this.controls.addEventListener('change',()=>this.render());
   this.observer=new ResizeObserver(()=>this.resize());this.observer.observe(stage);

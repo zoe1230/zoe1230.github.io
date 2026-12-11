@@ -1,7 +1,7 @@
 import {SceneImages} from './scene-images.mjs';
 import {ThumbnailLoader} from './thumbnail-loader.mjs';
 import {setupImageViewer} from './image-viewer.js?v=8';
-import {filterCaptures,readSelection,assetUrl} from './data-utils.mjs';
+import {filterCaptures,readSelection,assetUrl,toEnglishCatalog} from './data-utils.mjs';
 import {cachedCloud,getCloud} from './cloud-loader.mjs';
 import {getStreamCloud} from './cloud-stream.mjs';
 import {quickUrl,displayUrl,referenceSources,depthSources} from './image-sources.mjs';
@@ -38,11 +38,11 @@ function displayAsset(capture, lens, extension) {
   return displayUrl(location.href, config.release, capture.id, lens, extension);
 }
 function caption(c) {
-  if (c.winter || c.snow) return '冬季';
+  if (c.winter || c.snow) return 'Winter';
   const id = /^\d{14}$/.test(c.capture)
     ? `${c.capture.slice(0,4)}-${c.capture.slice(4,6)}-${c.capture.slice(6,8)}`
-    : c.capture.replace('capture_', '采集 ');
-  return [id, ['花期', '非花期'].includes(c.condition) ? '' : c.condition].filter(Boolean).join(' · ');
+    : c.capture.replace('capture_', 'Capture ');
+  return [id, ['Flowering', 'Non-flowering'].includes(c.condition) ? '' : c.condition].filter(Boolean).join(' · ');
 }
 function records(scene) { return matches.filter(c => c.scene === scene); }
 function preferred(scene) {
@@ -55,14 +55,14 @@ function renderThumbnails() {
   $('sceneList').replaceChildren(...groups.map(s => {
     const c = preferred(s.id), button = document.createElement('button');
     button.className = 'scene-thumb'; button.dataset.scene = s.id;
-    button.title = s.name; button.setAttribute('aria-label', '查看场景：' + s.name);
+    button.title = s.name; button.setAttribute('aria-label', 'View ' + s.name);
     const img = document.createElement('img'); img.alt = s.name;
     img.width = 196; img.height = 136; img.loading = 'lazy'; img.decoding = 'async'; img.fetchPriority = 'low'; img.dataset.src = thumbUrl(c);
     // A failed navigation thumbnail must not trigger a megabyte-sized original.
     img.onerror = () => { img.onerror = null; img.classList.add('load-failed'); };
     button.append(img);
     if (records(s.id).some(r => r.snow)) {
-      const snow = document.createElement('span'); snow.className = 'thumb-snow'; snow.textContent = '冬'; button.append(snow);
+      const snow = document.createElement('span'); snow.className = 'thumb-snow'; snow.textContent = 'Winter'; button.append(snow);
     }
     button.onclick = () => show(preferred(s.id));
     return button;
@@ -77,7 +77,7 @@ function revealThumbnail(button) {
 }
 function list() {
   if (!catalog) return;
-  $('filterState').textContent = $('search').value.trim() || $('snow').checked ? ' · 已筛选' : '';
+  $('filterState').textContent = $('search').value.trim() || $('snow').checked ? ' · Filtered' : '';
   matches = filterCaptures(catalog, $('search').value, $('snow').checked);
   const ids = new Set(matches.map(c => c.scene));
   groups = catalog.scenes.filter(s => ids.has(s.id));
@@ -94,8 +94,8 @@ function show(c, writeHash = true) {
   revision++; controller?.abort(); controller = null; viewer?.clear(); status('');
   current = c; $('result').hidden = !c; $('controls').disabled = true;
   $('cover').hidden = false; $('loadCloud').disabled = false;
-  $('loadCloud').textContent = '进入三维交互'; $('loadFull').disabled = false;
-  $('loadFull').textContent = '加载完整细节'; $('qualityLabel').textContent = '快速预览';
+  $('loadCloud').textContent = 'Explore in 3D'; $('loadFull').disabled = false;
+  $('loadFull').textContent = 'Load full detail'; $('qualityLabel').textContent = 'Quick preview';
   for (const id of ['capture','wide','tele','prev','next']) $(id).disabled = !c;
   if (!c) { $('scenePosition').textContent = '0 / 0'; $('capture').replaceChildren(); $('position').textContent = ''; return; }
   remembered.set(c.scene, c.id);
@@ -103,7 +103,7 @@ function show(c, writeHash = true) {
   const poster = $('cloudPoster'), posterUrl = displayAsset(c,lens,innerWidth <= 700 ? 'poster-mobile.webp' : 'poster.webp');
   poster.hidden = true; $('cloudPosterSmall').removeAttribute('srcset');
   if (posterUrl) {
-    poster.alt = scene.name + ' · 静态点云预览';
+    poster.alt = scene.name + ' · Point cloud preview';
     sceneImages.load(poster,{src:posterUrl},posterUrl,ok=>{poster.hidden=!ok;},'low');
   }
   $('sceneSelect').value = c.scene;
@@ -126,7 +126,7 @@ function show(c, writeHash = true) {
   for (const side of ['wide','tele']) $(side).setAttribute('aria-pressed', String(lens === side));
   $('note').textContent = view.note || ''; $('note').hidden = !view.note;
   const ready = !!config.assetBaseUrl;
-  for (const [id, path, label] of [['image',view.image,'参考图像'],['depth',view.depth,'深度图']]) {
+  for (const [id, path, label] of [['image',view.image,'Reference image'],['depth',view.depth,'Depth map']]) {
     const img = $(id); img.classList.remove('load-failed'); img.alt = scene.name + ' · ' + label;
     img.width = view.width || 880; img.height = view.height || 832;
     const original = ready ? asset(path) : '';
@@ -140,7 +140,7 @@ function show(c, writeHash = true) {
       }, 'high');
       continue;
     }
-    if (ready) sceneImages.load(img,depthSources(original,location.href,config.release,c.id,lens),original,ok=>{if(!ok)img.alt=label+'暂时不可用';});
+    if (ready) sceneImages.load(img,depthSources(original,location.href,config.release,c.id,lens),original,ok=>{if(!ok)img.alt=label+' is currently unavailable';});
     else img.removeAttribute('src');
   }
   $('download').removeAttribute('href'); if (ready) $('download').href = asset(view.cloud);
@@ -164,7 +164,7 @@ function stepCapture(n) {
   show(items[(index + n + items.length) % items.length]);
 }
 async function getViewer() {
-  if (!viewerPromise) viewerPromise = import('./viewer.bundle.js?v=2').then(async ({PointViewer}) => {
+  if (!viewerPromise) viewerPromise = import('./viewer.bundle.js?v=3').then(async ({PointViewer}) => {
     await yieldToBrowser(); debug('webgl-start');
     viewer = new PointViewer($('canvas'), $('stage')); debug('webgl-ready'); return viewer;
   }).catch(e => { viewerPromise = null; throw e; });
@@ -180,14 +180,14 @@ async function load(full = false) {
   const fullUrl = asset(v.cloud), previewUrl = asset(v.preview);
   const quickUrl = quickAsset(selected, selectedLens, 'bin');
   $('loadCloud').disabled = true; $('loadFull').disabled = true;
-  if (full) $('loadFull').textContent = '正在加载…';
-  status('准备三维视图…');
+  if (full) $('loadFull').textContent = 'Loading…';
+  status('Preparing 3D view…');
   let shown = false, activeViewer = null, pendingPartial = null, dataComplete = false;
   function progress(label) {
     return (received,total,phase) => {
       if (token !== revision) return;
       if (phase === 'decode') debug('cloud-download-ready', {quality:label, bytes:received});
-      status(phase === 'decode' ? '正在准备' + label + '…' : '加载' + label + ' ' +
+      status(phase === 'decode' ? 'Preparing ' + label + '…' : 'Loading ' + label + ' ' +
         (total ? Math.round(received / total * 100) + '%' : (received / 1048576).toFixed(1) + ' MB'));
     };
   }
@@ -195,24 +195,24 @@ async function load(full = false) {
     pv.setData(data); shown = true;
     debug('cloud-displayed', {quality, points:data.count, partial});
     $('cover').hidden = true; $('controls').disabled = false;
-    $('loadFull').disabled = quality === '完整细节';
+    $('loadFull').disabled = quality === 'Full detail';
     $('qualityLabel').textContent = quality;
-    $('loadFull').textContent = quality === '完整细节' ? '已加载 ✓' : '加载完整细节';
+    $('loadFull').textContent = quality === 'Full detail' ? 'Loaded ✓' : 'Load full detail';
     pv.setStyle($('colorMode').value, +$('pointSize').value, +$('zLimit').value);
-    status(partial ? '正在补充细节…' : '');
+    status(partial ? 'Adding detail…' : '');
   }
   try {
     const storedFull = cachedCloud(fullUrl, v.viewMatrix);
     const streamUrl = window.DecompressionStream && quickUrl && new URL(`quick/stream-v1/${encodeURIComponent(selected.id)}-${selectedLens}.bin`,location.href).href;
-    const candidates = full || storedFull ? [[fullUrl,false,'完整细节']] : [
-      [streamUrl,false,'快速预览','stream'],
-      [quickUrl,false,'快速预览'],
-      window.DecompressionStream ? [previewUrl,true,'轻量预览'] : [fullUrl,false,'完整细节']
+    const candidates = full || storedFull ? [[fullUrl,false,'Full detail']] : [
+      [streamUrl,false,'Quick preview','stream'],
+      [quickUrl,false,'Quick preview'],
+      window.DecompressionStream ? [previewUrl,true,'Light preview'] : [fullUrl,false,'Full detail']
     ].filter(([url])=>url);
     let quality;
     const viewerReady = getViewer().then(pv => {
       activeViewer=pv;
-      if(pendingPartial && !dataComplete && !signal.aborted && token===revision) display(pv,pendingPartial,'快速预览',true);
+      if(pendingPartial && !dataComplete && !signal.aborted && token===revision) display(pv,pendingPartial,'Quick preview',true);
       return pv;
     });
     // Only one successful tier is loaded. Higher detail requires an explicit click.
@@ -238,14 +238,14 @@ async function load(full = false) {
   } catch (e) {
     if (token !== revision || e.name === 'AbortError') return;
     if (!shown) controller.abort();
-    console.error(e); status(shown ? '预览已显示，更多细节暂未加载，可点击“加载完整细节”。' : (e.message || '点云加载失败，请重试。'));
+    console.error(e); status(shown ? 'The preview is available. Select “Load full detail” to retry the remaining detail.' : (e.message || 'Could not load the point cloud. Please retry.'));
     if(shown && !full) {
-      status('已保留当前预览，后续数据加载中断。');
-      const retry=document.createElement('button');retry.className='outline';retry.textContent='重试预览';retry.onclick=()=>load(false);
+      status('The preview is preserved; the remaining download was interrupted.');
+      const retry=document.createElement('button');retry.className='outline';retry.textContent='Retry preview';retry.onclick=()=>load(false);
       $('cloudStatus').append(' ',retry);
     }
-    $('loadCloud').disabled = false; $('loadFull').disabled = false; $('loadCloud').textContent = '重新加载';
-    $('loadFull').textContent = full ? '重试完整细节' : '加载完整细节';
+    $('loadCloud').disabled = false; $('loadFull').disabled = false; $('loadCloud').textContent = 'Retry loading';
+    $('loadFull').textContent = full ? 'Retry full detail' : 'Load full detail';
   }
 }
 $('search').oninput = list; $('snow').onchange = list;
@@ -267,7 +267,7 @@ $('cloudPanel').ontoggle = () => { cloudGate.update({open:$('cloudPanel').open})
 document.addEventListener('visibilitychange', () => cloudGate.update({visible:document.visibilityState !== 'hidden'}));
 async function fullscreen(element) {
   try { if (document.fullscreenElement) await document.exitFullscreen(); else await element.requestFullscreen(); }
-  catch { toast('当前浏览器不支持全屏，可点击图片放大。'); }
+  catch { toast('Fullscreen is unavailable in this browser. Click an image to enlarge it.'); }
 }
 $('fullscreen').onclick = () => fullscreen($('stage'));
 $('expandImages').onclick = () => fullscreen($('comparison'));
@@ -275,12 +275,12 @@ $('exitCompare').onclick = () => document.exitFullscreen();
  document.addEventListener('fullscreenchange', () => $('exitCompare').hidden = document.fullscreenElement !== $('comparison'));
 const openImage = setupImageViewer();
 for (const id of ['image','depth']) $(id + 'Open').onclick = () => {
-  if ($(id).getAttribute('src')) openImage($(id), id === 'image' ? '参考图像' : '深度图');
+  if ($(id).getAttribute('src')) openImage($(id), id === 'image' ? 'Reference image' : 'Depth map');
 };
 window.addEventListener('hashchange', () => {
   if (!catalog) return;
   const selected = readSelection(location.hash), capture = catalog.captures.find(c => c.id === selected.id);
-  if (!capture) { toast('该记录未纳入当前精选，显示当前场景。'); if (current) show(current); return; }
+  if (!capture) { toast('This capture is not in the current collection. Keeping the current scene.'); if (current) show(current); return; }
   lens = selected.lens || lens; $('search').value = ''; $('snow').checked = false; current = capture; list();
 });
 document.addEventListener('keydown', e => {
@@ -295,21 +295,22 @@ try {
     ({config,catalog} = window.reconstructionBoot);
   } else {
     const responses = await Promise.all([fetch('config.json',{cache:'no-cache'}), fetch('catalog.json',{cache:'no-cache'})]);
-    if (responses.some(r => !r.ok)) throw Error('场景目录暂时不可用，请稍后重试。');
+    if (responses.some(r => !r.ok)) throw Error('The scene catalog is unavailable. Please try again later.');
     [config,catalog] = await Promise.all(responses.map(r => r.json()));
+    catalog = toEnglishCatalog(catalog);
   }
-  if (config.schemaVersion !== 1 || catalog.schemaVersion !== 1 || config.release !== catalog.release) throw Error('展示版本正在更新，请稍后刷新。');
+  if (config.schemaVersion !== 1 || catalog.schemaVersion !== 1 || config.release !== catalog.release) throw Error('The collection is being updated. Please refresh shortly.');
   if (config.assetBaseUrl) {
     const u = new URL(config.assetBaseUrl, location.href);
-    if (u.protocol !== 'https:' && !(u.protocol === 'http:' && ['127.0.0.1','localhost'].includes(u.hostname))) throw Error('资源地址必须使用 HTTPS。');
+    if (u.protocol !== 'https:' && !(u.protocol === 'http:' && ['127.0.0.1','localhost'].includes(u.hostname))) throw Error('Asset URLs must use HTTPS.');
     config.assetBaseUrl = u.href;
-  } else { $('banner').textContent = '场景目录已就绪，在线图像与点云资源正在准备中。'; $('banner').hidden = false; }
+  } else { $('banner').textContent = 'The catalog is ready. Images and point clouds will be available shortly.'; $('banner').hidden = false; }
   sceneMap = new Map(catalog.scenes.map(s => [s.id,s]));
   const selected = readSelection(location.hash); lens = selected.lens || config.defaultLens;
   current = catalog.captures.find(c => c.id === (selected.id || config.defaultCapture));
   if (!current && selected.id) {
     current = catalog.captures.find(c => selected.id.startsWith(c.scene + '_')) || catalog.captures.find(c => c.id === config.defaultCapture);
-    toast('该采集未纳入精选，已显示代表记录。');
+    toast('This capture is not in the collection. Showing a representative capture.');
   }
   list();
 } catch (e) { $('banner').textContent = e.message; $('banner').hidden = false; }

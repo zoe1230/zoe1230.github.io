@@ -1,21 +1,21 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
-const searchZh = {
+const searchEn = {
   provider: 'local' as const,
   options: {
     translations: {
       button: {
-        buttonText: '搜索',
-        buttonAriaLabel: '搜索文档',
+        buttonText: 'Search',
+        buttonAriaLabel: 'Search docs',
       },
       modal: {
-        noResultsText: '没有找到相关结果',
-        resetButtonTitle: '清除查询',
+        noResultsText: 'No results found',
+        resetButtonTitle: 'Clear search',
         footer: {
-          selectText: '选择',
-          navigateText: '切换',
-          closeText: '关闭',
+          selectText: 'to select',
+          navigateText: 'to navigate',
+          closeText: 'to close',
         },
       },
     },
@@ -24,7 +24,7 @@ const searchZh = {
 
 export default withMermaid(
   defineConfig({
-    lang: 'zh-CN',
+    lang: 'en',
     title: 'Zhanhong Chen',
     description:
       'M.S., Tianjin University. 3D vision, real-time stereo matching, and geometric reconstruction.',
@@ -104,13 +104,13 @@ export default withMermaid(
 
     themeConfig: {
       nav: [
-        { text: '深度立体匹配', link: '/reconstruction/', target: '_self' },
-        { text: '首页', link: '/' },
+        { text: 'Deep Stereo Matching', link: '/reconstruction/', target: '_self' },
+        { text: 'Home', link: '/' },
         {
           text: 'Blog',
           items: [
-            { text: '生成式基础', link: '/generative-foundations/' },
-            { text: '细结构深度', link: '/fine-detail-depth/' },
+            { text: 'Generative Modeling', link: '/generative-foundations/' },
+            { text: 'Fine-Structure Depth', link: '/fine-detail-depth/' },
           ],
         },
       ],
@@ -118,15 +118,15 @@ export default withMermaid(
       sidebar: {
         '/generative-foundations/': [
           {
-            text: '生成式建模基础链',
+            text: 'Generative Modeling Foundations',
             items: [
-              { text: '总览', link: '/generative-foundations/' },
-              { text: '01. 总览与预备知识', link: '/generative-foundations/01-prerequisites' },
+              { text: 'Overview', link: '/generative-foundations/' },
+              { text: '01. Overview & Prerequisites', link: '/generative-foundations/01-prerequisites' },
               { text: '02. VAE', link: '/generative-foundations/02-vae' },
               { text: '03. VQ-VAE', link: '/generative-foundations/03-vq-vae' },
               { text: '04. DDPM', link: '/generative-foundations/04-ddpm' },
               {
-                text: '05. DDIM、Score 与 ODE/SDE',
+                text: '05. DDIM, Scores & ODEs/SDEs',
                 link: '/generative-foundations/05-ddim-score-ode',
               },
               {
@@ -142,7 +142,7 @@ export default withMermaid(
               },
               { text: '11. PXDepth', link: '/generative-foundations/11-pxdepth' },
               {
-                text: '12. 统一比较、术语与资源',
+                text: '12. Comparisons, Glossary & Resources',
                 link: '/generative-foundations/12-comparison-glossary-resources',
               },
             ],
@@ -150,11 +150,11 @@ export default withMermaid(
         ],
         '/fine-detail-depth/': [
           {
-            text: '细结构单目深度',
+            text: 'Fine-Structure Monocular Depth',
             items: [
-              { text: '总览', link: '/fine-detail-depth/' },
+              { text: 'Overview', link: '/fine-detail-depth/' },
               {
-                text: '01. 问题与基础',
+                text: '01. Problem & Foundations',
                 link: '/fine-detail-depth/01-problem-and-foundations',
               },
               { text: '02. InfiniDepth', link: '/fine-detail-depth/02-infinidepth' },
@@ -167,7 +167,7 @@ export default withMermaid(
               { text: '06. MoGe-3', link: '/fine-detail-depth/06-moge3' },
               { text: '07. 2K Retrofit', link: '/fine-detail-depth/07-2k-retrofit' },
               {
-                text: '08. 比较、指标与选择',
+                text: '08. Comparisons, Metrics & Selection',
                 link: '/fine-detail-depth/08-comparison-metrics-and-selection',
               },
             ],
@@ -177,13 +177,13 @@ export default withMermaid(
 
       outline: {
         level: [2, 3],
-        label: '本页目录',
+        label: 'On this page',
       },
 
-      search: searchZh,
+      search: searchEn,
 
       lastUpdated: {
-        text: '最后更新',
+        text: 'Last updated',
         formatOptions: {
           dateStyle: 'medium',
           timeStyle: 'short',
@@ -191,15 +191,15 @@ export default withMermaid(
       },
 
       docFooter: {
-        prev: '上一章',
-        next: '下一章',
+        prev: 'Previous page',
+        next: 'Next page',
       },
 
-      returnToTopLabel: '回到顶部',
-      sidebarMenuLabel: '目录',
-      darkModeSwitchLabel: '外观',
-      lightModeSwitchTitle: '切换到浅色模式',
-      darkModeSwitchTitle: '切换到深色模式',
+      returnToTopLabel: 'Back to top',
+      sidebarMenuLabel: 'Menu',
+      darkModeSwitchLabel: 'Appearance',
+      lightModeSwitchTitle: 'Switch to light theme',
+      darkModeSwitchTitle: 'Switch to dark theme',
     },
 
     mermaid: {

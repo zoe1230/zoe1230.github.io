@@ -17,7 +17,7 @@ await build({
   entryPoints: ['public/reconstruction/app.js'],
   outfile: 'public/reconstruction/app.bundle.js',
   bundle: true, minify: true, format: 'esm', target: 'es2022',
-  external: ['./viewer.bundle.js?v=2'],
+  external: ['./viewer.bundle.js?v=3'],
   define:{__CLOUD_STREAM_WORKER__:JSON.stringify(await readFile('public/reconstruction/cloud-stream-worker.js','utf8'))},
   legalComments: 'inline',
 });

@@ -6,7 +6,7 @@ function createStreamWorker() {
     scriptUrl ||= URL.createObjectURL(new Blob([__CLOUD_STREAM_WORKER__],{type:'text/javascript'}));
     return new Worker(scriptUrl);
   }
-  return new Worker(new URL('./cloud-stream-worker.js?v=4',import.meta.url));
+  return new Worker(new URL('./cloud-stream-worker.js?v=5',import.meta.url));
 }
 export function getStreamCloud(url,signal,progress,viewMatrix,onPartial,dependencies={}) {
   signal.throwIfAborted();
@@ -18,7 +18,7 @@ export function getStreamCloud(url,signal,progress,viewMatrix,onPartial,dependen
       if(finished)return;finished=true;clearTimeout(timer);signal.removeEventListener('abort',abort);worker.terminate();
       if(error)reject(error);else{storeCloud(url,viewMatrix,data);resolve(data);}
     }
-    function watchdog(){clearTimeout(timer);timer=setTimeout(()=>finish(Error('点云下载长时间无响应，请重试。')),30000);}
+    function watchdog(){clearTimeout(timer);timer=setTimeout(()=>finish(Error('The point cloud download timed out. Please retry.')),30000);}
     const abort=()=>finish(new DOMException('Aborted','AbortError'));
     worker.onmessage=({data:message})=>{
       if(finished)return;watchdog();
@@ -27,7 +27,7 @@ export function getStreamCloud(url,signal,progress,viewMatrix,onPartial,dependen
       else if(message.type==='done')finish(null,message.data);
       else if(message.type==='error')finish(Error(message.error));
     };
-    worker.onerror=()=>finish(Error('点云解析失败'));
+    worker.onerror=()=>finish(Error('Could not decode the point cloud'));
     signal.addEventListener('abort',abort,{once:true});watchdog();
     worker.postMessage({url,viewMatrix});if(signal.aborted)abort();
   });

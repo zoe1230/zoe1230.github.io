@@ -57,6 +57,8 @@ for (const url of [
   assert(image.src.startsWith('blob:') && depth.src.startsWith('blob:'));
   assert(image.width>0 && image.height>0,'Image space must be reserved before download');
   assert.equal(nodes.get('result').hidden,false);
+  assert(nodes.get('sceneTitle').textContent.startsWith('Scene '),'First paint must use English scene labels');
+  assert(image.alt.includes('Reference image') && depth.alt.includes('Depth map'));
   assert(depth.dataset.originalSrc.endsWith('depth.png?v=20261210-redacted-v2'));
   assert(!depth.dataset.originalSrc.includes('x-oss-process'), 'Depth must stay lossless');
   if (url.includes('snow_')) assert(requests[0].url.includes('snow_20261208140844'));

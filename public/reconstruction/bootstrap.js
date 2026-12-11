@@ -1,11 +1,12 @@
 import {SceneImages,chooseImageSource} from './scene-images.mjs';
-import {assetUrl, readSelection} from './data-utils.mjs';
+import {assetUrl, readSelection, toEnglishCatalog} from './data-utils.mjs';
 import {displayUrl, referenceSources, depthSources} from './image-sources.mjs';
 
 // This tiny loader is inlined by the build. It can request the selected image
 // while the main application is still downloading, including hash deep links.
 try {
-  const {config, catalog} = JSON.parse(document.getElementById('gallery-data').textContent);
+  const {config, catalog:sourceCatalog} = JSON.parse(document.getElementById('gallery-data').textContent);
+  const catalog = toEnglishCatalog(sourceCatalog);
   if (config.release !== catalog.release || config.schemaVersion !== 1 || catalog.schemaVersion !== 1)
     throw Error('Bootstrap release mismatch');
   if (['localhost','127.0.0.1'].includes(location.hostname))
@@ -32,7 +33,7 @@ try {
     document.getElementById('result').hidden = false;
     document.getElementById('sceneTitle').textContent = scene.name;
     for (const img of [image, depthImage]) { img.width = view.width || 880; img.height = view.height || 832; }
-    image.alt = scene.name + ' · 参考图像'; depthImage.alt = scene.name + ' · 深度图';
+    image.alt = scene.name + ' · Reference image'; depthImage.alt = scene.name + ' · Depth map';
     images.load(image,sources,original,()=>{},'high');
     images.load(depthImage,depthDisplay,depth);
   }};

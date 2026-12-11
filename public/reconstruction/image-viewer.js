@@ -105,7 +105,7 @@ export function setupImageViewer() {
     dialog.showModal(); reset(); viewport.focus();
     const original = source.dataset.originalSrc;
     if (original && original !== source.src) {
-      get('lightboxTitle').textContent = title + ' · 正在加载原图…';
+      get('lightboxTitle').textContent = title + ' · Loading original…';
       const fullImage = new Image();
       fullImage.onload = () => {
         if (token !== generation || !dialog.open) return;
@@ -115,7 +115,7 @@ export function setupImageViewer() {
       };
       fullImage.onerror = () => {
         if (token === generation && dialog.open)
-          get('lightboxTitle').textContent = title + ' · 原图暂不可用，当前显示浏览图';
+          get('lightboxTitle').textContent = title + ' · Original unavailable; showing preview';
       };
       fullImage.src = original;
     }

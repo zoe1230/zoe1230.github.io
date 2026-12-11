@@ -41,7 +41,7 @@ I received my M.S. in Instrument Science and Technology from Tianjin University,
     <span class="home-link-icon" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="13" height="13"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 10L3 7m9 5 9-5m-9 5v10"/></svg>
     </span>
-    深度立体匹配
+    Deep Stereo Matching
   </a>
 </p>
 
